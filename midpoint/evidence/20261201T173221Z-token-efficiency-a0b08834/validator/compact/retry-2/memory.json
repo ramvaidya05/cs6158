@@ -1,0 +1,157 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The implementation translates the Java Apache Commons Validator hierarchy into Python. `ModulusCheckDigit` serves as the abstract base class handling the common algorithm logic, while `LuhnCheckDigit` implements the specific `weighted_value` logic required for the Luhn algorithm. The `run` function acts as the entry point, wrapping the singleton instance of `LuhnCheckDigit` to support the requested operation signature. It correctly handles Java's `GenericValidator.isBlankOrNull` logic using Pyth",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "The primary issue was the `Character.isDigit` equivalent in Python. Python's `str.isdigit()` is unicode-aware and returns true for many non-ASCII digits (like superscript '2'), which Java's `Character.isDigit()` also handles but Apache Commons `toInt` expects only specific ASCII digits (Java's `Character.getNumericValue` behavior in this context is strict). To fix the regressions, I replaced `str.isdigit()` with an explicit ASCII check (`'0' <= char <= '9'`). This ensures the logic matches Java'",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '\uff11'",
+              "traceback": "Traceback (most recent call last):\n  File \"guest_driver.py\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 68, in run\n  File \"candidate.py\", line 40, in calculate\n  File \"candidate.py\", line 31, in calculate_modulus\n  File \"candidate.py\", line 14, in _to_int\ncandidate.CheckDigitException: Invalid Character[1] = '\uff11'\n"
+            }
+          }
+        }
+      },
+      "graal": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '\uff11'",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 68, in run\n  File \"candidate.py\", line 40, in calculate\n  File \"candidate.py\", line 31, in calculate_modulus\n  File \"candidate.py\", line 14, in _to_int\ncandidate.CheckDigitException: Invalid Character[1] = '\uff11'\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": false,
+    "model_summary": "The implementation recreates the Java hierarchy by defining `ModulusCheckDigit` as an abstract base class with the core algorithm logic and `LuhnCheckDigit` for the specific weighted calculations. The `_to_int` method correctly utilizes Python's built-in `str.isdigit()` which behaves consistently with Java's `Character.isDigit` (both are Unicode-aware). `_is_blank_or_null` handles null/empty strings equivalent to Java's logic. The `run` function provides the required entry point.",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python module implements the Luhn algorithm logic derived from Apache Commons Validator. It translates the abstract ModulusCheckDigit hierarchy into a concrete class structure. Key transformations include: using unicodedata for robust digit validation to align with Java's Character.isDigit/getNumericValue, implementing custom logic for the weighted sum check used in the Luhn algorithm, and mapping Java exceptions to Python's Exception hierarchy. The `run` function acts as the requested entr",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 18,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-18",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "12a"
+          },
+          "expected": {
+            "id": "validator-visible-18",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-18",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'digit' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 62, in run\n  File \"candidate.py\", line 31, in calculate\n  File \"candidate.py\", line 52, in _calculate_modulus\n  File \"candidate.py\", line 14, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'digit' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "This implementation mirrors the Java Apache Commons Validator structure. It uses the `unicodedata.digit` function to replicate the behavior of `Character.getNumericValue()`, which is crucial for handling wide characters (like fullwidth digits) consistently across Python environments. The `to_int` helper ensures that we strictly adhere to the expected character-to-integer mapping defined by the Java source. The logic for `weighted_value` inside `LuhnCheckDigit` and the `_calculate_modulus` loop w",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 24,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-18",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "12a"
+          },
+          "expected": {
+            "id": "validator-visible-18",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-18",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'digit' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 63, in run\n  File \"candidate.py\", line 32, in calculate\n  File \"candidate.py\", line 53, in _calculate_modulus\n  File \"candidate.py\", line 13, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'digit' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": false,
+    "model_summary": "This module provides a faithful Python translation of the Java LuhnCheckDigit class. It implements the ModulusCheckDigit abstract logic, including the calculation loop and weighting strategy. Key implementation details: 1) It uses `unicodedata.digit` to replicate `Character.getNumericValue`, ensuring support for Unicode digits (like full-width numbers) while raising the required `CheckDigitException` for non-digits. 2) The `is_blank_or_null` utility correctly handles string trimming. 3) The `wei",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 4,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-4",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0"
+          },
+          "expected": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'digit' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 70, in run\n  File \"candidate.py\", line 23, in calculate\n  File \"candidate.py\", line 42, in _calculate_modulus\n  File \"candidate.py\", line 11, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'digit' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 3,
+    "accepted": false,
+    "model_summary": "This Python module implements the LuhnCheckDigit algorithm by mirroring the Java structure. It handles the `ModulusCheckDigit` logic by abstracting the `weighted_value` calculation into the concrete `LuhnCheckDigit` class. Key technical details: 1) It uses `unicodedata.digit` to replicate Java's `Character.getNumericValue()`. To avoid AttributeError issues seen in some environments (like older GraalPy versions), a helper wrapper `get_numeric_value` is used, which returns -1 for non-digit inputs,",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 21,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-8",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "7992739871"
+          },
+          "expected": {
+            "id": "validator-visible-8",
+            "status": "ok",
+            "value": "3"
+          },
+          "actual": {
+            "id": "validator-visible-8",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '7'",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 65, in run\n  File \"candidate.py\", line 34, in calculate\n  File \"candidate.py\", line 55, in _calculate_modulus\n  File \"candidate.py\", line 19, in to_int\ncandidate.CheckDigitException: Invalid Character[1] = '7'\n"
+            }
+          }
+        }
+      }
+    }
+  }
+]

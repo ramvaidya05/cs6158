@@ -1,0 +1,78 @@
+{
+  "code": "class DecoderException(Exception):\n    pass\n\n\ndef _to_digit(ch, index):\n    try:\n        digit = int(ch, 16)\n        return digit\n    except ValueError:\n        raise DecoderException(f\"Illegal hexadecimal character {ch} at index {index}\")\n\n\ndef encode(data, lower=True):\n    if data is None:\n        return \"\"\n    digits = \"0123456789abcdef\" if lower else \"0123456789ABCDEF\"\n    res = []\n    for b in data:\n        b = b & 0xFF\n        res.append(digits[(b >> 4) & 0x0F])\n        res.append(digits[b & 0x0F])\n    return \"\".join(res)\n\n\ndef decode(text):\n    if text is None:\n        return []\n    if isinstance(text, (bytes, bytearray)):\n        text = text.decode('utf-8')\n    \n    length = len(text)\n    if (length & 0x01) != 0:\n        raise DecoderException(\"Odd number of characters.\")\n    \n    out = []\n    for j in range(0, length, 2):\n        f = _to_digit(text[j], j) << 4\n        f = f | _to_digit(text[j + 1], j + 1)\n        out.append(f & 0xFF)\n    \n    return out\n",
+  "explanation": "The Java `Hex` class and related exception interfaces have been translated to a standalone Python module standard implementation.\n\n- `DecoderException` is defined as a custom Python exception.\n- `encode(data, lower)` takes a list/iterable of unsigned bytes and a boolean `lower` (defaulting to True, matching Java default lower-case encoding behavior) and returns a hexadecimal string.\n- `decode(text)` takes a hex string (or byte representation of hex string) and returns a list of unsigned bytes. It validates for odd-length inputs and invalid hexadecimal characters, raising `DecoderException` with the original Java exception messages upon failure.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.5-flash",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.6-flash",
+    "response_id": "SCsOa_rqMauQytMP58CaoQY",
+    "usage": {
+      "input_tokens": 2543,
+      "output_tokens": 525,
+      "thinking_tokens": 0,
+      "provider_usage": {
+        "promptTokenCount": 2543,
+        "candidatesTokenCount": 525,
+        "totalTokenCount": 3068,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2543
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 2.612
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"class DecoderException(Exception):\\n    pass\\n\\n\\ndef _to_digit(ch, index):\\n    try:\\n        digit = int(ch, 16)\\n        return digit\\n    except ValueError:\\n        raise DecoderException(f\\\"Illegal hexadecimal character {ch} at index {index}\\\")\\n\\n\\ndef encode(data, lower=True):\\n    if data is None:\\n        return \\\"\\\"\\n    digits = \\\"0123456789abcdef\\\" if lower else \\\"0123456789ABCDEF\\\"\\n    res = []\\n    for b in data:\\n        b = b & 0xFF\\n        res.append(digits[(b >> 4) & 0x0F])\\n        res.append(digits[b & 0x0F])\\n    return \\\"\\\".join(res)\\n\\n\\ndef decode(text):\\n    if text is None:\\n        return []\\n    if isinstance(text, (bytes, bytearray)):\\n        text = text.decode('utf-8')\\n    \\n    length = len(text)\\n    if (length & 0x01) != 0:\\n        raise DecoderException(\\\"Odd number of characters.\\\")\\n    \\n    out = []\\n    for j in range(0, length, 2):\\n        f = _to_digit(text[j], j) << 4\\n        f = f | _to_digit(text[j + 1], j + 1)\\n        out.append(f & 0xFF)\\n    \\n    return out\\n\",\n  \"explanation\": \"The Java `Hex` class and related exception interfaces have been translated to a standalone Python module standard implementation.\\n\\n- `DecoderException` is defined as a custom Python exception.\\n- `encode(data, lower)` takes a list/iterable of unsigned bytes and a boolean `lower` (defaulting to True, matching Java default lower-case encoding behavior) and returns a hexadecimal string.\\n- `decode(text)` takes a hex string (or byte representation of hex string) and returns a list of unsigned bytes. It validates for odd-length inputs and invalid hexadecimal characters, raising `DecoderException` with the original Java exception messages upon failure.\"\n}",
+              "thoughtSignature": "Eq0BCqoBAVjVB3tbikIrEigjPQ5YzLz1edB6w9+2PWwrmqhSvANmNViiFTSx/aF349dODEYHrfOL7FRohueo51Kf+IW3IfL8wPxhx+PR1insDeY8zObgg7+Ws9Ju8f7zVgf3svbSHav2APfBb0bAlDMxvZtD5nS0Lg6PTGNovAbdCdyx14H4vXZd/GpnRfk7+rT54i0NegVGNlFiKXJTUza0dQWyxxwixA5RObfHj4k="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2543,
+      "candidatesTokenCount": 525,
+      "totalTokenCount": 3068,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2543
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.6-flash",
+    "responseId": "SCsOa_rqMauQytMP58CaoQY",
+    "usage": {
+      "input_tokens": 2543,
+      "output_tokens": 525,
+      "thinking_tokens": 0,
+      "provider_usage": {
+        "promptTokenCount": 2543,
+        "candidatesTokenCount": 525,
+        "totalTokenCount": 3068,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2543
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

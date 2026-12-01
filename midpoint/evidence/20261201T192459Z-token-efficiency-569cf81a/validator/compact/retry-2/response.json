@@ -1,0 +1,81 @@
+{
+  "code": "import unicodedata\n\nclass CheckDigitException(Exception):\n    pass\n\ndef _is_java_digit(char):\n    # Java's char is a 16-bit UTF-16 code unit.\n    # Character.isDigit() in Java (when called with a char) returns true only for\n    # BMP characters that are digits.\n    # Specifically, it excludes supplementary characters (like \ud835\udfd9).\n    # Python strings are Unicode. If a character has a codepoint >= 0x10000,\n    # it cannot be a Java char.\n    if ord(char) >= 0x10000:\n        return False\n    return unicodedata.category(char) == 'Nd'\n\ndef _get_numeric_value(char):\n    # Character.getNumericValue() works for digits 0-9. \n    # We verify it matches digit category to mimic Java's strict digit check.\n    if _is_java_digit(char):\n        return int(char)\n    return -1\n\ndef is_blank_or_null(code):\n    return code is None or len(code.strip()) == 0\n\ndef to_int(character, left_pos):\n    val = _get_numeric_value(character)\n    if val >= 0:\n        return val\n    raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\ndef weighted_value(char_value, right_pos):\n    position_weight = [2, 1]\n    weight = position_weight[right_pos % 2]\n    weighted_val = char_value * weight\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\n\ndef calculate_modulus(code, includes_check_digit):\n    modulus = 10\n    total = 0\n    # Java String.length() counts 16-bit code units.\n    # We must ensure we iterate correctly if supplementary chars existed (though rejected by is_digit).\n    # For this implementation, we assume strings are composed of BMP characters per Java char logic.\n    lth = len(code) + (0 if includes_check_digit else 1)\n    for i, char in enumerate(code):\n        left_pos = i + 1\n        right_pos = lth - i\n        char_value = to_int(char, left_pos)\n        total += weighted_value(char_value, right_pos)\n    if total == 0:\n        raise CheckDigitException(\"Invalid code, sum is zero\")\n    return total % modulus\n\ndef calculate(code):\n    if is_blank_or_null(code):\n        raise CheckDigitException(\"Code is missing\")\n    modulus_result = calculate_modulus(code, False)\n    modulus = 10\n    char_value = (modulus - modulus_result) % modulus\n    if 0 <= char_value <= 9:\n        return str(char_value)\n    raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\ndef is_valid(code):\n    if is_blank_or_null(code):\n        return False\n    try:\n        modulus_result = calculate_modulus(code, True)\n        return modulus_result == 0\n    except CheckDigitException:\n        return False\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        try:\n            return calculate(data)\n        except CheckDigitException as e:\n            raise ValueError(str(e))\n    elif operation == \"isValid\":\n        return is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "The failure was caused by Python's `unicodedata.category` incorrectly identifying supplementary plane characters (like the math digit used in the test case) as 'Nd' (digit), whereas Java's `char` type (UTF-16) only supports the Basic Multilingual Plane (BMP). By explicitly adding an `ord(char) >= 0x10000` check to `_is_java_digit`, we enforce that only BMP digits are accepted, faithfully replicating Java's strict `Character.isDigit` semantics and causing the test cases to correctly raise exceptions.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "Mh8Pa8_CMeCpxdIPoLz1KQ",
+    "usage": {
+      "input_tokens": 2967,
+      "output_tokens": 1130,
+      "thinking_tokens": 100,
+      "provider_usage": {
+        "promptTokenCount": 2967,
+        "candidatesTokenCount": 1030,
+        "totalTokenCount": 4097,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2967
+          }
+        ],
+        "thoughtsTokenCount": 100,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 3.296
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import unicodedata\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef _is_java_digit(char):\\n    # Java's char is a 16-bit UTF-16 code unit.\\n    # Character.isDigit() in Java (when called with a char) returns true only for\\n    # BMP characters that are digits.\\n    # Specifically, it excludes supplementary characters (like \\uD835\\uDFD9).\\n    # Python strings are Unicode. If a character has a codepoint >= 0x10000,\\n    # it cannot be a Java char.\\n    if ord(char) >= 0x10000:\\n        return False\\n    return unicodedata.category(char) == 'Nd'\\n\\ndef _get_numeric_value(char):\\n    # Character.getNumericValue() works for digits 0-9. \\n    # We verify it matches digit category to mimic Java's strict digit check.\\n    if _is_java_digit(char):\\n        return int(char)\\n    return -1\\n\\ndef is_blank_or_null(code):\\n    return code is None or len(code.strip()) == 0\\n\\ndef to_int(character, left_pos):\\n    val = _get_numeric_value(character)\\n    if val >= 0:\\n        return val\\n    raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\ndef weighted_value(char_value, right_pos):\\n    position_weight = [2, 1]\\n    weight = position_weight[right_pos % 2]\\n    weighted_val = char_value * weight\\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\\n\\ndef calculate_modulus(code, includes_check_digit):\\n    modulus = 10\\n    total = 0\\n    # Java String.length() counts 16-bit code units.\\n    # We must ensure we iterate correctly if supplementary chars existed (though rejected by is_digit).\\n    # For this implementation, we assume strings are composed of BMP characters per Java char logic.\\n    lth = len(code) + (0 if includes_check_digit else 1)\\n    for i, char in enumerate(code):\\n        left_pos = i + 1\\n        right_pos = lth - i\\n        char_value = to_int(char, left_pos)\\n        total += weighted_value(char_value, right_pos)\\n    if total == 0:\\n        raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n    return total % modulus\\n\\ndef calculate(code):\\n    if is_blank_or_null(code):\\n        raise CheckDigitException(\\\"Code is missing\\\")\\n    modulus_result = calculate_modulus(code, False)\\n    modulus = 10\\n    char_value = (modulus - modulus_result) % modulus\\n    if 0 <= char_value <= 9:\\n        return str(char_value)\\n    raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\ndef is_valid(code):\\n    if is_blank_or_null(code):\\n        return False\\n    try:\\n        modulus_result = calculate_modulus(code, True)\\n        return modulus_result == 0\\n    except CheckDigitException:\\n        return False\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        try:\\n            return calculate(data)\\n        except CheckDigitException as e:\\n            raise ValueError(str(e))\\n    elif operation == \\\"isValid\\\":\\n        return is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"The failure was caused by Python's `unicodedata.category` incorrectly identifying supplementary plane characters (like the math digit used in the test case) as 'Nd' (digit), whereas Java's `char` type (UTF-16) only supports the Basic Multilingual Plane (BMP). By explicitly adding an `ord(char) >= 0x10000` check to `_is_java_digit`, we enforce that only BMP digits are accepted, faithfully replicating Java's strict `Character.isDigit` semantics and causing the test cases to correctly raise exceptions.\"\n}",
+              "thoughtSignature": "EvsECvgEAVjVB3uuk9KDebAw+jFeu+HtR8PpRnd9zSm/YJOh5iiIkA+2sol7zH/8ir4Yp+JXf5POHxJKYwrOEFy0ejRxmrHwCmo9xE8KtfdhIt4mTOCFnrFF37x+x55aW54Xl+wz7516dSEv9TKQt3GblTsfvCkzAAGFeHc8eYAl47/H5xzg3NAptw92mdT8zaFWO9enzcr1gaq0w1OjKvAWnzIb9O03yIgYUJmTqbPsNMzOkHYY8MRYk2Xbg+v8IBM623wobvco2ngnWFlT04+PYh3vs+nMtMxwLevjm6bjOoVD+nXGVmUG9Arm7N2Gl5y6nZScDMwsxWlenUWB4zUrBfxiFUT6AI/Ro7eoYIwctepC5uFb6jX/o9NRPnu8KzhJ/Q/oG+zgRFrFIrfL0XSK81/zaTi4+GUNLz81m/Ax5mHkhVUmOpepTdVpdCwyBSlLW43rsbfzxO5o9+fQevVUo2WivgjKNq5VFYcK/EJc8shUZleBsmJI9bR2oDOlnuYIA4eq1EodSKKNhBtRpsdAdBH3vXj7dT1Cav5msb3yAdzSuaTiYxWdzYl8jMwIvZj724iPAVHloMbp3O+bRZJZZ+pR/JtHOtNG4wlNLjTWh/inMf7rh0gGIhCOnflDpvB96ngoXdkcC0eLq5gjiNa742O1d20/tIFJ/koXA/0tF8uTnJYkec21uICJGUDBFX8G2NYmrV5sL0d2rC1XSxHAT/b7Wf2oWItE8ZgMEQNwUrmJTm/AkjVl+Vndgj/BduoGxY3l7ZGNmSEAgpamDadKBc64Uv8YGsEfQjpZlHrETkDV2ABVQdpiesxordd4r1IFL5yiKolSGrrtK64="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2967,
+      "candidatesTokenCount": 1030,
+      "totalTokenCount": 4097,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2967
+        }
+      ],
+      "thoughtsTokenCount": 100,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "Mh8Pa8_CMeCpxdIPoLz1KQ",
+    "usage": {
+      "input_tokens": 2967,
+      "output_tokens": 1130,
+      "thinking_tokens": 100,
+      "provider_usage": {
+        "promptTokenCount": 2967,
+        "candidatesTokenCount": 1030,
+        "totalTokenCount": 4097,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2967
+          }
+        ],
+        "thoughtsTokenCount": 100,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

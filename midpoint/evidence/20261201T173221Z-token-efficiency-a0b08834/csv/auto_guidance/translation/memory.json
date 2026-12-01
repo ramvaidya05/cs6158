@@ -1,0 +1,67 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python module faithfully implements the core mechanics of Apache Commons CSV 1.10.0. It defines a `CSVFormat` configuration object that enforces basic constraints like non-empty delimiters and validates character usage. The `parse_csv` function implements a streaming character state machine to process records, handling quotes, delimiters, and null strings. The `print_csv` function handles record serialization, applying quoting rules based on the presence of control characters. Both entry po",
+    "runtimes": {
+      "cpython": {
+        "passed": 47,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 47,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

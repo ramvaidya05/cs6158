@@ -1,0 +1,5547 @@
+[
+  {
+    "id": "upstream-cli-001-ArgumentStartingWithHyphen",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b",
+            "-foo"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-002-Bursting",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-acbtoast",
+            "foo",
+            "bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-003-DoubleDash1",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--copt",
+            "--",
+            "-b",
+            "toast"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-004-LongOptionQuoteHandling",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--bfile",
+            "\"quoted string\""
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-005-LongOptionWithEqualsQuoteHandling",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--bfile=\"quoted string\""
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-006-MissingArg",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-007-MissingArgWithBursting",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-acb"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-008-Multiple",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-c",
+            "foobar",
+            "-b",
+            "toast"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-009-MultipleWithLong",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--copt",
+            "foobar",
+            "--bfile",
+            "toast"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-010-NegativeArgument",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b",
+            "-1"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-011-ShortOptionConcatenatedQuoteHandling",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b\"quoted string\""
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-012-ShortOptionQuoteHandling",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b",
+            "\"quoted string\""
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-013-SimpleLong",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--enable-a",
+            "--bfile",
+            "toast",
+            "foo",
+            "bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-014-SimpleShort",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-a",
+            "-b",
+            "toast",
+            "foo",
+            "bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-015-SingleDash",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--copt",
+            "-b",
+            "-",
+            "-a",
+            "-"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-016-StopAtExpectedArg",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b",
+            "foo"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-017-StopAtNonOptionLong",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--zop==1",
+            "-abtoast",
+            "--b=bar"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-018-StopAtNonOptionShort",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-z",
+            "-a",
+            "-btoast"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-019-StopAtUnexpectedArg",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-c",
+            "foober",
+            "-b",
+            "toast"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-020-StopBursting",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-azc"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-021-StopBursting2",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-c",
+            "foobar",
+            "-btoast"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-022-UnrecognizedOption",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-a",
+            "-d",
+            "-b",
+            "toast",
+            "foo",
+            "bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-023-UnrecognizedOptionWithBursting",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oc",
+        "args": [
+          "c",
+          "copt",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oc"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-adbtoast",
+            "foo",
+            "bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "c"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "copt"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-024-LongWithEqualDoubleDash",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--foo=bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-025-LongWithEqualSingleDash",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-foo=bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-026-LongWithoutEqualDoubleDash",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--foobar"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-027-LongWithoutEqualSingleDash",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-foobar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-028-ShortWithEqual",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-f=bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-029-ShortWithoutEqual",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-fbar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-030-ShortWithUnexpectedArgument",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-f=bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-031-LongWithUnexpectedArgument1",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--foo=bar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-032-LongWithUnexpectedArgument2",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-foobar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-033-AmbiguousLongWithoutEqualSingleDash",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "of",
+        "args": [
+          "f",
+          "foo",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "call",
+        "on": "of",
+        "method": "setOptionalArg",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bar",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "call",
+        "on": "ob",
+        "method": "setOptionalArg",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "of"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b",
+            "-foobar"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "foo"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "f"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bar"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-034-OptionAndRequiredOption",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "call",
+        "on": "ob",
+        "method": "setRequired",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-a",
+            "-b",
+            "file"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-035-WithRequiredOption",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "call",
+        "on": "ob",
+        "method": "setRequired",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b",
+            "file"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-036-MissingRequiredOption",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "enable-a",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "bfile",
+          true,
+          ""
+        ]
+      },
+      {
+        "op": "call",
+        "on": "ob",
+        "method": "setRequired",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-a"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "enable-a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "bfile"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-037-OptionGroup-adapted",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "alpha",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "beta",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "OptionGroup",
+        "save": "group",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOptionGroup",
+        "args": [
+          {
+            "ref": "group"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-b"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "getSelected",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "getNames",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "upstream-cli-038-OptionGroupBoth-adapted",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "oa",
+        "args": [
+          "a",
+          "alpha",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "ob",
+        "args": [
+          "b",
+          "beta",
+          false,
+          ""
+        ]
+      },
+      {
+        "op": "new",
+        "class": "OptionGroup",
+        "save": "group",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "oa"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "ob"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOptionGroup",
+        "args": [
+          {
+            "ref": "group"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-a",
+            "-b"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "a"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "b"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "getSelected",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "getNames",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  }
+]

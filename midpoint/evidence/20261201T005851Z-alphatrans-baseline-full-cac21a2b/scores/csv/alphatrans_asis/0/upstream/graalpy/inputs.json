@@ -1,0 +1,707 @@
+[
+  {
+    "id": "upstream-csv-000",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "one,two,three\n'',''\n/',/'\n'/'','/''\n'''',''''\n/,,/,\n//,//\n'//','//'\n   8   ,   \"quoted \"\" /\" // string\"   \n9,   /\n   \n",
+    "config": {
+      "quote": "'",
+      "ignore_empty_lines": true,
+      "record_separator": "\r\n",
+      "escape": "/"
+    }
+  },
+  {
+    "id": "upstream-csv-001",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": " , , \n \t ,  , \n // , /, , /,\n",
+    "config": {
+      "quote": null,
+      "ignore_empty_lines": true,
+      "record_separator": "\r\n",
+      "escape": "/"
+    }
+  },
+  {
+    "id": "upstream-csv-002",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "foo\rbaar,\rhello,world\r,kanu",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-003",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "foo\r\nbaar,\r\nhello,world\r\n,kanu",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-004",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "foo\nbaar,\nhello,world\n,kanu",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-005",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a,b#\n\"\n\",\" \",#\n#,\"\"\n# Final comment\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-006",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\n\r\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-007",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\n\r\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-008",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\n\n\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-009",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\n\n\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-010",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\"\"\r\n\r\n\r\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-011",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\"\"\r\n\r\n\r\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-012",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\"\"\n\n\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-013",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\"\"\n\n\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-014",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\r\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-015",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\r\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-016",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-017",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-018",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\"\"\r\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-019",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\"\"\r\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-020",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\"\"",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-021",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\"\"",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-022",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-023",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-024",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\"\"\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-025",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "hello,\r\n\r\nworld,\"\"\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-026",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "value1,value2,value3,value4\r\na,b,c,d\r\n  x,,,\r\n\r\n\"\"\"hello\"\"\",\"  \"\"world\"\"\",\"abc\ndef\",\r\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-027",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "foo,baar\r\n\r\nhello,\r\n\r\nworld,\r\n",
+    "config": {
+      "ignore_empty_lines": false
+    }
+  },
+  {
+    "id": "upstream-csv-028",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\nfoo,baar\n\r\n,\n\n,world\r\n\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-029",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a,b,c,d\n a , b , 1 2 \n\"foo baar\", b,\n   \"foo\n,,\n\"\",,\n\"\"\",d,e\n",
+    "config": {
+      "ignore_surrounding_spaces": true
+    }
+  },
+  {
+    "id": "upstream-csv-030",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a,b,c,d",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-031",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a!,b!,c,xyz",
+    "config": {
+      "escape": "!"
+    }
+  },
+  {
+    "id": "upstream-csv-032",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "'a,b,c',xyz",
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-033",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "'a?,b?,c?d',xyz",
+    "config": {
+      "quote": "'",
+      "escape": "?"
+    }
+  },
+  {
+    "id": "upstream-csv-034",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "'a,b,c'abc,xyz",
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-035",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a,a,a\n\" 1 \",\" 2 \",\" 3 \"\nx,y,z",
+    "config": {
+      "trim": true
+    }
+  },
+  {
+    "id": "upstream-csv-036",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"a\r\n1\",\"a\r\n2\"\r\n\"b\r\n1\",\"b\r\n2\"\r\n\"c\r\n1\",\"c\r\n2\"",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-037",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a,b,c\r\n1,2,3\r\nx,y,z\r\n",
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-038",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b,c",
+        "xyz"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-039",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b,c",
+        "xyz"
+      ]
+    ],
+    "config": {
+      "escape": "!",
+      "quote_mode": "NONE"
+    }
+  },
+  {
+    "id": "upstream-csv-040",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b,c",
+        "xyz"
+      ]
+    ],
+    "config": {
+      "escape": "!",
+      "quote": null
+    }
+  },
+  {
+    "id": "upstream-csv-041",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b,c",
+        "xyz"
+      ]
+    ],
+    "config": {
+      "quote": null
+    }
+  },
+  {
+    "id": "upstream-csv-042",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a\rb\nc",
+        "x\fy\bz"
+      ]
+    ],
+    "config": {
+      "quote": null,
+      "escape": "!"
+    }
+  },
+  {
+    "id": "upstream-csv-043",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a\rb\nc",
+        "x\fy\bz"
+      ]
+    ],
+    "config": {
+      "quote": null
+    }
+  },
+  {
+    "id": "upstream-csv-044",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a\rb\nc",
+        "x\by\fz"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-045",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "\\"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-046",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "\\"
+      ]
+    ],
+    "config": {
+      "escape": null
+    }
+  },
+  {
+    "id": "upstream-csv-047",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "\\\r"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-048",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "\\\r"
+      ]
+    ],
+    "config": {
+      "escape": null
+    }
+  },
+  {
+    "id": "upstream-csv-049",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "X\\\r"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-050",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "X\\\r"
+      ]
+    ],
+    "config": {
+      "escape": null
+    }
+  },
+  {
+    "id": "upstream-csv-051",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "\\\\"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-052",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "\\\\"
+      ]
+    ],
+    "config": {
+      "escape": null
+    }
+  },
+  {
+    "id": "upstream-csv-053",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-054",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-055",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b",
+        "b"
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-056",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a \"c\" b",
+        "d"
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-057",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a\tb",
+        "c"
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "upstream-csv-058",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "config": {
+      "delimiter": "\t"
+    }
+  },
+  {
+    "id": "upstream-csv-059",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b",
+        "c"
+      ]
+    ],
+    "config": {
+      "delimiter": "\t"
+    }
+  },
+  {
+    "id": "upstream-csv-060",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a\tb",
+        "c"
+      ]
+    ],
+    "config": {
+      "delimiter": "\t"
+    }
+  },
+  {
+    "id": "upstream-csv-061",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      [
+        "x",
+        "y",
+        "z"
+      ]
+    ],
+    "config": {
+      "quote": null
+    }
+  },
+  {
+    "id": "upstream-csv-062",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a",
+        null,
+        "b"
+      ]
+    ],
+    "config": {
+      "null_string": "NULL"
+    }
+  },
+  {
+    "id": "upstream-csv-063",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "abc",
+        "xyz"
+      ]
+    ],
+    "config": {
+      "quote": null,
+      "escape": "!"
+    }
+  },
+  {
+    "id": "upstream-csv-064",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "abc"
+      ]
+    ],
+    "config": {
+      "quote": "'"
+    }
+  },
+  {
+    "id": "upstream-csv-065",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "r1c1",
+        "r1c2"
+      ],
+      [
+        "r2c1",
+        "r2c2"
+      ]
+    ],
+    "config": {
+      "record_separator": "\n"
+    }
+  }
+]

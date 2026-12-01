@@ -1,0 +1,210 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The implementation translates the Java hierarchy by creating a base class 'ModulusCheckDigit' and a concrete 'LuhnCheckDigit'. Java's 'CheckDigitException' is mapped to a custom Python exception class. 'GenericValidator.isBlankOrNull' is implemented as a helper function. The 'weighted_value' logic uses Python's standard modulo and arithmetic operators which handle the integer math identical to Java for these ranges. The 'run' function acts as the interface, mapping the 'calculate' operation to t",
+    "runtimes": {
+      "cpython": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "This implementation mirrors the Apache Commons Validator LuhnCheckDigit by subclassing a ModulusCheckDigit base. Crucially, I replaced the simple digit check with `unicodedata.numeric()`, which correctly handles non-ASCII digit characters (like Fullwidth digits or Arabic-Indic digits) as `Character.getNumericValue()` does in Java. The modulus and weighted sum logic is kept consistent with Java's integer operations. The `run` function safely translates Java exceptions to standard Python ValueErro",
+    "runtimes": {
+      "cpython": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 4,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-4",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0"
+          },
+          "expected": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'numeric' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 81, in run\n  File \"candidate.py\", line 51, in calculate\n  File \"candidate.py\", line 41, in calculate_modulus\n  File \"candidate.py\", line 20, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'numeric' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": false,
+    "model_summary": "The implementation mirrors the Java hierarchy by defining a 'ModulusCheckDigit' base class and a 'LuhnCheckDigit' subclass. To handle Java's 'Character.getNumericValue()' correctly, which supports various Unicode digit representations (like Fullwidth or Arabic-Indic), the 'to_int' method utilizes 'unicodedata.numeric()'. This replaces the simple range check which failed on these specific Unicode digits. The 'run' function interfaces with the 'LuhnCheckDigit' instance, correctly mapping the reque",
+    "runtimes": {
+      "cpython": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 4,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-4",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0"
+          },
+          "expected": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'numeric' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 79, in run\n  File \"candidate.py\", line 50, in calculate\n  File \"candidate.py\", line 40, in calculate_modulus\n  File \"candidate.py\", line 19, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'numeric' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 3,
+    "accepted": false,
+    "model_summary": "The implementation recreates the Java Modulus/Luhn logic. Key technical choices include using 'unicodedata.numeric()' to faithfully mirror 'Character.getNumericValue()', which is necessary for handling Unicode digit characters correctly as required by the test cases. To ensure portability and compatibility with restricted environments, we strictly use standard library functions. The 'to_int' method performs manual validation against 'is_integer()' to distinguish digits from non-numeric or fracti",
+    "runtimes": {
+      "cpython": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 4,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-4",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0"
+          },
+          "expected": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'numeric' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 75, in run\n  File \"candidate.py\", line 46, in calculate\n  File \"candidate.py\", line 36, in calculate_modulus\n  File \"candidate.py\", line 15, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'numeric' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  }
+]

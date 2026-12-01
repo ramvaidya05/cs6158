@@ -1,0 +1,23 @@
+{
+  "cpython312": {
+    "status": "execution_error",
+    "total": 101,
+    "passed": 0,
+    "failures": [],
+    "detail": "Traceback (most recent call last):\n  File \"/runner/worker.py\", line 19, in <module>\n    main()\n  File \"/runner/worker.py\", line 15, in main\n    exec(compile((folder / \"guest_driver.py\").read_text(), \"guest_driver.py\", \"exec\"), scope)\n  File \"guest_driver.py\", line 88, in <module>\n  File \"guest_driver.py\", line 5, in evaluate_candidate\n  File \"candidate.py\", line 161, in <module>\n  File \"candidate.py\", line 255, in ExtendedBufferedReader\nRuntimeError: super(): no arguments\n"
+  },
+  "graalpy": {
+    "status": "execution_error",
+    "total": 101,
+    "passed": 0,
+    "failures": [],
+    "detail": "Exception in thread \"main\" RuntimeError: RuntimeError: super(): no arguments\n\tat <python> ExtendedBufferedReader(Unknown)\n\tat <python> <module>(Unknown)\n\tat <python> evaluate_candidate(Unknown)\n\tat <python> <module>(Unknown)\n\tat org.graalvm.polyglot.Context.eval(Context.java:449)\n\tat lab.GuestHarness.main(GuestHarness.java:32)\n"
+  },
+  "cpython311": {
+    "status": "execution_error",
+    "total": 101,
+    "passed": 0,
+    "failures": [],
+    "detail": "Traceback (most recent call last):\n  File \"/runner/worker.py\", line 19, in <module>\n    main()\n  File \"/runner/worker.py\", line 15, in main\n    exec(compile((folder / \"guest_driver.py\").read_text(), \"guest_driver.py\", \"exec\"), scope)\n  File \"guest_driver.py\", line 88, in <module>\n  File \"guest_driver.py\", line 5, in evaluate_candidate\n  File \"candidate.py\", line 161, in <module>\n  File \"candidate.py\", line 255, in ExtendedBufferedReader\nRuntimeError: super(): no arguments\n"
+  }
+}

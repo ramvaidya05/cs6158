@@ -1,0 +1,53 @@
+{
+  "suites": {
+    "csv": {
+      "path": "evaluation-suites/csv.json",
+      "sha256": "9aebd715a23e390e74cbe675020a6e30a018e2dc338461a73715a5cd8906b70a",
+      "source": "20261121T232749Z-csv-v2-main-d4aa60a3/evaluation-suite.json",
+      "counts": {
+        "visible": 112,
+        "holdout": 48
+      }
+    },
+    "validator": {
+      "path": "evaluation-suites/validator.json",
+      "sha256": "d1a27b59551bba32d2f886ed36baa26db214402a41efb2f82082d2576c273906",
+      "source": "20261123T015139Z-validator-paired-diagnosis-7c6aa7be/frozen-suite.json",
+      "counts": {
+        "visible": 116,
+        "holdout": 50
+      }
+    }
+  },
+  "split_policy": "Approximately 70% development and 30% holdout. Validator groups both operations by input value.",
+  "model": "gemini-3.1-flash-lite",
+  "arms": [
+    "full",
+    "compact",
+    "auto_guidance"
+  ],
+  "repair_memory": true,
+  "conditions_by_library": {
+    "csv": [
+      "full",
+      "compact",
+      "auto_guidance"
+    ],
+    "validator": [
+      "full",
+      "compact",
+      "auto_guidance"
+    ]
+  },
+  "attempts_per_arm": 4,
+  "max_repair_calls_per_arm": 3,
+  "guidance_input": "compact source and the same API contract as translation",
+  "selection_policy": "Increase total development passes without decreasing either runtime's count",
+  "max_study_calls": 53,
+  "minimum_request_interval_seconds": 13.0,
+  "per_arm_accounting_cap_usd": 2.3,
+  "rates_per_million_usd": [
+    0.75,
+    3.75
+  ]
+}

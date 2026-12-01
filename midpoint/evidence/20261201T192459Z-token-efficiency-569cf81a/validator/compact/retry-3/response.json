@@ -1,0 +1,81 @@
+{
+  "code": "import unicodedata\n\nclass CheckDigitException(Exception):\n    pass\n\ndef _is_java_digit(char):\n    # Java's Character.isDigit(char) returns true only for characters where\n    # Unicode category is 'Nd' AND the character is in the BMP (Basic Multilingual Plane).\n    # Java 'char' is a 16-bit UTF-16 unit. Supplementary characters (codepoint >= 0x10000)\n    # cannot be represented as a single char in Java, and Character.isDigit(char) \n    # logic specifically behaves as if checking only the BMP.\n    if ord(char) >= 0x10000:\n        return False\n    return unicodedata.category(char) == 'Nd'\n\ndef _get_numeric_value(char):\n    # Character.getNumericValue() in Java handles digits, but we only care about\n    # valid digit characters as verified by _is_java_digit.\n    if _is_java_digit(char):\n        return int(char)\n    return -1\n\ndef is_blank_or_null(code):\n    return code is None or len(code.strip()) == 0\n\ndef to_int(character, left_pos):\n    val = _get_numeric_value(character)\n    if val >= 0:\n        return val\n    raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\ndef weighted_value(char_value, right_pos):\n    # POSITION_WEIGHT = {2, 1}\n    # ModulusCheckDigit uses rightPos (1-based) to index weight.\n    position_weight = [2, 1]\n    weight = position_weight[right_pos % 2]\n    weighted_val = char_value * weight\n    # Luhn formula: if result > 9, subtract 9.\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\n\ndef calculate_modulus(code, includes_check_digit):\n    modulus = 10\n    total = 0\n    # Java String.length() counts 16-bit code units.\n    lth = len(code) + (0 if includes_check_digit else 1)\n    for i, char in enumerate(code):\n        left_pos = i + 1\n        right_pos = lth - i\n        char_value = to_int(char, left_pos)\n        total += weighted_value(char_value, right_pos)\n    if total == 0:\n        raise CheckDigitException(\"Invalid code, sum is zero\")\n    return total % modulus\n\ndef calculate(code):\n    if is_blank_or_null(code):\n        raise CheckDigitException(\"Code is missing\")\n    modulus_result = calculate_modulus(code, False)\n    modulus = 10\n    char_value = (modulus - modulus_result) % modulus\n    if 0 <= char_value <= 9:\n        return str(char_value)\n    raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\ndef is_valid(code):\n    if is_blank_or_null(code):\n        return False\n    try:\n        modulus_result = calculate_modulus(code, True)\n        return modulus_result == 0\n    except CheckDigitException:\n        return False\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        try:\n            return calculate(data)\n        except CheckDigitException as e:\n            raise ValueError(str(e))\n    elif operation == \"isValid\":\n        return is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This translation implements the Luhn check digit algorithm by adhering to the Apache Commons Validator structure. It correctly handles the Java-specific nuances of `Character.isDigit` and `char` semantics by restricting validation to characters within the Basic Multilingual Plane (BMP) using `ord(char) < 0x10000`, ensuring that supplementary characters (which cannot exist as a single Java `char`) do not trigger incorrect logic. The positional weighting and modulo arithmetic are faithfully reproduced from `LuhnCheckDigit` and `ModulusCheckDigit`.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "TB8Pa6iNMOyg5NoP2PWS2Ag",
+    "usage": {
+      "input_tokens": 2870,
+      "output_tokens": 1128,
+      "thinking_tokens": 98,
+      "provider_usage": {
+        "promptTokenCount": 2870,
+        "candidatesTokenCount": 1030,
+        "totalTokenCount": 3998,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2870
+          }
+        ],
+        "thoughtsTokenCount": 98,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 3.125
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import unicodedata\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef _is_java_digit(char):\\n    # Java's Character.isDigit(char) returns true only for characters where\\n    # Unicode category is 'Nd' AND the character is in the BMP (Basic Multilingual Plane).\\n    # Java 'char' is a 16-bit UTF-16 unit. Supplementary characters (codepoint >= 0x10000)\\n    # cannot be represented as a single char in Java, and Character.isDigit(char) \\n    # logic specifically behaves as if checking only the BMP.\\n    if ord(char) >= 0x10000:\\n        return False\\n    return unicodedata.category(char) == 'Nd'\\n\\ndef _get_numeric_value(char):\\n    # Character.getNumericValue() in Java handles digits, but we only care about\\n    # valid digit characters as verified by _is_java_digit.\\n    if _is_java_digit(char):\\n        return int(char)\\n    return -1\\n\\ndef is_blank_or_null(code):\\n    return code is None or len(code.strip()) == 0\\n\\ndef to_int(character, left_pos):\\n    val = _get_numeric_value(character)\\n    if val >= 0:\\n        return val\\n    raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\ndef weighted_value(char_value, right_pos):\\n    # POSITION_WEIGHT = {2, 1}\\n    # ModulusCheckDigit uses rightPos (1-based) to index weight.\\n    position_weight = [2, 1]\\n    weight = position_weight[right_pos % 2]\\n    weighted_val = char_value * weight\\n    # Luhn formula: if result > 9, subtract 9.\\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\\n\\ndef calculate_modulus(code, includes_check_digit):\\n    modulus = 10\\n    total = 0\\n    # Java String.length() counts 16-bit code units.\\n    lth = len(code) + (0 if includes_check_digit else 1)\\n    for i, char in enumerate(code):\\n        left_pos = i + 1\\n        right_pos = lth - i\\n        char_value = to_int(char, left_pos)\\n        total += weighted_value(char_value, right_pos)\\n    if total == 0:\\n        raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n    return total % modulus\\n\\ndef calculate(code):\\n    if is_blank_or_null(code):\\n        raise CheckDigitException(\\\"Code is missing\\\")\\n    modulus_result = calculate_modulus(code, False)\\n    modulus = 10\\n    char_value = (modulus - modulus_result) % modulus\\n    if 0 <= char_value <= 9:\\n        return str(char_value)\\n    raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\ndef is_valid(code):\\n    if is_blank_or_null(code):\\n        return False\\n    try:\\n        modulus_result = calculate_modulus(code, True)\\n        return modulus_result == 0\\n    except CheckDigitException:\\n        return False\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        try:\\n            return calculate(data)\\n        except CheckDigitException as e:\\n            raise ValueError(str(e))\\n    elif operation == \\\"isValid\\\":\\n        return is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"This translation implements the Luhn check digit algorithm by adhering to the Apache Commons Validator structure. It correctly handles the Java-specific nuances of `Character.isDigit` and `char` semantics by restricting validation to characters within the Basic Multilingual Plane (BMP) using `ord(char) < 0x10000`, ensuring that supplementary characters (which cannot exist as a single Java `char`) do not trigger incorrect logic. The positional weighting and modulo arithmetic are faithfully reproduced from `LuhnCheckDigit` and `ModulusCheckDigit`.\"\n}",
+              "thoughtSignature": "EsoECscEAVjVB3v4/RW1vtKJlcRI0glNXfj9e3F/it3NUyjTpHYPk0G1QwewNnsZbZdQQZKLuoRWof3gFzaCXIWzYwN3OudpUQWrN9qet2JAS48cRt4SIRnL2sPbVi4znsKPFS37j8iY9TDvEKzbppF5I6mDQbqo8czcoJRgS+O5V8HoWYYTS0lgYLw1XrRc4azRf+uyAMFfvCDlNk+ku/mC6FjLD4ZkfTSgefL9ewKQ9BOOQzhsxrBziyqRxBB/Zn6v9AaSxjZEIMDO/uYkgR7izRkd/Jc5F71ZlhmcBZdczWtYz7A4wsw49RkxWlH3JFUVzFAQjWu5SdnHAqnC/i/eFohHT6rzVV2ESCDjMZWimUkSsIC1XkOtYTsGaTNV8PUPEtoWK58sI4J5ttq85z9/qzgBiSDfENGedVx8WwVEVDzr3Ca8fJCsLqM/7UwEzd0d8cnsOiQd4PvFidLeigKDFub3bCgf0JDl/Civ2+ZL3Np8Vo4RibqjW9XNvja45emVDysVrsd3sjuqQo3IFRF+X8hADaPQDowBofnirxpHH7q2qegJlHYcyx3US+wweq/vG6nwT+iE+dAIp1aP/97T869V1YO3ecCW5UuO2GChxsH+66gVf71YLz8GthoQSLu16+vXVgpjmyUsaIsMYnt5tzeNu0W4G2E/fpkiQX4VRvfNT8Y5gTV8AU7EOYUJ+bha9IUBRBEMuW3oY0PNOvrsKQiBeARsqfNY2LX6F3cjHtadjVRftKnZl3uvv2EomT1zRaAQF/nWFZ9Mdg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2870,
+      "candidatesTokenCount": 1030,
+      "totalTokenCount": 3998,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2870
+        }
+      ],
+      "thoughtsTokenCount": 98,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "TB8Pa6iNMOyg5NoP2PWS2Ag",
+    "usage": {
+      "input_tokens": 2870,
+      "output_tokens": 1128,
+      "thinking_tokens": 98,
+      "provider_usage": {
+        "promptTokenCount": 2870,
+        "candidatesTokenCount": 1030,
+        "totalTokenCount": 3998,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2870
+          }
+        ],
+        "thoughtsTokenCount": 98,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

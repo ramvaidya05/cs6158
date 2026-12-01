@@ -1,0 +1,41 @@
+{
+  "suites": {
+    "csv": {
+      "path": "20261121T232749Z-csv-v2-main-d4aa60a3/evaluation-suite.json",
+      "sha256": "e13be5ca15628267df04222cbf21fe18240a37709ca8a864f76689e9d6905764"
+    },
+    "validator": {
+      "path": "20261123T015139Z-validator-paired-diagnosis-7c6aa7be/frozen-suite.json",
+      "sha256": "1690ad014d2ee091156affd283e9363bde9153304a79d97a313cd315887251dd"
+    }
+  },
+  "model": "gemini-3.1-flash-lite",
+  "arms": [
+    "full",
+    "compact",
+    "auto_guidance"
+  ],
+  "repair_memory": true,
+  "conditions_by_library": {
+    "csv": [
+      "full",
+      "compact",
+      "auto_guidance"
+    ],
+    "validator": [
+      "full",
+      "compact",
+      "auto_guidance"
+    ]
+  },
+  "attempts_per_arm": 4,
+  "max_repair_calls_per_arm": 3,
+  "guidance_input": "compact source and the same API contract as translation",
+  "max_study_calls": 56,
+  "minimum_request_interval_seconds": 13.0,
+  "per_arm_accounting_cap_usd": 2.4,
+  "rates_per_million_usd": [
+    0.75,
+    3.75
+  ]
+}

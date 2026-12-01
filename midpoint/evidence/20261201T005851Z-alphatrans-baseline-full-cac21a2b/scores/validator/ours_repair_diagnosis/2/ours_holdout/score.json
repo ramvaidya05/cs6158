@@ -1,0 +1,63 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 136,
+    "passed": 136,
+    "failures": [],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 136,
+    "passed": 133,
+    "failures": [
+      {
+        "case_id": "paired-held-121",
+        "expected": {
+          "id": "paired-held-121",
+          "status": "ok",
+          "value": false
+        },
+        "actual": {
+          "id": "paired-held-121",
+          "status": "exception",
+          "type": "CheckDigitException"
+        }
+      },
+      {
+        "case_id": "paired-held-123",
+        "expected": {
+          "id": "paired-held-123",
+          "status": "ok",
+          "value": false
+        },
+        "actual": {
+          "id": "paired-held-123",
+          "status": "exception",
+          "type": "CheckDigitException"
+        }
+      },
+      {
+        "case_id": "paired-held-125",
+        "expected": {
+          "id": "paired-held-125",
+          "status": "ok",
+          "value": false
+        },
+        "actual": {
+          "id": "paired-held-125",
+          "status": "exception",
+          "type": "CheckDigitException"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 136,
+    "passed": 136,
+    "failures": [],
+    "detail": ""
+  }
+}

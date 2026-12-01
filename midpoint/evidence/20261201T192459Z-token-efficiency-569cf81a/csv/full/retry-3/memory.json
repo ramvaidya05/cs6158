@@ -1,0 +1,234 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This module provides a faithful implementation of CSV parsing and printing logic consistent with Apache Commons CSV 1.10.0 requirements. It uses a state-machine approach within `parse_csv` to handle tokenization, supporting custom delimiters, quotes, escapes, and null string mappings. The `print_csv` function implements the requested quote modes ('ALL', 'MINIMAL', 'NON_NUMERIC', 'ALL_NON_NULL', 'NONE') and applies proper escaping based on the format configuration. Custom exceptions `CSVParseErro",
+    "runtimes": {
+      "cpython": {
+        "passed": 0,
+        "first_failure": {
+          "status": "memory_limit",
+          "detail": ""
+        }
+      },
+      "graal": {
+        "passed": 0,
+        "first_failure": {
+          "status": "timeout",
+          "detail": ""
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": true,
+    "model_summary": "This module provides a faithful CSV parser and printer. The parser uses a character-by-character state machine to handle quoting, escaping, and delimiters, ensuring correct parsing of records. The printer applies specific quote modes (ALL, MINIMAL, etc.) and handles proper escaping for delimiters and quotes, ensuring the exact output format requirements are met.",
+    "runtimes": {
+      "cpython": {
+        "passed": 52,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-006",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"say \"\"hi\"\"\",end",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say \"hi\"",
+                "end"
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say hi",
+                "end"
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 52,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-006",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"say \"\"hi\"\"\",end",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say \"hi\"",
+                "end"
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say hi",
+                "end"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": true,
+    "model_summary": "This module provides a faithful implementation of CSV parsing and printing logic consistent with Apache Commons CSV 1.10.0 requirements. The `parse_csv` function uses a state machine to correctly handle double quotes within encapsulated fields, strict quote validation, and configuration-driven whitespace handling. The `print_csv` function implements the required quote modes and handles escaping for delimiters and quotes, ensuring the exact output format requirements are met. It raises `CSVParseE",
+    "runtimes": {
+      "cpython": {
+        "passed": 64,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 64,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 3,
+    "accepted": false,
+    "model_summary": "This module provides a faithful implementation of the requested Apache Commons CSV 1.10.0 behavior. The parser uses a character-by-character state machine to correctly handle delimiters, quotes, escapes, and whitespace handling according to the configuration. The printer enforces strict quote modes ('ALL', 'MINIMAL', 'NON_NUMERIC', etc.) and applies necessary escaping/quoting logic to ensure output is valid. Custom exceptions CSVParseError and IllegalArgumentException are used to reflect Java ex",
+    "runtimes": {
+      "cpython": {
+        "passed": 64,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "exception",
+            "type": "CSVParseError"
+          }
+        }
+      },
+      "graal": {
+        "passed": 64,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "exception",
+            "type": "CSVParseError"
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "suites": {
+    "cli": {
+      "path": "20261123T163218Z-cli-v4-context-4b9c4021/evaluation-suite.json",
+      "sha256": "7a6e6f5ec0bcc57890873eb510b33f0ef962203a6527061af1308804abf19a6a"
+    },
+    "csv": {
+      "path": "20261121T232749Z-csv-v2-main-d4aa60a3/evaluation-suite.json",
+      "sha256": "e13be5ca15628267df04222cbf21fe18240a37709ca8a864f76689e9d6905764"
+    },
+    "codec": {
+      "path": "20261121T230658Z-codec-hex-pilot/frozen-suite.json",
+      "sha256": "3013f592f85aa71bbba53911aec29a02095e8e781e7bff24c9389d555e4cec8e"
+    },
+    "validator": {
+      "path": "20261123T015139Z-validator-paired-diagnosis-7c6aa7be/frozen-suite.json",
+      "sha256": "1690ad014d2ee091156affd283e9363bde9153304a79d97a313cd315887251dd"
+    }
+  },
+  "model": "gemini-3.1-flash-lite",
+  "arms": [
+    "full",
+    "compact",
+    "auto_guidance"
+  ],
+  "attempts_per_arm": 4,
+  "max_repair_calls_per_arm": 3,
+  "guidance_input": "compact source and the same API contract as translation",
+  "max_study_calls": 40,
+  "minimum_request_interval_seconds": 13.0,
+  "per_arm_accounting_cap_usd": 1.8,
+  "rates_per_million_usd": [
+    0.75,
+    3.75
+  ]
+}

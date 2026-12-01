@@ -1,0 +1,102 @@
+{
+  "code": "import io\n\nclass CSVParseError(Exception):\n    pass\n\nclass IllegalArgumentException(Exception):\n    pass\n\nclass CSVFormat:\n    def __init__(self, config=None):\n        self.config = config or {}\n        self.delimiter = self.config.get('delimiter', ',')\n        self.quote = self.config.get('quote', '\"')\n        self.escape = self.config.get('escape', None)\n        self.record_separator = self.config.get('record_separator', '\\r\\n')\n        self.null_string = self.config.get('null_string', None)\n        self.quote_mode = self.config.get('quote_mode', 'MINIMAL')\n        self.ignore_empty_lines = self.config.get('ignore_empty_lines', True)\n        self.ignore_surrounding_spaces = self.config.get('ignore_surrounding_spaces', False)\n        self.trim = self.config.get('trim', False)\n\n        if not isinstance(self.ignore_empty_lines, bool) or not isinstance(self.ignore_surrounding_spaces, bool) or not isinstance(self.trim, bool):\n             raise IllegalArgumentException('Boolean settings must be boolean')\n        \n        valid_quote_modes = ['ALL', 'ALL_NON_NULL', 'MINIMAL', 'NON_NUMERIC', 'NONE']\n        if self.quote_mode not in valid_quote_modes:\n            raise IllegalArgumentException('Unknown quote_mode')\n\ndef parse_csv(text, config=None):\n    fmt = CSVFormat(config)\n    records = []\n    current_record = []\n    field = []\n    \n    idx = 0\n    length = len(text)\n    in_quotes = False\n    escaped = False\n\n    while idx < length:\n        char = text[idx]\n        \n        if escaped:\n            field.append(char)\n            escaped = False\n        elif fmt.escape and char == fmt.escape:\n            if idx + 1 < length:\n                escaped = True\n            else:\n                raise CSVParseError('EOF reached in escape sequence')\n        elif fmt.quote and char == fmt.quote:\n            if in_quotes:\n                if idx + 1 < length and text[idx + 1] == fmt.quote:\n                    field.append(fmt.quote)\n                    idx += 1\n                else:\n                    in_quotes = False\n            else:\n                if field:\n                    raise CSVParseError('Unexpected quote')\n                in_quotes = True\n        elif not in_quotes and char == fmt.delimiter:\n            val = ''.join(field)\n            if fmt.ignore_surrounding_spaces:\n                val = val.strip()\n            if fmt.null_string is not None and val == fmt.null_string:\n                val = None\n            current_record.append(val)\n            field = []\n        elif not in_quotes and (char == '\\n' or char == '\\r'):\n            val = ''.join(field)\n            if fmt.ignore_surrounding_spaces:\n                val = val.strip()\n            if fmt.null_string is not None and val == fmt.null_string:\n                val = None\n            current_record.append(val)\n            \n            if not (fmt.ignore_empty_lines and len(current_record) == 1 and current_record[0] == '' and not field):\n                records.append(current_record)\n            current_record = []\n            field = []\n            if char == '\\r' and idx + 1 < length and text[idx+1] == '\\n':\n                idx += 1\n        else:\n            field.append(char)\n        idx += 1\n        \n    if in_quotes:\n        raise CSVParseError('Unclosed quote')\n        \n    if field or current_record:\n        val = ''.join(field)\n        if fmt.ignore_surrounding_spaces:\n             val = val.strip()\n        if fmt.null_string is not None and val == fmt.null_string:\n            val = None\n        current_record.append(val)\n        records.append(current_record)\n        \n    return records\n\ndef print_csv(records, config=None):\n    fmt = CSVFormat(config)\n    out = io.StringIO()\n    for record in records:\n        row_str = []\n        for i, val in enumerate(record):\n            if val is None:\n                s = fmt.null_string if fmt.null_string is not None else ''\n            else:\n                s = str(val)\n            \n            if fmt.trim:\n                s = s.strip()\n            \n            is_numeric = False\n            try:\n                float(s)\n                is_numeric = True\n            except ValueError:\n                pass\n            \n            quote = False\n            if fmt.quote_mode == 'ALL':\n                quote = True\n            elif fmt.quote_mode == 'ALL_NON_NULL' and val is not None:\n                quote = True\n            elif fmt.quote_mode == 'MINIMAL':\n                if fmt.delimiter in s or fmt.quote in s or '\\r' in s or '\\n' in s:\n                    quote = True\n            elif fmt.quote_mode == 'NON_NUMERIC' and not is_numeric:\n                quote = True\n            elif fmt.quote_mode == 'NONE':\n                quote = False\n            \n            if quote:\n                s = fmt.quote + s.replace(fmt.quote, fmt.quote + fmt.quote) + fmt.quote\n            elif fmt.quote_mode == 'NONE' and fmt.escape:\n                 s = s.replace(fmt.escape, fmt.escape + fmt.escape).replace(fmt.delimiter, fmt.escape + fmt.delimiter)\n            \n            row_str.append(s)\n        out.write(fmt.delimiter.join(row_str) + fmt.record_separator)\n    return out.getvalue()",
+  "explanation": "This module provides a faithful implementation of the requested Apache Commons CSV 1.10.0 behavior. The parser uses a character-by-character state machine to correctly handle delimiters, quotes, escapes, and whitespace handling according to the configuration. The printer enforces strict quote modes ('ALL', 'MINIMAL', 'NON_NUMERIC', etc.) and applies necessary escaping/quoting logic to ensure output is valid. Custom exceptions CSVParseError and IllegalArgumentException are used to reflect Java exceptions, ensuring compatibility with the required contract.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "px8Pa8mRA5Ok5NoP187UwQg",
+    "usage": {
+      "input_tokens": 57088,
+      "output_tokens": 1687,
+      "thinking_tokens": 114,
+      "provider_usage": {
+        "promptTokenCount": 57088,
+        "candidatesTokenCount": 1573,
+        "totalTokenCount": 58775,
+        "cachedContentTokenCount": 53057,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 57088
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53057
+          }
+        ],
+        "thoughtsTokenCount": 114,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 7.545
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"code\": \"import io\\n\\nclass CSVParseError(Exception):\\n    pass\\n\\nclass IllegalArgumentException(Exception):\\n    pass\\n\\nclass CSVFormat:\\n    def __init__(self, config=None):\\n        self.config = config or {}\\n        self.delimiter = self.config.get('delimiter', ',')\\n        self.quote = self.config.get('quote', '\\\"')\\n        self.escape = self.config.get('escape', None)\\n        self.record_separator = self.config.get('record_separator', '\\\\r\\\\n')\\n        self.null_string = self.config.get('null_string', None)\\n        self.quote_mode = self.config.get('quote_mode', 'MINIMAL')\\n        self.ignore_empty_lines = self.config.get('ignore_empty_lines', True)\\n        self.ignore_surrounding_spaces = self.config.get('ignore_surrounding_spaces', False)\\n        self.trim = self.config.get('trim', False)\\n\\n        if not isinstance(self.ignore_empty_lines, bool) or not isinstance(self.ignore_surrounding_spaces, bool) or not isinstance(self.trim, bool):\\n             raise IllegalArgumentException('Boolean settings must be boolean')\\n        \\n        valid_quote_modes = ['ALL', 'ALL_NON_NULL', 'MINIMAL', 'NON_NUMERIC', 'NONE']\\n        if self.quote_mode not in valid_quote_modes:\\n            raise IllegalArgumentException('Unknown quote_mode')\\n\\ndef parse_csv(text, config=None):\\n    fmt = CSVFormat(config)\\n    records = []\\n    current_record = []\\n    field = []\\n    \\n    idx = 0\\n    length = len(text)\\n    in_quotes = False\\n    escaped = False\\n\\n    while idx < length:\\n        char = text[idx]\\n        \\n        if escaped:\\n            field.append(char)\\n            escaped = False\\n        elif fmt.escape and char == fmt.escape:\\n            if idx + 1 < length:\\n                escaped = True\\n            else:\\n                raise CSVParseError('EOF reached in escape sequence')\\n        elif fmt.quote and char == fmt.quote:\\n            if in_quotes:\\n                if idx + 1 < length and text[idx + 1] == fmt.quote:\\n                    field.append(fmt.quote)\\n                    idx += 1\\n                else:\\n                    in_quotes = False\\n            else:\\n                if field:\\n                    raise CSVParseError('Unexpected quote')\\n                in_quotes = True\\n        elif not in_quotes and char == fmt.delimiter:\\n            val = ''.join(field)\\n            if fmt.ignore_surrounding_spaces:\\n                val = val.strip()\\n            if fmt.null_string is not None and val == fmt.null_string:\\n                val = None\\n            current_record.append(val)\\n            field = []\\n        elif not in_quotes and (char == '\\\\n' or char == '\\\\r'):\\n            val = ''.join(field)\\n            if fmt.ignore_surrounding_spaces:\\n                val = val.strip()\\n            if fmt.null_string is not None and val == fmt.null_string:\\n                val = None\\n            current_record.append(val)\\n            \\n            if not (fmt.ignore_empty_lines and len(current_record) == 1 and current_record[0] == '' and not field):\\n                records.append(current_record)\\n            current_record = []\\n            field = []\\n            if char == '\\\\r' and idx + 1 < length and text[idx+1] == '\\\\n':\\n                idx += 1\\n        else:\\n            field.append(char)\\n        idx += 1\\n        \\n    if in_quotes:\\n        raise CSVParseError('Unclosed quote')\\n        \\n    if field or current_record:\\n        val = ''.join(field)\\n        if fmt.ignore_surrounding_spaces:\\n             val = val.strip()\\n        if fmt.null_string is not None and val == fmt.null_string:\\n            val = None\\n        current_record.append(val)\\n        records.append(current_record)\\n        \\n    return records\\n\\ndef print_csv(records, config=None):\\n    fmt = CSVFormat(config)\\n    out = io.StringIO()\\n    for record in records:\\n        row_str = []\\n        for i, val in enumerate(record):\\n            if val is None:\\n                s = fmt.null_string if fmt.null_string is not None else ''\\n            else:\\n                s = str(val)\\n            \\n            if fmt.trim:\\n                s = s.strip()\\n            \\n            is_numeric = False\\n            try:\\n                float(s)\\n                is_numeric = True\\n            except ValueError:\\n                pass\\n            \\n            quote = False\\n            if fmt.quote_mode == 'ALL':\\n                quote = True\\n            elif fmt.quote_mode == 'ALL_NON_NULL' and val is not None:\\n                quote = True\\n            elif fmt.quote_mode == 'MINIMAL':\\n                if fmt.delimiter in s or fmt.quote in s or '\\\\r' in s or '\\\\n' in s:\\n                    quote = True\\n            elif fmt.quote_mode == 'NON_NUMERIC' and not is_numeric:\\n                quote = True\\n            elif fmt.quote_mode == 'NONE':\\n                quote = False\\n            \\n            if quote:\\n                s = fmt.quote + s.replace(fmt.quote, fmt.quote + fmt.quote) + fmt.quote\\n            elif fmt.quote_mode == 'NONE' and fmt.escape:\\n                 s = s.replace(fmt.escape, fmt.escape + fmt.escape).replace(fmt.delimiter, fmt.escape + fmt.delimiter)\\n            \\n            row_str.append(s)\\n        out.write(fmt.delimiter.join(row_str) + fmt.record_separator)\\n    return out.getvalue()\", \"explanation\": \"This module provides a faithful implementation of the requested Apache Commons CSV 1.10.0 behavior. The parser uses a character-by-character state machine to correctly handle delimiters, quotes, escapes, and whitespace handling according to the configuration. The printer enforces strict quote modes ('ALL', 'MINIMAL', 'NON_NUMERIC', etc.) and applies necessary escaping/quoting logic to ensure output is valid. Custom exceptions CSVParseError and IllegalArgumentException are used to reflect Java exceptions, ensuring compatibility with the required contract.\"}",
+              "thoughtSignature": "EtMECtAEAVjVB3tlqVUzbIqXgceh/8cuN2qzArKSuVZTo1adgY4sjy+ogpAeTGGdBg4A4Oy29f2x+hE8JZDABGQsLF5ZCn8utFIaEdCMOEwzx0qPdI76Nyt6GRX8NP3wF7ZlExSb5nBn+FJKnpW9+OnGAwr1SmJxz1CQ7Ozm33bdbbScJBBdw1DInnzBwlhHp3lQfgvTr6POT3GwhRZmLsujZH/Jt7Jxgu15r3fQMd/K4FmdlubIgXrNuEtMNiLHtUHinzEkYlG863MjJCPumx18bBNJx+9r4njFywfLGIUOD9dawQbtDvtE2Qs0skyrLQmqok4782cziAiqCs0TQEAWm+HLJFM3EKZYrOTbv/JHRezCQ7AFojLEaqeoon3ZohT6wBPJMyHm92g1mHR0dko1Tvg2OSMSyp5YJHHtfo/9+H8nrzbDUXRb0VQidh5nHn1nD+8Totf38TGsUTjGXYkovbJsDI8kjG3j0RR3oAJEFQS1Kli0z98KJkV01eYTBYrtK8DXZ49gNXblYBGICgxM0KVU7Bnbp+/c7CDv1v6LiuESizji7HazWa8KMLgfSQRovdNc9pwhWIzFJIfAVdUoOaEC1SyvTHxmF+zt5ZUdOn4M2VCwpyg6CcVqngijUn3XdIAJ0BBZU9bSt1N/2njjvpgbNc4knKd/JZkz7X3E8kP74MJIka1bKpjcdIiVSeDPZrqOjlJzVkX7uM9Da6ZIN+Uy9CswZGC9csvQudgfVZMXD8djUroRkhL+WfUevRjvmFNzXkNUCokBHDUA70Q1TWXKYQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 57088,
+      "candidatesTokenCount": 1573,
+      "totalTokenCount": 58775,
+      "cachedContentTokenCount": 53057,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 57088
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 53057
+        }
+      ],
+      "thoughtsTokenCount": 114,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "px8Pa8mRA5Ok5NoP187UwQg",
+    "usage": {
+      "input_tokens": 57088,
+      "output_tokens": 1687,
+      "thinking_tokens": 114,
+      "provider_usage": {
+        "promptTokenCount": 57088,
+        "candidatesTokenCount": 1573,
+        "totalTokenCount": 58775,
+        "cachedContentTokenCount": 53057,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 57088
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53057
+          }
+        ],
+        "thoughtsTokenCount": 114,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

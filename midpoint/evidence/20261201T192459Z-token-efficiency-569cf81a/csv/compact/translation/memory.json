@@ -1,0 +1,67 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python module implements a faithful subset of Apache Commons CSV 1.10.0 behavior. It defines a CSVFormat configuration class, a parser using a character-by-character state machine to handle quoting and escaping as specified, and a printer that handles field formatting based on the provided configuration. It raises the required CSVParseError and IllegalArgumentException for errors and adheres to the requested input/output interface.",
+    "runtimes": {
+      "cpython": {
+        "passed": 46,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 46,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

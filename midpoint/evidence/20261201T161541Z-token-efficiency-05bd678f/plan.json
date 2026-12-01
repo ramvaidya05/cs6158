@@ -1,0 +1,21 @@
+{
+  "suites": {
+    "csv": {
+      "path": "20261121T232749Z-csv-v2-main-d4aa60a3/evaluation-suite.json",
+      "sha256": "e13be5ca15628267df04222cbf21fe18240a37709ca8a864f76689e9d6905764"
+    }
+  },
+  "model": "gemini-3.5-flash",
+  "arms": [
+    "full",
+    "compact"
+  ],
+  "attempts_per_arm": 1,
+  "repair_calls": 0,
+  "guidance_input": "compact source and the same API contract as translation",
+  "per_arm_accounting_cap_usd": 0.65,
+  "rates_per_million_usd": [
+    0.75,
+    3.75
+  ]
+}

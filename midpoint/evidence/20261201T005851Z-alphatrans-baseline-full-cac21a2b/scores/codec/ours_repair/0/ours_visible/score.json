@@ -1,0 +1,39 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 21,
+    "passed": 21,
+    "failures": [],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 21,
+    "passed": 20,
+    "failures": [
+      {
+        "case_id": "codec-v2-visible-17",
+        "expected": {
+          "id": "codec-v2-visible-17",
+          "status": "ok",
+          "value": [
+            42
+          ]
+        },
+        "actual": {
+          "id": "codec-v2-visible-17",
+          "status": "exception",
+          "type": "DecoderException"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 21,
+    "passed": 21,
+    "failures": [],
+    "detail": ""
+  }
+}

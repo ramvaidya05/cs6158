@@ -1,0 +1,3639 @@
+{
+  "status": "completed",
+  "rows": [
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "exception",
+          "type": "AmbiguousOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-000-AmbiguousArgParsing"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "-foo"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "-foo"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-001-ArgumentStartingWithHyphen"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "toast"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "toast"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foo",
+            "bar"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-002-Bursting"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "-b",
+            "toast"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-003-DoubleDash1"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "quoted string"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "quoted string"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-004-LongOptionQuoteHandling"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "\"quoted string\""
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "\"quoted string\""
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-005-LongOptionWithEqualsQuoteHandling"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "exception",
+          "type": "MissingArgumentException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-006-MissingArg"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "exception",
+          "type": "MissingArgumentException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-007-MissingArgWithBursting"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foobar",
+            "-b",
+            "toast"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-008-Multiple"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foobar",
+            "--bfile",
+            "toast"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-009-MultipleWithLong"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "-1"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "-1"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-010-NegativeArgument"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "\"quoted string\""
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "\"quoted string\""
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-011-ShortOptionConcatenatedQuoteHandling"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "quoted string"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "quoted string"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-012-ShortOptionQuoteHandling"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "toast"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "toast"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foo",
+            "bar"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-013-SimpleLong"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "toast"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "toast"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foo",
+            "bar"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-014-SimpleShort"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "-"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "-"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "-"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-015-SingleDash"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": "foo"
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": [
+            "foo"
+          ]
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-016-StopAtExpectedArg"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "--zop==1",
+            "-abtoast",
+            "--b=bar"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-017-StopAtNonOptionLong"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "-z",
+            "-a",
+            "-btoast"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-018-StopAtNonOptionShort"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foober",
+            "-b",
+            "toast"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-019-StopAtUnexpectedArg"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "zc"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-020-StopBursting"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": [
+            "foobar",
+            "-btoast"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-021-StopBursting2"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "exception",
+          "type": "UnrecognizedOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-022-UnrecognizedOption"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "oc"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "exception",
+          "type": "UnrecognizedOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-023-UnrecognizedOptionWithBursting"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": "bar"
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": [
+            "bar"
+          ]
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-024-LongWithEqualDoubleDash"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": "bar"
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": [
+            "bar"
+          ]
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-025-LongWithEqualSingleDash"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": [
+            "--foobar"
+          ]
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-026-LongWithoutEqualDoubleDash"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": "bar"
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": [
+            "bar"
+          ]
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-027-LongWithoutEqualSingleDash"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": "bar"
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": [
+            "bar"
+          ]
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-028-ShortWithEqual"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": "bar"
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": [
+            "bar"
+          ]
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-029-ShortWithoutEqual"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "exception",
+          "type": "UnrecognizedOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-030-ShortWithUnexpectedArgument"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "exception",
+          "type": "UnrecognizedOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-031-LongWithUnexpectedArgument1"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 4,
+          "status": "exception",
+          "type": "UnrecognizedOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-032-LongWithUnexpectedArgument2"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "of"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": "bar"
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": [
+            "bar"
+          ]
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 15,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 16,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 17,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-033-AmbiguousLongWithoutEqualSingleDash"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": "file"
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": [
+            "file"
+          ]
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-034-OptionAndRequiredOption"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": "file"
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": [
+            "file"
+          ]
+        },
+        {
+          "step": 14,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-035-WithRequiredOption"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": null
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 7,
+          "status": "exception",
+          "type": "MissingOptionException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-036-MissingRequiredOption"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "group"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "group"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "group"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "ok",
+          "value": {
+            "ref": "cmd"
+          }
+        },
+        {
+          "step": 9,
+          "status": "ok",
+          "value": false
+        },
+        {
+          "step": 10,
+          "status": "ok",
+          "value": true
+        },
+        {
+          "step": 11,
+          "status": "ok",
+          "value": "b"
+        },
+        {
+          "step": 12,
+          "status": "ok",
+          "value": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "step": 13,
+          "status": "ok",
+          "value": []
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-037-OptionGroup-adapted"
+    },
+    {
+      "trace": [
+        {
+          "step": 0,
+          "status": "ok",
+          "value": {
+            "ref": "oa"
+          }
+        },
+        {
+          "step": 1,
+          "status": "ok",
+          "value": {
+            "ref": "ob"
+          }
+        },
+        {
+          "step": 2,
+          "status": "ok",
+          "value": {
+            "ref": "group"
+          }
+        },
+        {
+          "step": 3,
+          "status": "ok",
+          "value": {
+            "ref": "group"
+          }
+        },
+        {
+          "step": 4,
+          "status": "ok",
+          "value": {
+            "ref": "group"
+          }
+        },
+        {
+          "step": 5,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 6,
+          "status": "ok",
+          "value": {
+            "ref": "options"
+          }
+        },
+        {
+          "step": 7,
+          "status": "ok",
+          "value": {
+            "ref": "parser"
+          }
+        },
+        {
+          "step": 8,
+          "status": "exception",
+          "type": "AlreadySelectedException"
+        }
+      ],
+      "status": "ok",
+      "id": "upstream-cli-038-OptionGroupBoth-adapted"
+    }
+  ],
+  "detail": "",
+  "process": {
+    "command": [
+      "java",
+      "--enable-native-access=ALL-UNNAMED",
+      "-Xmx768m",
+      "-Dpolyglot.engine.userResourceCache=/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/graalvm",
+      "-cp",
+      "/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/java/target/classes:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/commons-validator/commons-validator/1.9.0/commons-validator-1.9.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/commons-digester/commons-digester/2.1/commons-digester-2.1.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/commons-logging/commons-logging/1.3.2/commons-logging-1.3.2.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/polyglot/polyglot/25.0.0/polyglot-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/sdk/collections/25.0.0/collections-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/sdk/nativeimage/25.0.0/nativeimage-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/sdk/word/25.0.0/word-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/polyglot/python-community/25.0.0/python-community-25.0.0.pom:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/python/python-community/25.0.0/python-community-25.0.0.pom:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/python/python/25.0.0/python-25.0.0.pom:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/python/python-language/25.0.0/python-language-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/truffle/truffle-api/25.0.0/truffle-api-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/tools/profiler-tool/25.0.0/profiler-tool-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/shadowed/json/25.0.0/json-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/regex/regex/25.0.0/regex-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/truffle/truffle-nfi/25.0.0/truffle-nfi-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/truffle/truffle-nfi-libffi/25.0.0/truffle-nfi-libffi-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/truffle/truffle-nfi-panama/25.0.0/truffle-nfi-panama-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/shadowed/icu4j/25.0.0/icu4j-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/shadowed/xz/25.0.0/xz-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/bouncycastle/bcprov-jdk18on/1.78.1/bcprov-jdk18on-1.78.1.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/bouncycastle/bcpkix-jdk18on/1.78.1/bcpkix-jdk18on-1.78.1.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/bouncycastle/bcutil-jdk18on/1.78.1/bcutil-jdk18on-1.78.1.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/python/python-resources/25.0.0/python-resources-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/truffle/truffle-runtime/25.0.0/truffle-runtime-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/sdk/jniutils/25.0.0/jniutils-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/graalvm/truffle/truffle-compiler/25.0.0/truffle-compiler-25.0.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/com/fasterxml/jackson/core/jackson-databind/2.18.2/jackson-databind-2.18.2.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/com/fasterxml/jackson/core/jackson-annotations/2.18.2/jackson-annotations-2.18.2.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/com/fasterxml/jackson/core/jackson-core/2.18.2/jackson-core-2.18.2.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/commons-codec/commons-codec/1.22.1/commons-codec-1.22.1.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/junit/junit/4.13.2/junit-4.13.2.jar:/Users/SaiVamsi/Documents/Course/SWE/SWE ML/midpoint/.cache/m2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+      "lab.Harness",
+      "reference"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 0.139339,
+    "stdout": "[{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"exception\",\"type\":\"AmbiguousOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-000-AmbiguousArgParsing\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"-foo\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"-foo\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-001-ArgumentStartingWithHyphen\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"toast\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"toast\"]},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"foo\",\"bar\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-002-Bursting\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"-b\",\"toast\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-003-DoubleDash1\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"quoted string\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"quoted string\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-004-LongOptionQuoteHandling\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"\\\"quoted string\\\"\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"\\\"quoted string\\\"\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-005-LongOptionWithEqualsQuoteHandling\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"exception\",\"type\":\"MissingArgumentException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-006-MissingArg\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"exception\",\"type\":\"MissingArgumentException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-007-MissingArgWithBursting\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"foobar\",\"-b\",\"toast\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-008-Multiple\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"foobar\",\"--bfile\",\"toast\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-009-MultipleWithLong\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"-1\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"-1\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-010-NegativeArgument\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"\\\"quoted string\\\"\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"\\\"quoted string\\\"\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-011-ShortOptionConcatenatedQuoteHandling\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"quoted string\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"quoted string\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-012-ShortOptionQuoteHandling\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"toast\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"toast\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[\"foo\",\"bar\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-013-SimpleLong\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"toast\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"toast\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[\"foo\",\"bar\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-014-SimpleShort\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"-\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"-\"]},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"-\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-015-SingleDash\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":true},{\"step\":13,\"status\":\"ok\",\"value\":\"foo\"},{\"step\":14,\"status\":\"ok\",\"value\":[\"foo\"]},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-016-StopAtExpectedArg\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[\"--zop==1\",\"-abtoast\",\"--b=bar\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-017-StopAtNonOptionLong\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[\"-z\",\"-a\",\"-btoast\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-018-StopAtNonOptionShort\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"foober\",\"-b\",\"toast\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-019-StopAtUnexpectedArg\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":false},{\"step\":16,\"status\":\"ok\",\"value\":false},{\"step\":17,\"status\":\"ok\",\"value\":[\"zc\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-020-StopBursting\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":false},{\"step\":11,\"status\":\"ok\",\"value\":false},{\"step\":12,\"status\":\"ok\",\"value\":false},{\"step\":13,\"status\":\"ok\",\"value\":null},{\"step\":14,\"status\":\"ok\",\"value\":null},{\"step\":15,\"status\":\"ok\",\"value\":true},{\"step\":16,\"status\":\"ok\",\"value\":true},{\"step\":17,\"status\":\"ok\",\"value\":[\"foobar\",\"-btoast\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-021-StopBursting2\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"exception\",\"type\":\"UnrecognizedOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-022-UnrecognizedOption\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"oc\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"exception\",\"type\":\"UnrecognizedOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-023-UnrecognizedOptionWithBursting\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":5,\"status\":\"ok\",\"value\":true},{\"step\":6,\"status\":\"ok\",\"value\":true},{\"step\":7,\"status\":\"ok\",\"value\":\"bar\"},{\"step\":8,\"status\":\"ok\",\"value\":[\"bar\"]},{\"step\":9,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-024-LongWithEqualDoubleDash\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":5,\"status\":\"ok\",\"value\":true},{\"step\":6,\"status\":\"ok\",\"value\":true},{\"step\":7,\"status\":\"ok\",\"value\":\"bar\"},{\"step\":8,\"status\":\"ok\",\"value\":[\"bar\"]},{\"step\":9,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-025-LongWithEqualSingleDash\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":5,\"status\":\"ok\",\"value\":false},{\"step\":6,\"status\":\"ok\",\"value\":false},{\"step\":7,\"status\":\"ok\",\"value\":null},{\"step\":8,\"status\":\"ok\",\"value\":null},{\"step\":9,\"status\":\"ok\",\"value\":[\"--foobar\"]}],\"status\":\"ok\",\"id\":\"upstream-cli-026-LongWithoutEqualDoubleDash\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":5,\"status\":\"ok\",\"value\":true},{\"step\":6,\"status\":\"ok\",\"value\":true},{\"step\":7,\"status\":\"ok\",\"value\":\"bar\"},{\"step\":8,\"status\":\"ok\",\"value\":[\"bar\"]},{\"step\":9,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-027-LongWithoutEqualSingleDash\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":5,\"status\":\"ok\",\"value\":true},{\"step\":6,\"status\":\"ok\",\"value\":true},{\"step\":7,\"status\":\"ok\",\"value\":\"bar\"},{\"step\":8,\"status\":\"ok\",\"value\":[\"bar\"]},{\"step\":9,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-028-ShortWithEqual\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":5,\"status\":\"ok\",\"value\":true},{\"step\":6,\"status\":\"ok\",\"value\":true},{\"step\":7,\"status\":\"ok\",\"value\":\"bar\"},{\"step\":8,\"status\":\"ok\",\"value\":[\"bar\"]},{\"step\":9,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-029-ShortWithoutEqual\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"exception\",\"type\":\"UnrecognizedOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-030-ShortWithUnexpectedArgument\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"exception\",\"type\":\"UnrecognizedOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-031-LongWithUnexpectedArgument1\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":4,\"status\":\"exception\",\"type\":\"UnrecognizedOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-032-LongWithUnexpectedArgument2\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"of\"}},{\"step\":1,\"status\":\"ok\",\"value\":null},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":3,\"status\":\"ok\",\"value\":null},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":\"bar\"},{\"step\":12,\"status\":\"ok\",\"value\":[\"bar\"]},{\"step\":13,\"status\":\"ok\",\"value\":true},{\"step\":14,\"status\":\"ok\",\"value\":true},{\"step\":15,\"status\":\"ok\",\"value\":null},{\"step\":16,\"status\":\"ok\",\"value\":null},{\"step\":17,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-033-AmbiguousLongWithoutEqualSingleDash\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":null},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":8,\"status\":\"ok\",\"value\":true},{\"step\":9,\"status\":\"ok\",\"value\":true},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":\"file\"},{\"step\":13,\"status\":\"ok\",\"value\":[\"file\"]},{\"step\":14,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-034-OptionAndRequiredOption\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":null},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":8,\"status\":\"ok\",\"value\":false},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":true},{\"step\":12,\"status\":\"ok\",\"value\":\"file\"},{\"step\":13,\"status\":\"ok\",\"value\":[\"file\"]},{\"step\":14,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-035-WithRequiredOption\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":null},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":7,\"status\":\"exception\",\"type\":\"MissingOptionException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-036-MissingRequiredOption\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"group\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"group\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"group\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"ok\",\"value\":{\"ref\":\"cmd\"}},{\"step\":9,\"status\":\"ok\",\"value\":false},{\"step\":10,\"status\":\"ok\",\"value\":true},{\"step\":11,\"status\":\"ok\",\"value\":\"b\"},{\"step\":12,\"status\":\"ok\",\"value\":[\"a\",\"b\"]},{\"step\":13,\"status\":\"ok\",\"value\":[]}],\"status\":\"ok\",\"id\":\"upstream-cli-037-OptionGroup-adapted\"},{\"trace\":[{\"step\":0,\"status\":\"ok\",\"value\":{\"ref\":\"oa\"}},{\"step\":1,\"status\":\"ok\",\"value\":{\"ref\":\"ob\"}},{\"step\":2,\"status\":\"ok\",\"value\":{\"ref\":\"group\"}},{\"step\":3,\"status\":\"ok\",\"value\":{\"ref\":\"group\"}},{\"step\":4,\"status\":\"ok\",\"value\":{\"ref\":\"group\"}},{\"step\":5,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":6,\"status\":\"ok\",\"value\":{\"ref\":\"options\"}},{\"step\":7,\"status\":\"ok\",\"value\":{\"ref\":\"parser\"}},{\"step\":8,\"status\":\"exception\",\"type\":\"AlreadySelectedException\"}],\"status\":\"ok\",\"id\":\"upstream-cli-038-OptionGroupBoth-adapted\"}]\n",
+    "stderr": "",
+    "output_truncated": false
+  }
+}

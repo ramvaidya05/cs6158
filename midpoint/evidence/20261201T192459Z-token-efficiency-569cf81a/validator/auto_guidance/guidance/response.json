@@ -1,0 +1,81 @@
+{
+  "code": "1. Character.getNumericValue vs int conversion, 2. Java UTF-16 char semantics, 3. Modulo operator behavior (negatives), 4. Integer vs int overflow (not applicable but logic-bound), 5. GenericValidator.isBlankOrNull equivalence, 6. Exception propagation vs return types",
+  "explanation": "1. Java's Character.getNumericValue handles unicode digits; Python's int() or ord() must match this. 2. Java char is UTF-16; Python str indexing handles unicode code points, which may differ for surrogate pairs. 3. Java % operator can return negatives; Python's % behaves differently with negative operands. 4. Java's integer arithmetic is fixed-width (though less critical here, the math requires care for intermediate sums). 5. Java's trim().length()==0 differs from Python's .strip() semantics regarding specific whitespace characters. 6. Java throws checked exceptions for validation failure; Python idioms prefer raising custom exceptions or returning specific sentinel values for validation.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "WR8Pa67uLZSmxdIP38CwSA",
+    "usage": {
+      "input_tokens": 1114,
+      "output_tokens": 342,
+      "thinking_tokens": 111,
+      "provider_usage": {
+        "promptTokenCount": 1114,
+        "candidatesTokenCount": 231,
+        "totalTokenCount": 1456,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1114
+          }
+        ],
+        "thoughtsTokenCount": 111,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 16.823
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"1. Character.getNumericValue vs int conversion, 2. Java UTF-16 char semantics, 3. Modulo operator behavior (negatives), 4. Integer vs int overflow (not applicable but logic-bound), 5. GenericValidator.isBlankOrNull equivalence, 6. Exception propagation vs return types\",\n  \"explanation\": \"1. Java's Character.getNumericValue handles unicode digits; Python's int() or ord() must match this. 2. Java char is UTF-16; Python str indexing handles unicode code points, which may differ for surrogate pairs. 3. Java % operator can return negatives; Python's % behaves differently with negative operands. 4. Java's integer arithmetic is fixed-width (though less critical here, the math requires care for intermediate sums). 5. Java's trim().length()==0 differs from Python's .strip() semantics regarding specific whitespace characters. 6. Java throws checked exceptions for validation failure; Python idioms prefer raising custom exceptions or returning specific sentinel values for validation.\"\n}",
+              "thoughtSignature": "EucECuQEAVjVB3sHgqjiZ4Pdq2ri0Jan+gCdA0caUzqRlKgPwnbvg83b+Gg8NdYBkQdin8MOT+FmHCvj+yscE/Ae8/g1Ccssut9c+Tq+j0vw1jsr2NeoSyKdBdZfIhBE1T5EkiqKUeLQPAjw3O1hKYehIPJoVpoVRP1c1TiDVmnKCX6xsacE6U8WZHNkkLSrecVk6du6vvn57ksF36s+blmwbV0jJ8h3DvQHdXQtJxToQm1GMkTOvV0qBEgSDqEzPLs8ApWRaipGVpcb2Da8BSVLBlB88gJziOMPjmHO6btlIqmnIVM5H0FLEZT61gHLGlwTyBd0uM1OdfyrARo13ZIaAFkm3K9upp9J02L9xN1D39DWSpG9zIYHnjx94l4dZC2TKnAjRYzelTOxUaStn7rCGWTnmt+8L+xNemKnCAhwAcK4N9fXQBxEeHLYdlOdAT7ZB2LfOLAwHPdy/Z0Pf57quBFMh5zyN29ehLERf1jPoArnAGSPuYlPz3AQGAvaBIPTZX+fjWPZgipwWpdNQRG0chOE9fo/26dUMhaABdgZBis+Z7gVCrLXJ4p5f+0QUencZPDC4RKY4d0T/gQicDI+DwOXK49SdgpH2Eibqsvc9SOyylqqTaUgsCVQgxPqrMzpCnvt0DjsgvskI7zh7xevODbABxibDEPns70vNclPlbN2Des0Rdp4Y4koNPUFRxBMaSf/jDP5gTsyMS5Z7V2Mpf27hiPJlWVesd8q7zgSbgX/sEn2KFMWJTEGEHQBI48D7sOonAcevAy5jmQP+W/2f0yhKplFhQkLevvSNJcZKR0zCIR1HzoB"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1114,
+      "candidatesTokenCount": 231,
+      "totalTokenCount": 1456,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1114
+        }
+      ],
+      "thoughtsTokenCount": 111,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "WR8Pa67uLZSmxdIP38CwSA",
+    "usage": {
+      "input_tokens": 1114,
+      "output_tokens": 342,
+      "thinking_tokens": 111,
+      "provider_usage": {
+        "promptTokenCount": 1114,
+        "candidatesTokenCount": 231,
+        "totalTokenCount": 1456,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1114
+          }
+        ],
+        "thoughtsTokenCount": 111,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

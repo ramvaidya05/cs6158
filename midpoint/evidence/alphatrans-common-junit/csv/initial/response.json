@@ -1,0 +1,78 @@
+{
+  "code": "import io\nimport csv\n\ndef _get_dialect_and_lterm(preset, config):\n    preset_name = str(preset).upper()\n    cfg = config or {}\n    \n    delimiter = ','\n    quoting = csv.QUOTE_MINIMAL\n    quotechar = cfg.get('quote', '\"')\n    escapechar = cfg.get('escape', None)\n    skipinitialspace = False\n    \n    if 'quote' in cfg and cfg['quote'] is None:\n        quotechar = None\n        quoting = csv.QUOTE_NONE\n        \n    if preset_name == 'EXCEL':\n        lineterminator = '\\r\\n'\n    else:\n        lineterminator = '\\r\\n'\n        \n    if quotechar is None and escapechar is None:\n        quoting = csv.QUOTE_NONE\n        \n    class CustomDialect(csv.Dialect):\n        delimiter = delimiter\n        quotechar = quotechar if quotechar is not None else '\"'\n        escapechar = escapechar\n        doublequote = True if escapechar is None else False\n        skipinitialspace = skipinitialspace\n        lineterminator = lineterminator\n        quoting = quoting\n        \n    return CustomDialect, lineterminator\n\ndef parse(text, preset, config):\n    dialect, _ = _get_dialect_and_lterm(preset, config)\n    reader = csv.reader(io.StringIO(text), dialect=dialect)\n    return [list(row) for row in reader]\n\ndef print_record(fields, preset, config):\n    dialect, lineterminator = _get_dialect_and_lterm(preset, config)\n    out = io.StringIO()\n    writer = csv.writer(out, dialect=dialect, lineterminator=lineterminator)\n    writer.writerow(fields)\n    return out.getvalue()\n",
+  "explanation": "The translation extracts the core CSV parsing and serialization behaviors of Commons CSV using Python's built-in `csv` and `io` modules. `_get_dialect_and_lterm` constructs standard `csv.Dialect` definitions derived from `DEFAULT` or `EXCEL` preset options along with user overrides for `quote` and `escape` characters. `parse` reads input strings into lists of string fields, and `print_record` writes field sequences into formatted CSV strings including record terminators.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.5-flash",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.6-flash",
+    "response_id": "UisOa52gB-KA1sgPw-mP2Q8",
+    "usage": {
+      "input_tokens": 18452,
+      "output_tokens": 570,
+      "thinking_tokens": 0,
+      "provider_usage": {
+        "promptTokenCount": 18452,
+        "candidatesTokenCount": 570,
+        "totalTokenCount": 19022,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18452
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 3.335
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import io\\nimport csv\\n\\ndef _get_dialect_and_lterm(preset, config):\\n    preset_name = str(preset).upper()\\n    cfg = config or {}\\n    \\n    delimiter = ','\\n    quoting = csv.QUOTE_MINIMAL\\n    quotechar = cfg.get('quote', '\\\"')\\n    escapechar = cfg.get('escape', None)\\n    skipinitialspace = False\\n    \\n    if 'quote' in cfg and cfg['quote'] is None:\\n        quotechar = None\\n        quoting = csv.QUOTE_NONE\\n        \\n    if preset_name == 'EXCEL':\\n        lineterminator = '\\\\r\\\\n'\\n    else:\\n        lineterminator = '\\\\r\\\\n'\\n        \\n    if quotechar is None and escapechar is None:\\n        quoting = csv.QUOTE_NONE\\n        \\n    class CustomDialect(csv.Dialect):\\n        delimiter = delimiter\\n        quotechar = quotechar if quotechar is not None else '\\\"'\\n        escapechar = escapechar\\n        doublequote = True if escapechar is None else False\\n        skipinitialspace = skipinitialspace\\n        lineterminator = lineterminator\\n        quoting = quoting\\n        \\n    return CustomDialect, lineterminator\\n\\ndef parse(text, preset, config):\\n    dialect, _ = _get_dialect_and_lterm(preset, config)\\n    reader = csv.reader(io.StringIO(text), dialect=dialect)\\n    return [list(row) for row in reader]\\n\\ndef print_record(fields, preset, config):\\n    dialect, lineterminator = _get_dialect_and_lterm(preset, config)\\n    out = io.StringIO()\\n    writer = csv.writer(out, dialect=dialect, lineterminator=lineterminator)\\n    writer.writerow(fields)\\n    return out.getvalue()\\n\",\n  \"explanation\": \"The translation extracts the core CSV parsing and serialization behaviors of Commons CSV using Python's built-in `csv` and `io` modules. `_get_dialect_and_lterm` constructs standard `csv.Dialect` definitions derived from `DEFAULT` or `EXCEL` preset options along with user overrides for `quote` and `escape` characters. `parse` reads input strings into lists of string fields, and `print_record` writes field sequences into formatted CSV strings including record terminators.\"\n}",
+              "thoughtSignature": "EqwBCqkBAVjVB3tJ/BW5selQDYdjXvKf2HAqrBCPC/ESvrpq/QnfwLSsv90k/I3jKtnRG8lJ7AFACzNCxUtYQw9zu7CL/oTaEqqmjapae/YBN72rjtIczbMm6bi1NX/RuCRlBrUznW5yn9oZRyFu7YQ2k5A1COp/8L86bU7fT+RvyLO+cNM/k5WVHNAQIPbpwJ8tT5ighw21H/TNJNlfN9zc0b1GgN95p4L6HPHYBg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 18452,
+      "candidatesTokenCount": 570,
+      "totalTokenCount": 19022,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 18452
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.6-flash",
+    "responseId": "UisOa52gB-KA1sgPw-mP2Q8",
+    "usage": {
+      "input_tokens": 18452,
+      "output_tokens": 570,
+      "thinking_tokens": 0,
+      "provider_usage": {
+        "promptTokenCount": 18452,
+        "candidatesTokenCount": 570,
+        "totalTokenCount": 19022,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18452
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

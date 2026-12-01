@@ -1,0 +1,22 @@
+{
+  "suites": {
+    "cli": {
+      "path": "20261123T163218Z-cli-v4-context-4b9c4021/evaluation-suite.json",
+      "sha256": "7a6e6f5ec0bcc57890873eb510b33f0ef962203a6527061af1308804abf19a6a"
+    }
+  },
+  "model": "gemini-3.1-flash-lite",
+  "arms": [
+    "full"
+  ],
+  "attempts_per_arm": 4,
+  "max_repair_calls_per_arm": 3,
+  "guidance_input": "compact source and the same API contract as translation",
+  "max_study_calls": 4,
+  "minimum_request_interval_seconds": 13.0,
+  "per_arm_accounting_cap_usd": 1.0,
+  "rates_per_million_usd": [
+    0.75,
+    3.75
+  ]
+}

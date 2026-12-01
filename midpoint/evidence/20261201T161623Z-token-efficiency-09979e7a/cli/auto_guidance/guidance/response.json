@@ -1,0 +1,81 @@
+{
+  "code": "1. Object Cloning: Option.clone() performs specialized list copying. Python requires manual __deepcopy__ or explicit copying to maintain reference identity for the values list. 2. Iterator Patterns: Java's Iterator interface (hasNext/next) differs from Python's iterator protocol (__next__/StopIteration). 3. Exception Mapping: Java checked exceptions must be modeled as Python class hierarchies extending a base ParseException class. 4. String Array Return Types: Java methods returning String[] (e.g., getArgs) must return lists of strings in Python, with None for empty or null scenarios. 5. TypeHandler Registry: Python cannot use Java Class objects as keys. Use string identifiers or type objects directly in a mapping dictionary for converters. 6. String Manipulation: Java's char-based parsing logic (e.g., substring, charAt) must be carefully converted to Python slice notation to ensure indices remain identical to the original Java logic.",
+  "explanation": "These pitfalls highlight key differences in memory management (cloning), iteration protocols, type systems, and string handling between the Java source and the target Python implementation.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "2PIOa6eTDaWjytMPisry2AY",
+    "usage": {
+      "input_tokens": 16007,
+      "output_tokens": 1120,
+      "thinking_tokens": 880,
+      "provider_usage": {
+        "promptTokenCount": 16007,
+        "candidatesTokenCount": 240,
+        "totalTokenCount": 17127,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 16007
+          }
+        ],
+        "thoughtsTokenCount": 880,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 15.236
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"1. Object Cloning: Option.clone() performs specialized list copying. Python requires manual __deepcopy__ or explicit copying to maintain reference identity for the values list. 2. Iterator Patterns: Java's Iterator interface (hasNext/next) differs from Python's iterator protocol (__next__/StopIteration). 3. Exception Mapping: Java checked exceptions must be modeled as Python class hierarchies extending a base ParseException class. 4. String Array Return Types: Java methods returning String[] (e.g., getArgs) must return lists of strings in Python, with None for empty or null scenarios. 5. TypeHandler Registry: Python cannot use Java Class objects as keys. Use string identifiers or type objects directly in a mapping dictionary for converters. 6. String Manipulation: Java's char-based parsing logic (e.g., substring, charAt) must be carefully converted to Python slice notation to ensure indices remain identical to the original Java logic.\",\n  \"explanation\": \"These pitfalls highlight key differences in memory management (cloning), iteration protocols, type systems, and string handling between the Java source and the target Python implementation.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 16007,
+      "candidatesTokenCount": 240,
+      "totalTokenCount": 17127,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 16007
+        }
+      ],
+      "thoughtsTokenCount": 880,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "2PIOa6eTDaWjytMPisry2AY",
+    "usage": {
+      "input_tokens": 16007,
+      "output_tokens": 1120,
+      "thinking_tokens": 880,
+      "provider_usage": {
+        "promptTokenCount": 16007,
+        "candidatesTokenCount": 240,
+        "totalTokenCount": 17127,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 16007
+          }
+        ],
+        "thoughtsTokenCount": 880,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

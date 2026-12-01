@@ -1,0 +1,239 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 59,
+    "passed": 56,
+    "failures": [
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921|\u03a9",
+              "tail|end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921!|\u03a9",
+              "tail!|end"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224:\u03a9",
+              "tail:end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224!:\u03a9",
+              "tail!:end"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-quote-disabled-composition",
+        "expected": {
+          "id": "csv-v2-holdout-quote-disabled-composition",
+          "status": "ok",
+          "value": [
+            [
+              "'x'",
+              "a|b",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-quote-disabled-composition",
+          "status": "ok",
+          "value": [
+            [
+              "'x'",
+              "a!|b",
+              ""
+            ]
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 59,
+    "passed": 56,
+    "failures": [
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921|\u03a9",
+              "tail|end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921!|\u03a9",
+              "tail!|end"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224:\u03a9",
+              "tail:end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224!:\u03a9",
+              "tail!:end"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-quote-disabled-composition",
+        "expected": {
+          "id": "csv-v2-holdout-quote-disabled-composition",
+          "status": "ok",
+          "value": [
+            [
+              "'x'",
+              "a|b",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-quote-disabled-composition",
+          "status": "ok",
+          "value": [
+            [
+              "'x'",
+              "a!|b",
+              ""
+            ]
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 59,
+    "passed": 56,
+    "failures": [
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921|\u03a9",
+              "tail|end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921!|\u03a9",
+              "tail!|end"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224:\u03a9",
+              "tail:end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224!:\u03a9",
+              "tail!:end"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-quote-disabled-composition",
+        "expected": {
+          "id": "csv-v2-holdout-quote-disabled-composition",
+          "status": "ok",
+          "value": [
+            [
+              "'x'",
+              "a|b",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-quote-disabled-composition",
+          "status": "ok",
+          "value": [
+            [
+              "'x'",
+              "a!|b",
+              ""
+            ]
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

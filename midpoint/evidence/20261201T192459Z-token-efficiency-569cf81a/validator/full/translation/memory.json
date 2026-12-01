@@ -1,0 +1,59 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The implementation translates the Java 'LuhnCheckDigit' and its abstract parent 'ModulusCheckDigit'. It adheres to the Luhn algorithm logic where even positions (from the right) are weighted by 2 (with values > 9 having 9 subtracted) and odd positions by 1. The 'run' function acts as a facade, delegating to a singleton 'LuhnCheckDigit' instance. Java's 'GenericValidator.isBlankOrNull' is replicated via the 'is_blank_or_null' helper. Exception handling is mapped to standard Python exceptions usin",
+    "runtimes": {
+      "cpython": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '\uff11'",
+              "traceback": "Traceback (most recent call last):\n  File \"guest_driver.py\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 62, in run\n  File \"candidate.py\", line 45, in calculate\n  File \"candidate.py\", line 35, in _calculate_modulus\n  File \"candidate.py\", line 21, in _to_int\ncandidate.CheckDigitException: Invalid Character[1] = '\uff11'\n"
+            }
+          }
+        }
+      },
+      "graal": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '\uff11'",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 62, in run\n  File \"candidate.py\", line 45, in calculate\n  File \"candidate.py\", line 35, in _calculate_modulus\n  File \"candidate.py\", line 21, in _to_int\ncandidate.CheckDigitException: Invalid Character[1] = '\uff11'\n"
+            }
+          }
+        }
+      }
+    }
+  }
+]

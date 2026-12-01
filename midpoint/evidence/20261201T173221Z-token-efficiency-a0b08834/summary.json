@@ -1,0 +1,1493 @@
+[
+  {
+    "library": "csv",
+    "arm": "full",
+    "generation_seconds": 204.314,
+    "calls": 4,
+    "attempts": [
+      {
+        "attempt": 0,
+        "accepted": true,
+        "cumulative_model_tokens": 55264,
+        "usage": {
+          "input_tokens": 53012,
+          "output_tokens": 2252,
+          "thinking_tokens": 1158,
+          "provider_usage": {
+            "promptTokenCount": 53012,
+            "candidatesTokenCount": 1094,
+            "totalTokenCount": 55264,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 53012
+              }
+            ],
+            "thoughtsTokenCount": 1158,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 45,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 45,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "accepted": false,
+        "cumulative_model_tokens": 113927,
+        "usage": {
+          "input_tokens": 55927,
+          "output_tokens": 2736,
+          "thinking_tokens": 1231,
+          "provider_usage": {
+            "promptTokenCount": 55927,
+            "candidatesTokenCount": 1505,
+            "totalTokenCount": 58663,
+            "cachedContentTokenCount": 51013,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 55927
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 51013
+              }
+            ],
+            "thoughtsTokenCount": 1231,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 56,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 56,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "cumulative_model_tokens": 173669,
+        "usage": {
+          "input_tokens": 56338,
+          "output_tokens": 3404,
+          "thinking_tokens": 2180,
+          "provider_usage": {
+            "promptTokenCount": 56338,
+            "candidatesTokenCount": 1224,
+            "totalTokenCount": 59742,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 56338
+              }
+            ],
+            "thoughtsTokenCount": 2180,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 54,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 54,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "cumulative_model_tokens": 233381,
+        "usage": {
+          "input_tokens": 56752,
+          "output_tokens": 2960,
+          "thinking_tokens": 1480,
+          "provider_usage": {
+            "promptTokenCount": 56752,
+            "candidatesTokenCount": 1480,
+            "totalTokenCount": 59712,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 56752
+              }
+            ],
+            "thoughtsTokenCount": 1480,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 53,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 53,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "development_validation_seconds": 18.571,
+    "accounted_usd": 0.2507221875,
+    "usage_known": true,
+    "status": "generated",
+    "reported_tokens": 233381,
+    "requests_without_usage": 0,
+    "reported_guidance_tokens": 0,
+    "input_tokens": 222029,
+    "output_tokens": 11352,
+    "total_tokens": 233381,
+    "guidance_tokens": 0,
+    "translation_tokens": 233381,
+    "scores": {
+      "visible": {
+        "cpython": {
+          "passed": 45,
+          "total": 101,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 45,
+          "total": 101,
+          "status": "completed"
+        }
+      },
+      "holdout": {
+        "cpython": {
+          "passed": 15,
+          "total": 59,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 15,
+          "total": 59,
+          "status": "completed"
+        }
+      }
+    },
+    "full_pass": false,
+    "validation_seconds": 9.213,
+    "end_to_end_seconds": 232.098
+  },
+  {
+    "library": "csv",
+    "arm": "compact",
+    "generation_seconds": 32.459,
+    "calls": 4,
+    "attempts": [
+      {
+        "attempt": 0,
+        "accepted": true,
+        "cumulative_model_tokens": 21054,
+        "usage": {
+          "input_tokens": 19895,
+          "output_tokens": 1159,
+          "thinking_tokens": 109,
+          "provider_usage": {
+            "promptTokenCount": 19895,
+            "candidatesTokenCount": 1050,
+            "totalTokenCount": 21054,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 19895
+              }
+            ],
+            "thoughtsTokenCount": 109,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 12,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 12,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "accepted": false,
+        "cumulative_model_tokens": 44786,
+        "usage": {
+          "input_tokens": 22624,
+          "output_tokens": 1108,
+          "thinking_tokens": 109,
+          "provider_usage": {
+            "promptTokenCount": 22624,
+            "candidatesTokenCount": 999,
+            "totalTokenCount": 23732,
+            "cachedContentTokenCount": 18266,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 22624
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 18266
+              }
+            ],
+            "thoughtsTokenCount": 109,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 32,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 32,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "cumulative_model_tokens": 69641,
+        "usage": {
+          "input_tokens": 22979,
+          "output_tokens": 1876,
+          "thinking_tokens": 791,
+          "provider_usage": {
+            "promptTokenCount": 22979,
+            "candidatesTokenCount": 1085,
+            "totalTokenCount": 24855,
+            "cachedContentTokenCount": 20298,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 22979
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 20298
+              }
+            ],
+            "thoughtsTokenCount": 791,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 41,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 41,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "cumulative_model_tokens": 95087,
+        "usage": {
+          "input_tokens": 23358,
+          "output_tokens": 2088,
+          "thinking_tokens": 985,
+          "provider_usage": {
+            "promptTokenCount": 23358,
+            "candidatesTokenCount": 1103,
+            "totalTokenCount": 25446,
+            "cachedContentTokenCount": 20301,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 23358
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 20301
+              }
+            ],
+            "thoughtsTokenCount": 985,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 38,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 38,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 7,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "development_validation_seconds": 18.831,
+    "accounted_usd": 0.10666875,
+    "usage_known": true,
+    "status": "generated",
+    "reported_tokens": 95087,
+    "requests_without_usage": 0,
+    "reported_guidance_tokens": 0,
+    "input_tokens": 88856,
+    "output_tokens": 6231,
+    "total_tokens": 95087,
+    "guidance_tokens": 0,
+    "translation_tokens": 95087,
+    "scores": {
+      "visible": {
+        "cpython": {
+          "passed": 12,
+          "total": 101,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 12,
+          "total": 101,
+          "status": "completed"
+        }
+      },
+      "holdout": {
+        "cpython": {
+          "passed": 7,
+          "total": 59,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 7,
+          "total": 59,
+          "status": "completed"
+        }
+      }
+    },
+    "full_pass": false,
+    "validation_seconds": 9.162,
+    "end_to_end_seconds": 60.452
+  },
+  {
+    "library": "csv",
+    "arm": "auto_guidance",
+    "generation_seconds": 52.75,
+    "calls": 5,
+    "attempts": [
+      {
+        "attempt": 0,
+        "accepted": true,
+        "cumulative_model_tokens": 42486,
+        "usage": {
+          "input_tokens": 19910,
+          "output_tokens": 2469,
+          "thinking_tokens": 1254,
+          "provider_usage": {
+            "promptTokenCount": 19910,
+            "candidatesTokenCount": 1215,
+            "totalTokenCount": 22379,
+            "cachedContentTokenCount": 16217,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 19910
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 16217
+              }
+            ],
+            "thoughtsTokenCount": 1254,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 47,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 47,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "accepted": false,
+        "cumulative_model_tokens": 66637,
+        "usage": {
+          "input_tokens": 22869,
+          "output_tokens": 1282,
+          "thinking_tokens": 0,
+          "provider_usage": {
+            "promptTokenCount": 22869,
+            "candidatesTokenCount": 1282,
+            "totalTokenCount": 24151,
+            "cachedContentTokenCount": 18268,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 22869
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 18268
+              }
+            ],
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 48,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 48,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "cumulative_model_tokens": 91558,
+        "usage": {
+          "input_tokens": 23286,
+          "output_tokens": 1635,
+          "thinking_tokens": 85,
+          "provider_usage": {
+            "promptTokenCount": 23286,
+            "candidatesTokenCount": 1550,
+            "totalTokenCount": 24921,
+            "cachedContentTokenCount": 20301,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 23286
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 20301
+              }
+            ],
+            "thoughtsTokenCount": 85,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 51,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 51,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "cumulative_model_tokens": 117435,
+        "usage": {
+          "input_tokens": 23697,
+          "output_tokens": 2180,
+          "thinking_tokens": 921,
+          "provider_usage": {
+            "promptTokenCount": 23697,
+            "candidatesTokenCount": 1259,
+            "totalTokenCount": 25877,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 23697
+              }
+            ],
+            "thoughtsTokenCount": 921,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 50,
+            "total": 101,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 50,
+            "total": 101,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 15,
+            "total": 59,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "development_validation_seconds": 18.757,
+    "accounted_usd": 0.131866875,
+    "usage_known": true,
+    "status": "generated",
+    "reported_tokens": 117435,
+    "requests_without_usage": 0,
+    "reported_guidance_tokens": 20107,
+    "input_tokens": 109694,
+    "output_tokens": 7741,
+    "total_tokens": 117435,
+    "guidance_tokens": 20107,
+    "translation_tokens": 97328,
+    "scores": {
+      "visible": {
+        "cpython": {
+          "passed": 47,
+          "total": 101,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 47,
+          "total": 101,
+          "status": "completed"
+        }
+      },
+      "holdout": {
+        "cpython": {
+          "passed": 15,
+          "total": 59,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 15,
+          "total": 59,
+          "status": "completed"
+        }
+      }
+    },
+    "full_pass": false,
+    "validation_seconds": 9.186,
+    "end_to_end_seconds": 80.693
+  },
+  {
+    "library": "validator",
+    "arm": "compact",
+    "generation_seconds": 39.54,
+    "calls": 4,
+    "attempts": [
+      {
+        "attempt": 0,
+        "accepted": true,
+        "cumulative_model_tokens": 2067,
+        "usage": {
+          "input_tokens": 1077,
+          "output_tokens": 990,
+          "thinking_tokens": 123,
+          "provider_usage": {
+            "promptTokenCount": 1077,
+            "candidatesTokenCount": 867,
+            "totalTokenCount": 2067,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1077
+              }
+            ],
+            "thoughtsTokenCount": 123,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "accepted": false,
+        "cumulative_model_tokens": 5675,
+        "usage": {
+          "input_tokens": 2574,
+          "output_tokens": 1034,
+          "thinking_tokens": 94,
+          "provider_usage": {
+            "promptTokenCount": 2574,
+            "candidatesTokenCount": 940,
+            "totalTokenCount": 3608,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 2574
+              }
+            ],
+            "thoughtsTokenCount": 94,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "cumulative_model_tokens": 9896,
+        "usage": {
+          "input_tokens": 3220,
+          "output_tokens": 1001,
+          "thinking_tokens": 110,
+          "provider_usage": {
+            "promptTokenCount": 3220,
+            "candidatesTokenCount": 891,
+            "totalTokenCount": 4221,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 3220
+              }
+            ],
+            "thoughtsTokenCount": 110,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "cumulative_model_tokens": 14549,
+        "usage": {
+          "input_tokens": 3579,
+          "output_tokens": 1074,
+          "thinking_tokens": 137,
+          "provider_usage": {
+            "promptTokenCount": 3579,
+            "candidatesTokenCount": 937,
+            "totalTokenCount": 4653,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 3579
+              }
+            ],
+            "thoughtsTokenCount": 137,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "development_validation_seconds": 20.438,
+    "accounted_usd": 0.025168125,
+    "usage_known": true,
+    "status": "generated",
+    "reported_tokens": 14549,
+    "requests_without_usage": 0,
+    "reported_guidance_tokens": 0,
+    "input_tokens": 10450,
+    "output_tokens": 4099,
+    "total_tokens": 14549,
+    "guidance_tokens": 0,
+    "translation_tokens": 14549,
+    "scores": {
+      "visible": {
+        "cpython": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        }
+      },
+      "holdout": {
+        "cpython": {
+          "passed": 135,
+          "total": 136,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 135,
+          "total": 136,
+          "status": "completed"
+        }
+      }
+    },
+    "full_pass": false,
+    "validation_seconds": 9.174,
+    "end_to_end_seconds": 69.152
+  },
+  {
+    "library": "validator",
+    "arm": "auto_guidance",
+    "generation_seconds": 54.857,
+    "calls": 5,
+    "attempts": [
+      {
+        "attempt": 0,
+        "accepted": true,
+        "cumulative_model_tokens": 3566,
+        "usage": {
+          "input_tokens": 1140,
+          "output_tokens": 953,
+          "thinking_tokens": 125,
+          "provider_usage": {
+            "promptTokenCount": 1140,
+            "candidatesTokenCount": 828,
+            "totalTokenCount": 2093,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1140
+              }
+            ],
+            "thoughtsTokenCount": 125,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 18,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 84,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "accepted": false,
+        "cumulative_model_tokens": 8476,
+        "usage": {
+          "input_tokens": 3995,
+          "output_tokens": 915,
+          "thinking_tokens": 92,
+          "provider_usage": {
+            "promptTokenCount": 3995,
+            "candidatesTokenCount": 823,
+            "totalTokenCount": 4910,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 3995
+              }
+            ],
+            "thoughtsTokenCount": 92,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 24,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 84,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "cumulative_model_tokens": 13967,
+        "usage": {
+          "input_tokens": 4493,
+          "output_tokens": 998,
+          "thinking_tokens": 95,
+          "provider_usage": {
+            "promptTokenCount": 4493,
+            "candidatesTokenCount": 903,
+            "totalTokenCount": 5491,
+            "cachedContentTokenCount": 1958,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4493
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1958
+              }
+            ],
+            "thoughtsTokenCount": 95,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 4,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 84,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "cumulative_model_tokens": 20047,
+        "usage": {
+          "input_tokens": 4991,
+          "output_tokens": 1089,
+          "thinking_tokens": 137,
+          "provider_usage": {
+            "promptTokenCount": 4991,
+            "candidatesTokenCount": 952,
+            "totalTokenCount": 6080,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4991
+              }
+            ],
+            "thoughtsTokenCount": 137,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 21,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 84,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "development_validation_seconds": 18.554,
+    "accounted_usd": 0.030927187499999998,
+    "usage_known": true,
+    "status": "generated",
+    "reported_tokens": 20047,
+    "requests_without_usage": 0,
+    "reported_guidance_tokens": 1473,
+    "input_tokens": 15733,
+    "output_tokens": 4314,
+    "total_tokens": 20047,
+    "guidance_tokens": 1473,
+    "translation_tokens": 18574,
+    "scores": {
+      "visible": {
+        "cpython": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 18,
+          "total": 30,
+          "status": "completed"
+        }
+      },
+      "holdout": {
+        "cpython": {
+          "passed": 135,
+          "total": 136,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 84,
+          "total": 136,
+          "status": "completed"
+        }
+      }
+    },
+    "full_pass": false,
+    "validation_seconds": 9.497,
+    "end_to_end_seconds": 82.908
+  },
+  {
+    "library": "validator",
+    "arm": "full",
+    "generation_seconds": 72.372,
+    "calls": 4,
+    "attempts": [
+      {
+        "attempt": 0,
+        "accepted": true,
+        "cumulative_model_tokens": 3961,
+        "usage": {
+          "input_tokens": 3015,
+          "output_tokens": 946,
+          "thinking_tokens": 113,
+          "provider_usage": {
+            "promptTokenCount": 3015,
+            "candidatesTokenCount": 833,
+            "totalTokenCount": 3961,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 3015
+              }
+            ],
+            "thoughtsTokenCount": 113,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "accepted": false,
+        "cumulative_model_tokens": 9695,
+        "usage": {
+          "input_tokens": 4446,
+          "output_tokens": 1288,
+          "thinking_tokens": 116,
+          "provider_usage": {
+            "promptTokenCount": 4446,
+            "candidatesTokenCount": 1172,
+            "totalTokenCount": 5734,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4446
+              }
+            ],
+            "thoughtsTokenCount": 116,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "cumulative_model_tokens": 15473,
+        "usage": {
+          "input_tokens": 4796,
+          "output_tokens": 982,
+          "thinking_tokens": 127,
+          "provider_usage": {
+            "promptTokenCount": 4796,
+            "candidatesTokenCount": 855,
+            "totalTokenCount": 5778,
+            "cachedContentTokenCount": 1964,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 4796
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1964
+              }
+            ],
+            "thoughtsTokenCount": 127,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "cumulative_model_tokens": 23612,
+        "usage": {
+          "input_tokens": 5157,
+          "output_tokens": 2982,
+          "thinking_tokens": 2097,
+          "provider_usage": {
+            "promptTokenCount": 5157,
+            "candidatesTokenCount": 885,
+            "totalTokenCount": 8139,
+            "cachedContentTokenCount": 1969,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 5157
+              }
+            ],
+            "cacheTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1969
+              }
+            ],
+            "thoughtsTokenCount": 2097,
+            "serviceTier": "standard"
+          }
+        },
+        "visible": {
+          "cpython": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 28,
+            "total": 30,
+            "status": "completed"
+          }
+        },
+        "selected_holdout": {
+          "cpython": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          },
+          "graal": {
+            "passed": 135,
+            "total": 136,
+            "status": "completed"
+          }
+        }
+      }
+    ],
+    "development_validation_seconds": 18.015,
+    "accounted_usd": 0.039568124999999996,
+    "usage_known": true,
+    "status": "generated",
+    "reported_tokens": 23612,
+    "requests_without_usage": 0,
+    "reported_guidance_tokens": 0,
+    "input_tokens": 17414,
+    "output_tokens": 6198,
+    "total_tokens": 23612,
+    "guidance_tokens": 0,
+    "translation_tokens": 23612,
+    "scores": {
+      "visible": {
+        "cpython": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        }
+      },
+      "holdout": {
+        "cpython": {
+          "passed": 135,
+          "total": 136,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 135,
+          "total": 136,
+          "status": "completed"
+        }
+      }
+    },
+    "full_pass": false,
+    "validation_seconds": 9.224,
+    "end_to_end_seconds": 99.611
+  }
+]

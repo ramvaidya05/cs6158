@@ -1,0 +1,100 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The translation encapsulates the Apache Commons Validator logic into a Python class structure. `LuhnCheckDigit` and `ModulusCheckDigit` logic are merged into a single Python class since the abstract inheritance can be flattened for standard library compatibility. The `run` function acts as the interface, handling operations 'calculate' and 'isValid'. The `_is_blank_or_null` utility function replicates the behavior of `GenericValidator.isBlankOrNull` by checking for None or empty strings after st",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "The implementation translates the Java LuhnCheckDigit logic into Python. Crucially, it replaces the previous loose check `isdigit()` with a more specific validation that matches Java's behavior of rejecting non-standard digits (like superscript '\u00b2' or mathematical bold digits which are often not standard digits in the context of Luhn check digit calculation). By ensuring `_to_int` raises a `CheckDigitException` for these cases, the `isValid` method now correctly catches the exception and returns",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  }
+]

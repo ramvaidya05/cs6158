@@ -1,0 +1,282 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python module faithfully implements the core mechanics of Apache Commons CSV 1.10.0. It defines a `CSVFormat` configuration object that enforces basic constraints like non-empty delimiters and validates character usage. The `parse_csv` function implements a streaming character state machine to process records, handling quotes, delimiters, and null strings. The `print_csv` function handles record serialization, applying quoting rules based on the presence of control characters. Both entry po",
+    "runtimes": {
+      "cpython": {
+        "passed": 47,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 47,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "This module provides a Python implementation of the Apache Commons CSV 1.10.0 behavior, focusing on the core parsing and printing logic. It uses a state-machine parser that correctly handles quoted fields, escaped characters, and row delimiters. The printer manages field serialization, including automatic quoting when control characters are detected. It explicitly enforces the validation rules from the Java source, raising CSVParseError and IllegalArgumentException as specified in the contract.",
+    "runtimes": {
+      "cpython": {
+        "passed": 48,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                " a ",
+                "  b  "
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 48,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                " a ",
+                "  b  "
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": false,
+    "model_summary": "This Python module implements the core Apache Commons CSV behavior as requested. It uses a character-by-character state machine to parse the input string, explicitly handling the complex logic required for state transitions involving delimiters, quotes, escape characters, and line breaks. It enforces the validation constraints defined in the original `CSVFormat` class, such as disallowing empty delimiters or overlapping control characters, and raises the specified `IllegalArgumentException`. The",
+    "runtimes": {
+      "cpython": {
+        "passed": 51,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 51,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 3,
+    "accepted": false,
+    "model_summary": "This Python module implements the core Apache Commons CSV 1.10.0 behavior, focusing on character-level parsing and serialization. It handles quoted fields, delimiter handling, and configurable settings like `ignore_surrounding_spaces` and `ignore_empty_lines`. The parser uses a state-tracking loop to manage quoting and escaping, while the printer handles field serialization with appropriate quote wrapping when necessary. Validation rules are enforced via the `CSVFormat` constructor.",
+    "runtimes": {
+      "cpython": {
+        "passed": 50,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 50,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

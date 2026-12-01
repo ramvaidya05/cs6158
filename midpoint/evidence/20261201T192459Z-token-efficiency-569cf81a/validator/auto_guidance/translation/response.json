@@ -1,0 +1,81 @@
+{
+  "code": "import string\n\nclass CheckDigitException(Exception):\n    pass\n\ndef is_blank_or_null(code):\n    return code is None or len(code.strip()) == 0\n\nclass ModulusCheckDigit:\n    def __init__(self, modulus=10):\n        self.modulus = modulus\n\n    def to_int(self, char, left_pos, right_pos):\n        if '0' <= char <= '9':\n            return int(char)\n        raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{char}'\")\n\n    def to_check_digit(self, char_value):\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value = {char_value}\")\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        raise NotImplementedError()\n\n    def calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        lth = len(code) + (0 if includes_check_digit else 1)\n        for i, char in enumerate(code):\n            left_pos = i + 1\n            right_pos = lth - i\n            char_value = self.to_int(char, left_pos, right_pos)\n            total += self.weighted_value(char_value, left_pos, right_pos)\n        \n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self.modulus\n\n    def calculate(self, code):\n        if is_blank_or_null(code):\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self.calculate_modulus(code, False)\n        char_value = (self.modulus - modulus_result) % self.modulus\n        return self.to_check_digit(char_value)\n\n    def is_valid(self, code):\n        if is_blank_or_null(code):\n            return False\n        try:\n            modulus_result = self.calculate_modulus(code, True)\n            return modulus_result == 0\n        except CheckDigitException:\n            return False\n\nclass LuhnCheckDigit(ModulusCheckDigit):\n    POSITION_WEIGHT = [2, 1]\n\n    def __init__(self):\n        super().__init__(10)\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        weight = self.POSITION_WEIGHT[right_pos % 2]\n        weighted_val = char_value * weight\n        return (weighted_val - 9) if weighted_val > 9 else weighted_val\n\n_luhn_instance = LuhnCheckDigit()\n\ndef run(operation, data):\n    if operation == 'calculate':\n        try:\n            return _luhn_instance.calculate(data)\n        except CheckDigitException as e:\n            raise ValueError(str(e))\n    elif operation == 'isValid':\n        return _luhn_instance.is_valid(data)\n    else:\n        raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "The implementation translates the Java hierarchy by creating a base class 'ModulusCheckDigit' and a concrete 'LuhnCheckDigit'. Java's 'CheckDigitException' is mapped to a custom Python exception class. 'GenericValidator.isBlankOrNull' is implemented as a helper function. The 'weighted_value' logic uses Python's standard modulo and arithmetic operators which handle the integer math identical to Java for these ranges. The 'run' function acts as the interface, mapping the 'calculate' operation to trigger a ValueError for compatibility with the requirement to raise errors on CheckDigitException while 'isValid' returns a boolean.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "ah8Pa7vMJd2ho_UPldD12Ao",
+    "usage": {
+      "input_tokens": 1149,
+      "output_tokens": 1055,
+      "thinking_tokens": 124,
+      "provider_usage": {
+        "promptTokenCount": 1149,
+        "candidatesTokenCount": 931,
+        "totalTokenCount": 2204,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1149
+          }
+        ],
+        "thoughtsTokenCount": 124,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 16.171
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import string\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef is_blank_or_null(code):\\n    return code is None or len(code.strip()) == 0\\n\\nclass ModulusCheckDigit:\\n    def __init__(self, modulus=10):\\n        self.modulus = modulus\\n\\n    def to_int(self, char, left_pos, right_pos):\\n        if '0' <= char <= '9':\\n            return int(char)\\n        raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{char}'\\\")\\n\\n    def to_check_digit(self, char_value):\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value = {char_value}\\\")\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        raise NotImplementedError()\\n\\n    def calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        lth = len(code) + (0 if includes_check_digit else 1)\\n        for i, char in enumerate(code):\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_value = self.to_int(char, left_pos, right_pos)\\n            total += self.weighted_value(char_value, left_pos, right_pos)\\n        \\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self.modulus\\n\\n    def calculate(self, code):\\n        if is_blank_or_null(code):\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self.calculate_modulus(code, False)\\n        char_value = (self.modulus - modulus_result) % self.modulus\\n        return self.to_check_digit(char_value)\\n\\n    def is_valid(self, code):\\n        if is_blank_or_null(code):\\n            return False\\n        try:\\n            modulus_result = self.calculate_modulus(code, True)\\n            return modulus_result == 0\\n        except CheckDigitException:\\n            return False\\n\\nclass LuhnCheckDigit(ModulusCheckDigit):\\n    POSITION_WEIGHT = [2, 1]\\n\\n    def __init__(self):\\n        super().__init__(10)\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        weight = self.POSITION_WEIGHT[right_pos % 2]\\n        weighted_val = char_value * weight\\n        return (weighted_val - 9) if weighted_val > 9 else weighted_val\\n\\n_luhn_instance = LuhnCheckDigit()\\n\\ndef run(operation, data):\\n    if operation == 'calculate':\\n        try:\\n            return _luhn_instance.calculate(data)\\n        except CheckDigitException as e:\\n            raise ValueError(str(e))\\n    elif operation == 'isValid':\\n        return _luhn_instance.is_valid(data)\\n    else:\\n        raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"The implementation translates the Java hierarchy by creating a base class 'ModulusCheckDigit' and a concrete 'LuhnCheckDigit'. Java's 'CheckDigitException' is mapped to a custom Python exception class. 'GenericValidator.isBlankOrNull' is implemented as a helper function. The 'weighted_value' logic uses Python's standard modulo and arithmetic operators which handle the integer math identical to Java for these ranges. The 'run' function acts as the interface, mapping the 'calculate' operation to trigger a ValueError for compatibility with the requirement to raise errors on CheckDigitException while 'isValid' returns a boolean.\"\n}",
+              "thoughtSignature": "EokFCoYFAVjVB3uizTJtrf9HAcXupw6JEgxGVXNy2fXHXxNn7BHPq6yAzKleZk6P4JrPEuTEKVly40h5iRDT94eg0JcGXmHAbGQfYLE5qh81A6mBE1O0MdZAgZmVnInrCdoWQOZ/8cH61RmuWdbSYuQdEMSk4q6xkpOzg00lANU9YzVtsJU+Cl80TWqUng8YQjv37+W5CvUdolbqAi98O4I0G40U5/ZXDQjGHb97I3St36+5T2mMcc+k4u923RbIhq3dYRDGD/Mvtr7vsnGtm83ND4aebHfZBVQoZGJGhU4VXBCPjPuaRC/Godh4LOwfO7lBUm+kgEKvFNtHgocv9zJNl++cVp187h4sFHv/IGHByY4LvJ2HyLk9WRBLFB/1ExkEoS7vShOS+/k77YXo7awO4n3ByP/VeWJMNmQNalO9g4dDN83yLmShyGI5/FxDScdIsj0g7Y2eA+1NWeKLsfjyy6Yib7/TJNsANTwlVw040x202aiHL8tfkNrY7KTzAz0usOt+0Emj73h6pQSj7dpsuQA7GP/rNspEkJgAg75V3J5ZWR1SGbbySdrS2QxKhpJY4pJu7QMIyHyYJ2bRLeCgLxurYQIk4CnGr5OJsQhcxucHDGPN8/SQv2Kb40aJqVOZuGT/p9LwrnCI+2Mzp1BwBk0roBhqkmTpTORS4KpEBeSKV9jWb+eJ1y+uawtBPF+GP1SXX54n/CawVegg8drdvXNM7hb+0H5jdJqsDVPTDk/jIuUKsnOaEWsCvjYxK2/VOag6stKzmMcrp+/dL4AM+l9EPTzI3deOihsrxhewNzLZgZKxc8xQ3r/JTZ4lus0WAn7LXKRLDNlABzphwJ39LfWukRR7ntgXCA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1149,
+      "candidatesTokenCount": 931,
+      "totalTokenCount": 2204,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1149
+        }
+      ],
+      "thoughtsTokenCount": 124,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "ah8Pa7vMJd2ho_UPldD12Ao",
+    "usage": {
+      "input_tokens": 1149,
+      "output_tokens": 1055,
+      "thinking_tokens": 124,
+      "provider_usage": {
+        "promptTokenCount": 1149,
+        "candidatesTokenCount": 931,
+        "totalTokenCount": 2204,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1149
+          }
+        ],
+        "thoughtsTokenCount": 124,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

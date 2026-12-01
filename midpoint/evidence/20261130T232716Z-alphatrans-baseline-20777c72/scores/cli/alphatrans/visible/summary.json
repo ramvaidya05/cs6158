@@ -1,0 +1,33 @@
+{
+  "runtimes": {
+    "cpython": {
+      "passed": 0,
+      "total": 44,
+      "status": "dependency_policy",
+      "passed_ids": [],
+      "failures": [
+        {
+          "kind": "dependency_policy",
+          "detail": "{\"status\": \"blocked\", \"stdlib_imports\": [\"__future__\", \"abc\", \"configparser\", \"copy\", \"datetime\", \"enum\", \"io\", \"numbers\", \"os\", \"pathlib\", \"re\", \"time\", \"typing\", \"urllib\"], \"unresolved_imports\": [], \"dynamic_loading_lines\": [763, 793], \"requirements\": [], \"policy\": \"Single Python module, standard-library only. No third-party distributions approved. Static inspection is not a security sandbox or a runtime compatibility guarantee.\"}",
+          "stderr": ""
+        }
+      ]
+    },
+    "graal": {
+      "passed": 0,
+      "total": 44,
+      "status": "dependency_policy",
+      "passed_ids": [],
+      "failures": [
+        {
+          "kind": "dependency_policy",
+          "detail": "{\"status\": \"blocked\", \"stdlib_imports\": [\"__future__\", \"abc\", \"configparser\", \"copy\", \"datetime\", \"enum\", \"io\", \"numbers\", \"os\", \"pathlib\", \"re\", \"time\", \"typing\", \"urllib\"], \"unresolved_imports\": [], \"dynamic_loading_lines\": [763, 793], \"requirements\": [], \"policy\": \"Single Python module, standard-library only. No third-party distributions approved. Static inspection is not a security sandbox or a runtime compatibility guarantee.\"}",
+          "stderr": ""
+        }
+      ]
+    }
+  },
+  "passed": 0,
+  "total": 88,
+  "all_pass": false
+}

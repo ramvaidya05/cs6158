@@ -1,0 +1,81 @@
+{
+  "code": "import io\nimport csv\nfrom collections import namedtuple\n\nclass CSVParseError(Exception): pass\nclass IllegalArgumentException(Exception): pass\n\nclass Config:\n    def __init__(self, settings):\n        self.delimiter = settings.get('delimiter', ',')\n        self.quote = settings.get('quote', '\"')\n        self.escape = settings.get('escape', None)\n        self.record_separator = settings.get('record_separator', '\\r\\n')\n        self.null_string = settings.get('null_string', None)\n        self.quote_mode = settings.get('quote_mode', 'MINIMAL')\n        self.ignore_empty_lines = settings.get('ignore_empty_lines', True)\n        self.ignore_surrounding_spaces = settings.get('ignore_surrounding_spaces', False)\n        self.trim = settings.get('trim', False)\n        if len(self.delimiter) != 1:\n            raise IllegalArgumentException(\"Delimiter must be 1 character\")\n        if self.quote and len(self.quote) != 1:\n            raise IllegalArgumentException(\"Quote must be 1 character\")\n        if self.escape and len(self.escape) != 1:\n            raise IllegalArgumentException(\"Escape must be 1 character\")\n\ndef parse_csv(text, config_dict):\n    config = Config(config_dict)\n    if not text:\n        return []\n    \n    try:\n        csv_reader = csv.reader(\n            io.StringIO(text),\n            delimiter=config.delimiter,\n            quotechar=config.quote if config.quote else '\\0',\n            escapechar=config.escape,\n            quoting=csv.QUOTE_MINIMAL if config.quote else csv.QUOTE_NONE,\n            skipinitialspace=config.ignore_surrounding_spaces\n        )\n        \n        result = []\n        for row in csv_reader:\n            processed_row = []\n            for field in row:\n                if config.trim:\n                    field = field.strip()\n                if config.null_string is not None and field == config.null_string:\n                    processed_row.append(None)\n                else:\n                    processed_row.append(field)\n            result.append(processed_row)\n        return result\n    except csv.Error as e:\n        raise CSVParseError(str(e))\n\ndef print_csv(records, config_dict):\n    config = Config(config_dict)\n    output = io.StringIO()\n    \n    quoting_map = {\n        'ALL': csv.QUOTE_ALL,\n        'ALL_NON_NULL': csv.QUOTE_ALL,\n        'MINIMAL': csv.QUOTE_MINIMAL,\n        'NON_NUMERIC': csv.QUOTE_NONNUMERIC,\n        'NONE': csv.QUOTE_NONE\n    }\n    \n    writer = csv.writer(\n        output,\n        delimiter=config.delimiter,\n        quotechar=config.quote if config.quote else '\\0',\n        escapechar=config.escape,\n        quoting=quoting_map.get(config.quote_mode, csv.QUOTE_MINIMAL),\n        lineterminator=config.record_separator\n    )\n    \n    for record in records:\n        row = []\n        for val in record:\n            if val is None:\n                row.append(config.null_string if config.null_string is not None else \"\")\n            else:\n                row.append(str(val))\n        writer.writerow(row)\n    \n    return output.getvalue()",
+  "explanation": "This module provides a faithful mapping of the core Apache Commons CSV 1.10.0 behavior using Python's standard `csv` library as the foundation. It implements the two requested entrypoints: `parse_csv` and `print_csv`. A `Config` class is used to normalize the provided configuration dictionary into attributes that map to Python's csv parameters. The `parse_csv` function handles the conversion of fields, including the specific `null_string` logic where a specific string representation is mapped to Python `None`. The `print_csv` function manages serialization, converting `None` values back to the configured `null_string` and ensuring that exact record separators are used. Custom exceptions `CSVParseError` and `IllegalArgumentException` are implemented to match the contract.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "NSAPa4WGOoau5NoPk5C0oQg",
+    "usage": {
+      "input_tokens": 19907,
+      "output_tokens": 1121,
+      "thinking_tokens": 94,
+      "provider_usage": {
+        "promptTokenCount": 19907,
+        "candidatesTokenCount": 1027,
+        "totalTokenCount": 21028,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19907
+          }
+        ],
+        "thoughtsTokenCount": 94,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 9.393
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import io\\nimport csv\\nfrom collections import namedtuple\\n\\nclass CSVParseError(Exception): pass\\nclass IllegalArgumentException(Exception): pass\\n\\nclass Config:\\n    def __init__(self, settings):\\n        self.delimiter = settings.get('delimiter', ',')\\n        self.quote = settings.get('quote', '\\\"')\\n        self.escape = settings.get('escape', None)\\n        self.record_separator = settings.get('record_separator', '\\\\r\\\\n')\\n        self.null_string = settings.get('null_string', None)\\n        self.quote_mode = settings.get('quote_mode', 'MINIMAL')\\n        self.ignore_empty_lines = settings.get('ignore_empty_lines', True)\\n        self.ignore_surrounding_spaces = settings.get('ignore_surrounding_spaces', False)\\n        self.trim = settings.get('trim', False)\\n        if len(self.delimiter) != 1:\\n            raise IllegalArgumentException(\\\"Delimiter must be 1 character\\\")\\n        if self.quote and len(self.quote) != 1:\\n            raise IllegalArgumentException(\\\"Quote must be 1 character\\\")\\n        if self.escape and len(self.escape) != 1:\\n            raise IllegalArgumentException(\\\"Escape must be 1 character\\\")\\n\\ndef parse_csv(text, config_dict):\\n    config = Config(config_dict)\\n    if not text:\\n        return []\\n    \\n    try:\\n        csv_reader = csv.reader(\\n            io.StringIO(text),\\n            delimiter=config.delimiter,\\n            quotechar=config.quote if config.quote else '\\\\0',\\n            escapechar=config.escape,\\n            quoting=csv.QUOTE_MINIMAL if config.quote else csv.QUOTE_NONE,\\n            skipinitialspace=config.ignore_surrounding_spaces\\n        )\\n        \\n        result = []\\n        for row in csv_reader:\\n            processed_row = []\\n            for field in row:\\n                if config.trim:\\n                    field = field.strip()\\n                if config.null_string is not None and field == config.null_string:\\n                    processed_row.append(None)\\n                else:\\n                    processed_row.append(field)\\n            result.append(processed_row)\\n        return result\\n    except csv.Error as e:\\n        raise CSVParseError(str(e))\\n\\ndef print_csv(records, config_dict):\\n    config = Config(config_dict)\\n    output = io.StringIO()\\n    \\n    quoting_map = {\\n        'ALL': csv.QUOTE_ALL,\\n        'ALL_NON_NULL': csv.QUOTE_ALL,\\n        'MINIMAL': csv.QUOTE_MINIMAL,\\n        'NON_NUMERIC': csv.QUOTE_NONNUMERIC,\\n        'NONE': csv.QUOTE_NONE\\n    }\\n    \\n    writer = csv.writer(\\n        output,\\n        delimiter=config.delimiter,\\n        quotechar=config.quote if config.quote else '\\\\0',\\n        escapechar=config.escape,\\n        quoting=quoting_map.get(config.quote_mode, csv.QUOTE_MINIMAL),\\n        lineterminator=config.record_separator\\n    )\\n    \\n    for record in records:\\n        row = []\\n        for val in record:\\n            if val is None:\\n                row.append(config.null_string if config.null_string is not None else \\\"\\\")\\n            else:\\n                row.append(str(val))\\n        writer.writerow(row)\\n    \\n    return output.getvalue()\",\n  \"explanation\": \"This module provides a faithful mapping of the core Apache Commons CSV 1.10.0 behavior using Python's standard `csv` library as the foundation. It implements the two requested entrypoints: `parse_csv` and `print_csv`. A `Config` class is used to normalize the provided configuration dictionary into attributes that map to Python's csv parameters. The `parse_csv` function handles the conversion of fields, including the specific `null_string` logic where a specific string representation is mapped to Python `None`. The `print_csv` function manages serialization, converting `None` values back to the configured `null_string` and ensuring that exact record separators are used. Custom exceptions `CSVParseError` and `IllegalArgumentException` are implemented to match the contract.\"\n}",
+              "thoughtSignature": "EpgECpUEAVjVB3vSgjPHE+p62rIKfm1dmoH85ImK7JcNOlnwpg7p3x4cCCZTCgC1t9ZKAisUD9BasDVih41ZreA7hSNOGzIqGFTaol1BHcebdoN/HLUD2QA4PUrA678Db7MjYBCDHElxbz1B0+LiW6spVY10zVhb84EMxbF7JSRNxtUbIZpPjHl4TDorS7Jc4mWcWEC2hvlQ9Qc9F3tHD//TntyOxBcPUc5GkpA01H5GZMtKxub+qwTckitayEDv0iWqvZKiQPHcn+VqsYCVh+prwrwF0nj7xFYC8v7asxGB1UOJ3DRCpNVey6UnG3zRWgnnwBG0oWz8GqufnOz/Zsa/+c6ubybCqY7IneUKXrb/VRXp5I0mVqL2tu7+utLpfeGUq7ibXbCOlmlKoqlI5xOlckXG2meTnkK3jF+xZBTWxsWDhIQptfGVgkw0XaBiLDtmaa9jBYggJ99MAFJmeQRvL52vpJShxnmLlH7+BNh0qQNIwpwOkL4H9hDadTqapGdneoB21vlDdoZBHr39dGNVgMgqpY9DATr5f59i/HekIENZUb+gsk2A5+LM2bDY6ft3GtBNp7mnvW/i0VuTJNSUIiHU4PMYGR0TE1CKPmC161ncZVfc0B/fagvflwBnaBQsoQUR5uTZ02HJOx2iwJFtYAJyxhn5caypEODkPquUnxzvocLoDrfqqMYS9QMoAo/Jq+D7ydtXAAs="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 19907,
+      "candidatesTokenCount": 1027,
+      "totalTokenCount": 21028,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19907
+        }
+      ],
+      "thoughtsTokenCount": 94,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "NSAPa4WGOoau5NoPk5C0oQg",
+    "usage": {
+      "input_tokens": 19907,
+      "output_tokens": 1121,
+      "thinking_tokens": 94,
+      "provider_usage": {
+        "promptTokenCount": 19907,
+        "candidatesTokenCount": 1027,
+        "totalTokenCount": 21028,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19907
+          }
+        ],
+        "thoughtsTokenCount": 94,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

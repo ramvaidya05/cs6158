@@ -1,0 +1,81 @@
+{
+  "code": "import csv\nimport io\nimport sys\n\nclass CSVParseError(Exception):\n    pass\n\nclass IllegalArgumentException(Exception):\n    pass\n\ndef _get_dialect(config):\n    # Mapping Commons CSV config to Python csv module params\n    # Note: Python's csv module is somewhat limited in custom flexibility compared to Java's byte-level lexer.\n    # We map common configurations best-effort.\n    dialect = csv.excel\n    if config.get('delimiter'):\n        dialect.delimiter = config['delimiter']\n    if config.get('quote'):\n        dialect.quotechar = config['quote']\n    if config.get('escape'):\n        dialect.escapechar = config['escape']\n    if config.get('record_separator'):\n        dialect.lineterminator = config['record_separator']\n    \n    # Quote Modes\n    q_mode = config.get('quote_mode')\n    if q_mode == 'ALL' or q_mode == 'ALL_NON_NULL':\n        dialect.quoting = csv.QUOTE_ALL\n    elif q_mode == 'MINIMAL':\n        dialect.quoting = csv.QUOTE_MINIMAL\n    elif q_mode == 'NONE':\n        dialect.quoting = csv.QUOTE_NONE\n    elif q_mode == 'NON_NUMERIC':\n        dialect.quoting = csv.QUOTE_NONNUMERIC\n    \n    return dialect\n\ndef parse_csv(text, config):\n    try:\n        dialect = _get_dialect(config)\n        # Handle trim/ignore_surrounding_spaces manually as csv module doesn't handle them implicitly\n        trim = config.get('trim', False)\n        \n        reader = csv.reader(io.StringIO(text), dialect=dialect)\n        records = []\n        for row in reader:\n            if config.get('ignore_empty_lines') and not any(row):\n                continue\n            \n            clean_row = []\n            null_string = config.get('null_string')\n            for field in row:\n                f = field.strip() if trim else field\n                if null_string is not None and f == null_string:\n                    clean_row.append(None)\n                else:\n                    clean_row.append(f)\n            records.append(clean_row)\n        return records\n    except Exception as e:\n        raise CSVParseError(str(e))\n\ndef print_csv(records, config):\n    try:\n        output = io.StringIO()\n        dialect = _get_dialect(config)\n        writer = csv.writer(output, dialect=dialect)\n        \n        null_string = config.get('null_string', '')\n        \n        for row in records:\n            processed_row = []\n            for item in row:\n                if item is None:\n                    processed_row.append(null_string)\n                else:\n                    processed_row.append(str(item))\n            writer.writerow(processed_row)\n            \n        return output.getvalue()\n    except Exception as e:\n        raise IllegalArgumentException(str(e))",
+  "explanation": "This Python implementation translates the core behavior of Apache Commons CSV 1.10.0 by utilizing the standard `csv` module as an engine, wrapped to adhere to the requested interface and behavior. \n\n1. `parse_csv`: This function configures a standard `csv.reader` based on the provided configuration dictionary. It manually handles post-processing logic such as `trim` (cleaning whitespace), `null_string` conversion (mapping specific strings to `None`), and `ignore_empty_lines` (filtering rows that contain no data). It raises `CSVParseError` for issues during parsing.\n\n2. `print_csv`: This function configures a `csv.writer`. It performs pre-processing to map `None` values back to the configured `null_string` and converts other inputs to strings before passing them to the writer. It uses `io.StringIO` to capture the output exactly. It raises `IllegalArgumentException` for invalid configurations or write errors.\n\n3. The dialect mapping attempts to translate standard `CSVFormat` settings (delimiter, quote, escape, quoting strategy) into the closest equivalents supported by Python's `csv` module. Note that Python's `csv` library does not support bit-perfect recreation of all Java Lexer quirks, but aligns with standard RFC 4180 parsing logic expected by `CSVFormat.DEFAULT`.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "hgUPa4CkE-3mytMP4rK1oQM",
+    "usage": {
+      "input_tokens": 19895,
+      "output_tokens": 1159,
+      "thinking_tokens": 109,
+      "provider_usage": {
+        "promptTokenCount": 19895,
+        "candidatesTokenCount": 1050,
+        "totalTokenCount": 21054,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19895
+          }
+        ],
+        "thoughtsTokenCount": 109,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 3.818
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import csv\\nimport io\\nimport sys\\n\\nclass CSVParseError(Exception):\\n    pass\\n\\nclass IllegalArgumentException(Exception):\\n    pass\\n\\ndef _get_dialect(config):\\n    # Mapping Commons CSV config to Python csv module params\\n    # Note: Python's csv module is somewhat limited in custom flexibility compared to Java's byte-level lexer.\\n    # We map common configurations best-effort.\\n    dialect = csv.excel\\n    if config.get('delimiter'):\\n        dialect.delimiter = config['delimiter']\\n    if config.get('quote'):\\n        dialect.quotechar = config['quote']\\n    if config.get('escape'):\\n        dialect.escapechar = config['escape']\\n    if config.get('record_separator'):\\n        dialect.lineterminator = config['record_separator']\\n    \\n    # Quote Modes\\n    q_mode = config.get('quote_mode')\\n    if q_mode == 'ALL' or q_mode == 'ALL_NON_NULL':\\n        dialect.quoting = csv.QUOTE_ALL\\n    elif q_mode == 'MINIMAL':\\n        dialect.quoting = csv.QUOTE_MINIMAL\\n    elif q_mode == 'NONE':\\n        dialect.quoting = csv.QUOTE_NONE\\n    elif q_mode == 'NON_NUMERIC':\\n        dialect.quoting = csv.QUOTE_NONNUMERIC\\n    \\n    return dialect\\n\\ndef parse_csv(text, config):\\n    try:\\n        dialect = _get_dialect(config)\\n        # Handle trim/ignore_surrounding_spaces manually as csv module doesn't handle them implicitly\\n        trim = config.get('trim', False)\\n        \\n        reader = csv.reader(io.StringIO(text), dialect=dialect)\\n        records = []\\n        for row in reader:\\n            if config.get('ignore_empty_lines') and not any(row):\\n                continue\\n            \\n            clean_row = []\\n            null_string = config.get('null_string')\\n            for field in row:\\n                f = field.strip() if trim else field\\n                if null_string is not None and f == null_string:\\n                    clean_row.append(None)\\n                else:\\n                    clean_row.append(f)\\n            records.append(clean_row)\\n        return records\\n    except Exception as e:\\n        raise CSVParseError(str(e))\\n\\ndef print_csv(records, config):\\n    try:\\n        output = io.StringIO()\\n        dialect = _get_dialect(config)\\n        writer = csv.writer(output, dialect=dialect)\\n        \\n        null_string = config.get('null_string', '')\\n        \\n        for row in records:\\n            processed_row = []\\n            for item in row:\\n                if item is None:\\n                    processed_row.append(null_string)\\n                else:\\n                    processed_row.append(str(item))\\n            writer.writerow(processed_row)\\n            \\n        return output.getvalue()\\n    except Exception as e:\\n        raise IllegalArgumentException(str(e))\",\n  \"explanation\": \"This Python implementation translates the core behavior of Apache Commons CSV 1.10.0 by utilizing the standard `csv` module as an engine, wrapped to adhere to the requested interface and behavior. \\n\\n1. `parse_csv`: This function configures a standard `csv.reader` based on the provided configuration dictionary. It manually handles post-processing logic such as `trim` (cleaning whitespace), `null_string` conversion (mapping specific strings to `None`), and `ignore_empty_lines` (filtering rows that contain no data). It raises `CSVParseError` for issues during parsing.\\n\\n2. `print_csv`: This function configures a `csv.writer`. It performs pre-processing to map `None` values back to the configured `null_string` and converts other inputs to strings before passing them to the writer. It uses `io.StringIO` to capture the output exactly. It raises `IllegalArgumentException` for invalid configurations or write errors.\\n\\n3. The dialect mapping attempts to translate standard `CSVFormat` settings (delimiter, quote, escape, quoting strategy) into the closest equivalents supported by Python's `csv` module. Note that Python's `csv` library does not support bit-perfect recreation of all Java Lexer quirks, but aligns with standard RFC 4180 parsing logic expected by `CSVFormat.DEFAULT`.\"\n}",
+              "thoughtSignature": "EugECuUEAVjVB3vVGx1L8F/RQedncnKlnf6PZ1fQ8iVZfWTaRtH7Rnh/CQsRfLIcRNjT05/aDNlEak/5ANFvvHETyNS93v5efHr2TiSVy3TFbqUvKL6br7zbiJLgezTwoAp1q1Rz0/qSRzkaO1A4RGM0r/U/WyB2PmQCbsGwrBMUzgFHPoUtixKqLkL1RWGZ5wxY2YCYM5bjeBTXg2Wwd5cjqzMuUu0R5Cc3vLeh/43zt3HXNAA0sN/4QBUb/NtnxK2M/pV7G/ENElmfRbIKE7G3KQBdL9tNgve8BGnEZOjx36NQGXo+c5UYBF2feU/eqQsOHpO9yqULzYNKX2VxlXyomgTyavfKcIaixO2hB0ioxFdB4i6iiSOkdGKwvKTI0jUn039UohXOUZmFwBFYRTyL7DEf0rUm4HtZPiLo/2TAMI73/oOmY2sc9vm1pMqedmWuMHjwf7uDT4ifF2GkohvopcZ7qF3Om9NHcSRFZSoHd+fZgUk9HilIQ1JfWyiPgP4hQJ8lkHEJmBbwrY5qvpW1PzT9GvkSuozTDNwPWnYM2wm4CpHfcSqsfiHX/49wxnDb5GE6czjE0uxyVRI8Q5kqFPYriargbniS2nzfedX1CwwbuSB5LJ0JWY/U9HFWKJSbSvmMnW+Np4S48zSqDtnLRzShRVFROHH5U0h/iFsWchTCOL1cURpvu3a9rZgMylCDG1AWu/SiOcuaEY0nxPpdL/NzCdNI9O33UnElPBv8Vxac3qReWevj0cyNJLkF5csCrjPd6mHg24z7gvZUWj+0n7xjuk6RHcoxN6z6mit/0lU09VaQYY9DTQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 19895,
+      "candidatesTokenCount": 1050,
+      "totalTokenCount": 21054,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19895
+        }
+      ],
+      "thoughtsTokenCount": 109,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "hgUPa4CkE-3mytMP4rK1oQM",
+    "usage": {
+      "input_tokens": 19895,
+      "output_tokens": 1159,
+      "thinking_tokens": 109,
+      "provider_usage": {
+        "promptTokenCount": 19895,
+        "candidatesTokenCount": 1050,
+        "totalTokenCount": 21054,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19895
+          }
+        ],
+        "thoughtsTokenCount": 109,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

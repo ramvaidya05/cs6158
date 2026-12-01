@@ -1,0 +1,81 @@
+{
+  "code": "import unicodedata\n\nclass CheckDigitException(Exception):\n    pass\n\ndef _is_digit(char):\n    # Java's Character.isDigit returns true for Unicode digits (General Category Nd).\n    # Python's str.isdigit() also covers this, but we should be consistent with \n    # Character.getNumericValue behavior which only works for these digits.\n    return unicodedata.category(char) == 'Nd'\n\ndef _get_numeric_value(char):\n    # Java's Character.getNumericValue() returns non-negative integers for digits\n    # and -1 or -2 for other characters. We need to mirror this strict digit constraint.\n    if _is_digit(char):\n        return int(char)\n    return -1\n\ndef is_blank_or_null(code):\n    return code is None or len(code.strip()) == 0\n\ndef to_int(character, left_pos):\n    val = _get_numeric_value(character)\n    if val >= 0:\n        return val\n    raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\ndef weighted_value(char_value, right_pos):\n    position_weight = [2, 1]\n    weight = position_weight[right_pos % 2]\n    weighted_val = char_value * weight\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\n\ndef calculate_modulus(code, includes_check_digit):\n    modulus = 10\n    total = 0\n    lth = len(code) + (0 if includes_check_digit else 1)\n    for i, char in enumerate(code):\n        left_pos = i + 1\n        right_pos = lth - i\n        char_value = to_int(char, left_pos)\n        total += weighted_value(char_value, right_pos)\n    if total == 0:\n        raise CheckDigitException(\"Invalid code, sum is zero\")\n    return total % modulus\n\ndef calculate(code):\n    if is_blank_or_null(code):\n        raise CheckDigitException(\"Code is missing\")\n    modulus_result = calculate_modulus(code, False)\n    modulus = 10\n    char_value = (modulus - modulus_result) % modulus\n    if 0 <= char_value <= 9:\n        return str(char_value)\n    raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\ndef is_valid(code):\n    if is_blank_or_null(code):\n        return False\n    try:\n        modulus_result = calculate_modulus(code, True)\n        return modulus_result == 0\n    except CheckDigitException:\n        return False\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        try:\n            return calculate(data)\n        except CheckDigitException as e:\n            raise ValueError(str(e))\n    elif operation == \"isValid\":\n        return is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This translation ensures strict compliance with Apache Commons Validator by mirroring the exact mathematical behavior of the Luhn algorithm. The critical fix involves the handling of Java Character/String semantics; Java's `Character.isDigit` is more nuanced than Python's `str.isdigit` (which in Python sometimes includes superscripts like \u00b2). By using `unicodedata.category` to specifically target 'Nd' (Decimal Digit), we ensure compatibility with the Java implementation's `Character.isDigit` logic. The implementation of `calculate` and `isValid` follows the inheritance hierarchy of `ModulusCheckDigit`, correctly applying the positional weighting and modulus logic.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "JR8Pa4yhMMSMjrEP8dCqsQQ",
+    "usage": {
+      "input_tokens": 2623,
+      "output_tokens": 1005,
+      "thinking_tokens": 98,
+      "provider_usage": {
+        "promptTokenCount": 2623,
+        "candidatesTokenCount": 907,
+        "totalTokenCount": 3628,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2623
+          }
+        ],
+        "thoughtsTokenCount": 98,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 4.526
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import unicodedata\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef _is_digit(char):\\n    # Java's Character.isDigit returns true for Unicode digits (General Category Nd).\\n    # Python's str.isdigit() also covers this, but we should be consistent with \\n    # Character.getNumericValue behavior which only works for these digits.\\n    return unicodedata.category(char) == 'Nd'\\n\\ndef _get_numeric_value(char):\\n    # Java's Character.getNumericValue() returns non-negative integers for digits\\n    # and -1 or -2 for other characters. We need to mirror this strict digit constraint.\\n    if _is_digit(char):\\n        return int(char)\\n    return -1\\n\\ndef is_blank_or_null(code):\\n    return code is None or len(code.strip()) == 0\\n\\ndef to_int(character, left_pos):\\n    val = _get_numeric_value(character)\\n    if val >= 0:\\n        return val\\n    raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\ndef weighted_value(char_value, right_pos):\\n    position_weight = [2, 1]\\n    weight = position_weight[right_pos % 2]\\n    weighted_val = char_value * weight\\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\\n\\ndef calculate_modulus(code, includes_check_digit):\\n    modulus = 10\\n    total = 0\\n    lth = len(code) + (0 if includes_check_digit else 1)\\n    for i, char in enumerate(code):\\n        left_pos = i + 1\\n        right_pos = lth - i\\n        char_value = to_int(char, left_pos)\\n        total += weighted_value(char_value, right_pos)\\n    if total == 0:\\n        raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n    return total % modulus\\n\\ndef calculate(code):\\n    if is_blank_or_null(code):\\n        raise CheckDigitException(\\\"Code is missing\\\")\\n    modulus_result = calculate_modulus(code, False)\\n    modulus = 10\\n    char_value = (modulus - modulus_result) % modulus\\n    if 0 <= char_value <= 9:\\n        return str(char_value)\\n    raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\ndef is_valid(code):\\n    if is_blank_or_null(code):\\n        return False\\n    try:\\n        modulus_result = calculate_modulus(code, True)\\n        return modulus_result == 0\\n    except CheckDigitException:\\n        return False\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        try:\\n            return calculate(data)\\n        except CheckDigitException as e:\\n            raise ValueError(str(e))\\n    elif operation == \\\"isValid\\\":\\n        return is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"This translation ensures strict compliance with Apache Commons Validator by mirroring the exact mathematical behavior of the Luhn algorithm. The critical fix involves the handling of Java Character/String semantics; Java's `Character.isDigit` is more nuanced than Python's `str.isdigit` (which in Python sometimes includes superscripts like \u00b2). By using `unicodedata.category` to specifically target 'Nd' (Decimal Digit), we ensure compatibility with the Java implementation's `Character.isDigit` logic. The implementation of `calculate` and `isValid` follows the inheritance hierarchy of `ModulusCheckDigit`, correctly applying the positional weighting and modulus logic.\"\n}",
+              "thoughtSignature": "Ep0ECpoEAVjVB3sGYCZMtqgfKdttDK7+lHDKZiu/+uZJgilIMrVjL6LAdmHuIHrUHldI/nBt9OW3KaSq45EKt+s0ARJIbKX4zd2kMv99zFTPXNpO7WH2im9n9PZQeZBOTacU6qVwHTp0i694BYmtX5UkFu0zz/dPHL3gClTkRyZM/5jfe/IEJXbMtFrl9ps2tMNK/7eTMwFTcG588hJLaZ8n7gbCygRCGsY8vQxXl2wd2VSp396Qqs075CxnunoDp6DiwH1RwWo7EUGjgqfXh7AAvNxmLUXcry85l1EzhhTyqHotNXk+ByLRcpZv3lgNhHcyiOAHi/T+fbEp53PGCfkAQxiUk189a0ns4rGwWjjvQrHhHia/G8dl2pm9glN9nXzu5T+02mdeciYqKdOe5+2Yy2iVRmdtUUXDpqr0FNYA/hsr8qjW5MUpJxMFhfrvDEqVqV2v8gmpWFi9LrMRm2OI12Bm1KX2U/pp9oMq82e0lv0h38yZRIj3jir7h8eALgfhW61FdBlglTB37DeJ0N2TVc1ClZy5K1AsZ2T/m5/XDPA6J8Y7OHbuBD9SzJ0j0CtddDOkKJ2ilA0/1tnlZHYper9Mdig6dpV7CFEm06qqZ2142/zEV8TjUoeJGIOKwazEXDpcNVdZKTacA5zUcnwr8wmm3Uo1yy8o+6JdKyTqr8hsQR2Y25PiQJcIGSMK+Vq8zGfJmmxGhQBvAmt7qw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2623,
+      "candidatesTokenCount": 907,
+      "totalTokenCount": 3628,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2623
+        }
+      ],
+      "thoughtsTokenCount": 98,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "JR8Pa4yhMMSMjrEP8dCqsQQ",
+    "usage": {
+      "input_tokens": 2623,
+      "output_tokens": 1005,
+      "thinking_tokens": 98,
+      "provider_usage": {
+        "promptTokenCount": 2623,
+        "candidatesTokenCount": 907,
+        "totalTokenCount": 3628,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2623
+          }
+        ],
+        "thoughtsTokenCount": 98,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

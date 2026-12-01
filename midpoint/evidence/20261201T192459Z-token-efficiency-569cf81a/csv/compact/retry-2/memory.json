@@ -1,0 +1,203 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python module implements a faithful subset of Apache Commons CSV 1.10.0 behavior. It defines a CSVFormat configuration class, a parser using a character-by-character state machine to handle quoting and escaping as specified, and a printer that handles field formatting based on the provided configuration. It raises the required CSVParseError and IllegalArgumentException for errors and adheres to the requested input/output interface.",
+    "runtimes": {
+      "cpython": {
+        "passed": 46,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 46,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": true,
+    "model_summary": "This implementation uses a state-machine based parser to handle quoting, escaping, and line breaks correctly as per the Apache Commons CSV 1.10.0 specification. It handles the `ignore_empty_lines` and `ignore_surrounding_spaces` settings by checking the state of the parser buffer and the CSVFormat configuration object. The `print_csv` function handles conditional quoting by checking for delimiters, quotes, or newlines in fields, and correctly escapes quotes by doubling them.",
+    "runtimes": {
+      "cpython": {
+        "passed": 54,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 54,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": true,
+    "model_summary": "This module implements the requested CSV functionality. The `CSVFormat` class validates configurations, including checking for line breaks in delimiters, which previously caused test failures. The `parse_csv` logic uses a character-by-character state machine to handle quoting and escaping. It correctly accounts for `ignore_empty_lines` and `ignore_surrounding_spaces`, avoiding the previous issue where empty lines were incorrectly included as empty records. The `print_csv` function handles basic ",
+    "runtimes": {
+      "cpython": {
+        "passed": 57,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 57,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-012",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a , \" b \" ",
+            "config": {
+              "ignore_surrounding_spaces": true
+            }
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                " b "
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-012",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

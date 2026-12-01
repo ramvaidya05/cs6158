@@ -1,0 +1,167 @@
+{
+  "library": "csv",
+  "arm": "full",
+  "generation_seconds": 61.488,
+  "calls": 4,
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": true,
+      "cumulative_model_tokens": 56353,
+      "usage": {
+        "input_tokens": 53012,
+        "output_tokens": 3341,
+        "thinking_tokens": 1923,
+        "provider_usage": {
+          "promptTokenCount": 53012,
+          "candidatesTokenCount": 1418,
+          "totalTokenCount": 56353,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 53012
+            }
+          ],
+          "thoughtsTokenCount": 1923,
+          "serviceTier": "standard"
+        }
+      },
+      "visible": {
+        "cpython": {
+          "passed": 0,
+          "total": 112,
+          "status": "memory_limit"
+        },
+        "graal": {
+          "passed": 0,
+          "total": 112,
+          "status": "timeout"
+        }
+      }
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "cumulative_model_tokens": 113167,
+      "usage": {
+        "input_tokens": 54478,
+        "output_tokens": 2336,
+        "thinking_tokens": 919,
+        "provider_usage": {
+          "promptTokenCount": 54478,
+          "candidatesTokenCount": 1417,
+          "totalTokenCount": 56814,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 54478
+            }
+          ],
+          "thoughtsTokenCount": 919,
+          "serviceTier": "standard"
+        }
+      },
+      "visible": {
+        "cpython": {
+          "passed": 52,
+          "total": 112,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 52,
+          "total": 112,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "accepted": true,
+      "cumulative_model_tokens": 172043,
+      "usage": {
+        "input_tokens": 56408,
+        "output_tokens": 2468,
+        "thinking_tokens": 857,
+        "provider_usage": {
+          "promptTokenCount": 56408,
+          "candidatesTokenCount": 1611,
+          "totalTokenCount": 58876,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 56408
+            }
+          ],
+          "thoughtsTokenCount": 857,
+          "serviceTier": "standard"
+        }
+      },
+      "visible": {
+        "cpython": {
+          "passed": 64,
+          "total": 112,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 64,
+          "total": 112,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "attempt": 3,
+      "accepted": false,
+      "cumulative_model_tokens": 230818,
+      "usage": {
+        "input_tokens": 57088,
+        "output_tokens": 1687,
+        "thinking_tokens": 114,
+        "provider_usage": {
+          "promptTokenCount": 57088,
+          "candidatesTokenCount": 1573,
+          "totalTokenCount": 58775,
+          "cachedContentTokenCount": 53057,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 57088
+            }
+          ],
+          "cacheTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 53057
+            }
+          ],
+          "thoughtsTokenCount": 114,
+          "serviceTier": "standard"
+        }
+      },
+      "visible": {
+        "cpython": {
+          "passed": 64,
+          "total": 112,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 64,
+          "total": 112,
+          "status": "completed"
+        }
+      }
+    }
+  ],
+  "development_validation_seconds": 106.282,
+  "accounted_usd": 0.24404437499999998,
+  "usage_known": true,
+  "status": "generated",
+  "reported_tokens": 230818,
+  "requests_without_usage": 0,
+  "reported_guidance_tokens": 0,
+  "input_tokens": 220986,
+  "output_tokens": 9832,
+  "total_tokens": 230818,
+  "guidance_tokens": 0,
+  "translation_tokens": 230818
+}

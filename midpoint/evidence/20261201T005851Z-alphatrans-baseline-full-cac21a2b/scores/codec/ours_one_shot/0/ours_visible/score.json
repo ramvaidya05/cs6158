@@ -1,0 +1,160 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 21,
+    "passed": 20,
+    "failures": [
+      {
+        "case_id": "codec-v2-visible-18",
+        "expected": {
+          "id": "codec-v2-visible-18",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-v2-visible-18",
+          "status": "ok",
+          "value": [
+            59
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 21,
+    "passed": 15,
+    "failures": [
+      {
+        "case_id": "codec-visible-012",
+        "expected": {
+          "id": "codec-visible-012",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-visible-012",
+          "status": "exception",
+          "type": "AttributeError",
+          "diagnostic": {
+            "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+            "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+          }
+        }
+      },
+      {
+        "case_id": "codec-visible-013",
+        "expected": {
+          "id": "codec-visible-013",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-visible-013",
+          "status": "exception",
+          "type": "AttributeError",
+          "diagnostic": {
+            "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+            "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+          }
+        }
+      },
+      {
+        "case_id": "codec-v2-visible-17",
+        "expected": {
+          "id": "codec-v2-visible-17",
+          "status": "ok",
+          "value": [
+            42
+          ]
+        },
+        "actual": {
+          "id": "codec-v2-visible-17",
+          "status": "exception",
+          "type": "AttributeError",
+          "diagnostic": {
+            "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+            "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+          }
+        }
+      },
+      {
+        "case_id": "codec-v2-visible-18",
+        "expected": {
+          "id": "codec-v2-visible-18",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-v2-visible-18",
+          "status": "exception",
+          "type": "AttributeError",
+          "diagnostic": {
+            "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+            "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+          }
+        }
+      },
+      {
+        "case_id": "codec-v2-visible-19",
+        "expected": {
+          "id": "codec-v2-visible-19",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-v2-visible-19",
+          "status": "exception",
+          "type": "AttributeError",
+          "diagnostic": {
+            "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+            "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+          }
+        }
+      },
+      {
+        "case_id": "codec-v2-visible-20",
+        "expected": {
+          "id": "codec-v2-visible-20",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-v2-visible-20",
+          "status": "exception",
+          "type": "AttributeError",
+          "diagnostic": {
+            "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+            "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+          }
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 21,
+    "passed": 20,
+    "failures": [
+      {
+        "case_id": "codec-v2-visible-18",
+        "expected": {
+          "id": "codec-v2-visible-18",
+          "status": "exception",
+          "type": "DecoderException"
+        },
+        "actual": {
+          "id": "codec-v2-visible-18",
+          "status": "ok",
+          "value": [
+            59
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

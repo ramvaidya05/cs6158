@@ -1,0 +1,78 @@
+{
+  "code": "class CheckDigitException(Exception):\n    def __init__(self, msg=None, cause=None):\n        super().__init__(msg)\n        self.msg = msg\n        self.cause = cause\n\n\nclass ModulusCheckDigit:\n    def __init__(self, modulus):\n        self._modulus = modulus\n\n    def get_modulus(self):\n        return self._modulus\n\n    def is_valid(self, code):\n        if code is None or len(code) == 0:\n            return False\n        try:\n            modulus_result = self._calculate_modulus(code, True)\n            return modulus_result == 0\n        except CheckDigitException:\n            return False\n\n    def calculate(self, code):\n        if code is None or len(code) == 0:\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self._calculate_modulus(code, False)\n        char_value = (self._modulus - modulus_result) % self._modulus\n        return self._to_check_digit(char_value)\n\n    def _calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        for i, char in enumerate(code):\n            lth = len(code) + (0 if includes_check_digit else 1)\n            left_pos = i + 1\n            right_pos = lth - i\n            char_value = self._to_int(char, left_pos, right_pos)\n            total += self._weighted_value(char_value, left_pos, right_pos)\n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self._modulus\n\n    def _weighted_value(self, char_value, left_pos, right_pos):\n        raise NotImplementedError()\n\n    def _to_int(self, character, left_pos, right_pos):\n        if character.isdigit():\n            return int(character)\n        raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\n    def _to_check_digit(self, char_value):\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\n    @staticmethod\n    def sum_digits(number):\n        total = 0\n        todo = number\n        while todo > 0:\n            total += todo % 10\n            todo = todo // 10\n        return total\n\n\nclass LuhnCheckDigit(ModulusCheckDigit):\n    POSITION_WEIGHT = [2, 1]\n\n    def __init__(self):\n        super().__init__(10)\n\n    def _weighted_value(self, char_value, left_pos, right_pos):\n        weight = self.POSITION_WEIGHT[right_pos % 2]\n        weighted_value = char_value * weight\n        return weighted_value - 9 if weighted_value > 9 else weighted_value\n\n\nLUHN_CHECK_DIGIT = LuhnCheckDigit()\n\n\ndef calculate(code):\n    return LUHN_CHECK_DIGIT.calculate(code)\n\n\ndef is_valid(code):\n    return LUHN_CHECK_DIGIT.is_valid(code)\n",
+  "explanation": "The Java classes standard check digit calculation routines are converted into a standalone Python module. `CheckDigitException` inherits from `Exception` and preserves exception message strings. `ModulusCheckDigit` contains the core calculation logic, including validation and modulus calculation routines. `LuhnCheckDigit` implements `weighted_value` using position-based weighting specific to the Luhn algorithm. Module-level `calculate(code)` and `is_valid(code)` function wrappers are exposed pointing directly to the singleton instance `LUHN_CHECK_DIGIT`.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.5-flash",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.6-flash",
+    "response_id": "RCsOa-qvEcy7wbUPhKOtmQY",
+    "usage": {
+      "input_tokens": 1143,
+      "output_tokens": 959,
+      "thinking_tokens": 0,
+      "provider_usage": {
+        "promptTokenCount": 1143,
+        "candidatesTokenCount": 959,
+        "totalTokenCount": 2102,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1143
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 4.553
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"class CheckDigitException(Exception):\\n    def __init__(self, msg=None, cause=None):\\n        super().__init__(msg)\\n        self.msg = msg\\n        self.cause = cause\\n\\n\\nclass ModulusCheckDigit:\\n    def __init__(self, modulus):\\n        self._modulus = modulus\\n\\n    def get_modulus(self):\\n        return self._modulus\\n\\n    def is_valid(self, code):\\n        if code is None or len(code) == 0:\\n            return False\\n        try:\\n            modulus_result = self._calculate_modulus(code, True)\\n            return modulus_result == 0\\n        except CheckDigitException:\\n            return False\\n\\n    def calculate(self, code):\\n        if code is None or len(code) == 0:\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self._calculate_modulus(code, False)\\n        char_value = (self._modulus - modulus_result) % self._modulus\\n        return self._to_check_digit(char_value)\\n\\n    def _calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        for i, char in enumerate(code):\\n            lth = len(code) + (0 if includes_check_digit else 1)\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_value = self._to_int(char, left_pos, right_pos)\\n            total += self._weighted_value(char_value, left_pos, right_pos)\\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self._modulus\\n\\n    def _weighted_value(self, char_value, left_pos, right_pos):\\n        raise NotImplementedError()\\n\\n    def _to_int(self, character, left_pos, right_pos):\\n        if character.isdigit():\\n            return int(character)\\n        raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\n    def _to_check_digit(self, char_value):\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\n    @staticmethod\\n    def sum_digits(number):\\n        total = 0\\n        todo = number\\n        while todo > 0:\\n            total += todo % 10\\n            todo = todo // 10\\n        return total\\n\\n\\nclass LuhnCheckDigit(ModulusCheckDigit):\\n    POSITION_WEIGHT = [2, 1]\\n\\n    def __init__(self):\\n        super().__init__(10)\\n\\n    def _weighted_value(self, char_value, left_pos, right_pos):\\n        weight = self.POSITION_WEIGHT[right_pos % 2]\\n        weighted_value = char_value * weight\\n        return weighted_value - 9 if weighted_value > 9 else weighted_value\\n\\n\\nLUHN_CHECK_DIGIT = LuhnCheckDigit()\\n\\n\\ndef calculate(code):\\n    return LUHN_CHECK_DIGIT.calculate(code)\\n\\n\\ndef is_valid(code):\\n    return LUHN_CHECK_DIGIT.is_valid(code)\\n\",\n  \"explanation\": \"The Java classes standard check digit calculation routines are converted into a standalone Python module. `CheckDigitException` inherits from `Exception` and preserves exception message strings. `ModulusCheckDigit` contains the core calculation logic, including validation and modulus calculation routines. `LuhnCheckDigit` implements `weighted_value` using position-based weighting specific to the Luhn algorithm. Module-level `calculate(code)` and `is_valid(code)` function wrappers are exposed pointing directly to the singleton instance `LUHN_CHECK_DIGIT`.\"\n}",
+              "thoughtSignature": "Eq0BCqoBAVjVB3sBd4V2k4U8fEJ9CeiKsvcN7lWLQ/vDPhz8BUKWGpyGjrEdXdfbRi6Fm/9CF4zZSpmkr8f/yCjsIgWycYkBYPNyHzyfEt9Q5a2ElcRltvTmvOK3kMmNb0797g00ZB0D0N6u+s3xqDzHAiy7BRXcJdh4XFRNsQZKrIpx/zZJmGcqzz14DmGpkdaKHX+VCCVOLRnYadu3M1yb5kXV4K0bj7fyILXw6MA="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1143,
+      "candidatesTokenCount": 959,
+      "totalTokenCount": 2102,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1143
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.6-flash",
+    "responseId": "RCsOa-qvEcy7wbUPhKOtmQY",
+    "usage": {
+      "input_tokens": 1143,
+      "output_tokens": 959,
+      "thinking_tokens": 0,
+      "provider_usage": {
+        "promptTokenCount": 1143,
+        "candidatesTokenCount": 959,
+        "totalTokenCount": 2102,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1143
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

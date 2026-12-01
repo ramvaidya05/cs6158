@@ -1,0 +1,195 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This module provides a faithful mapping of the core Apache Commons CSV 1.10.0 behavior using Python's standard `csv` library as the foundation. It implements the two requested entrypoints: `parse_csv` and `print_csv`. A `Config` class is used to normalize the provided configuration dictionary into attributes that map to Python's csv parameters. The `parse_csv` function handles the conversion of fields, including the specific `null_string` logic where a specific string representation is mapped to",
+    "runtimes": {
+      "cpython": {
+        "passed": 49,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [],
+              []
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 49,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [],
+              []
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "This implementation builds a custom parser to replicate the specific state-machine logic required by Apache Commons CSV (ignoring empty lines by default, strict quote handling, and field processing). It replaces the standard Python csv module, which cannot perfectly emulate Commons CSV's specific line-ending and quoting behaviors required by the test suite.",
+    "runtimes": {
+      "cpython": {
+        "passed": 48,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 48,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": false,
+    "model_summary": "This module implements a manual CSV parser and printer to satisfy the strict state-machine requirements of Apache Commons CSV. It avoids Python's built-in `csv` module, which fails specific edge cases regarding quote handling, record separators, and null-string mapping. The parser uses a character-by-character scan, respecting quoting, escaping, and line-break normalization. The printer handles basic escaping/quoting requirements manually to ensure cross-platform compatibility and exact output m",
+    "runtimes": {
+      "cpython": {
+        "passed": 47,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-006",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"say \"\"hi\"\"\",end",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say \"hi\"",
+                "end"
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say hi",
+                "end"
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 47,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-006",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"say \"\"hi\"\"\",end",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say \"hi\"",
+                "end"
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say hi",
+                "end"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

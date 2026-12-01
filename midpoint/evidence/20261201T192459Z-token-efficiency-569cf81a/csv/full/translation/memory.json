@@ -1,0 +1,23 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This module provides a faithful implementation of CSV parsing and printing logic consistent with Apache Commons CSV 1.10.0 requirements. It uses a state-machine approach within `parse_csv` to handle tokenization, supporting custom delimiters, quotes, escapes, and null string mappings. The `print_csv` function implements the requested quote modes ('ALL', 'MINIMAL', 'NON_NUMERIC', 'ALL_NON_NULL', 'NONE') and applies proper escaping based on the format configuration. Custom exceptions `CSVParseErro",
+    "runtimes": {
+      "cpython": {
+        "passed": 0,
+        "first_failure": {
+          "status": "memory_limit",
+          "detail": ""
+        }
+      },
+      "graal": {
+        "passed": 0,
+        "first_failure": {
+          "status": "timeout",
+          "detail": ""
+        }
+      }
+    }
+  }
+]

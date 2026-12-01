@@ -1,0 +1,81 @@
+{
+  "code": "Character-based vs String-based Delimiters",
+  "explanation": "Java Apache Commons CSV allows multi-character delimiters (e.g., '||'), whereas Python's `csv` module strictly requires a single-character delimiter. Implementing support for multi-character delimiters requires a custom lexer logic that cannot use Python's built-in parser.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "ugUPa5qMC6fhytMP9pznwAM",
+    "usage": {
+      "input_tokens": 19932,
+      "output_tokens": 175,
+      "thinking_tokens": 99,
+      "provider_usage": {
+        "promptTokenCount": 19932,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 20107,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19932
+          }
+        ],
+        "thoughtsTokenCount": 99,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 1.358
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"code\": \"Character-based vs String-based Delimiters\",\"explanation\": \"Java Apache Commons CSV allows multi-character delimiters (e.g., '||'), whereas Python's `csv` module strictly requires a single-character delimiter. Implementing support for multi-character delimiters requires a custom lexer logic that cannot use Python's built-in parser.\"}",
+              "thoughtSignature": "EvwECvkEAVjVB3vVuZJtz8Sdziz/z9gFBYkP3GBXnpR5lkJs3MpjyQ0J3zaoSw+fW7vnHdsJ1boz8yNR+zz/ZIYTRn8loQdcgqmVl1RVhuSpBYN0wXMSaSj1z8bunNd9IFjjgFgmt8OiYTBYvydlyXPCNqzkoARCpj1S+Z66t5P8SVSjFCUwz45flwEejDBd9kZyLDH74Ngc/KwWOoDkOppybsUxs014zgDF+AWcMQS+WJaU6PrV9lxuVPN92HzholoCrVkev7nmZuS6PGD87lMYXr0GSPToHQVvgBcN4CA338cQdmze6vOb0Ou8KW2bsi4RNVNdrFCLPF+q7mXPaXO9+BWIgo7MyxxyLQTKU1/RxqcjuTvBt9P/n57kDnv8jdAK/9ZWWjo46wnhmX3CeANrg98f2Z7o7RYLhIbdLOJ+YbQR5cTARiCcI4sKSOJg/RbzLnY8WZgD5My6pBQGFZLDeW9DfY038hrxp4Y7/bCfvzH1FOIqg8zVMTyOyxICeZPEbAL1Pe4MVJIyjwi7hKmRoIoobOjBrn1oqSCb71s3CCzyW/OUq/LhdJwHmIOkINV6GgWeW81uYn7KQOXkJidaOtGtLsjXPInQaffcDlNAyLa7bwmPO7tx0PpjaLBzYtK5yOE19+SWnxhrRVKTNRgLkh+W9JE8MxLSK5oi902PSLhi5w9QVktRJbkfBt90fnvlc0iqKJhX8VCsBvFLftm53UPsBCe+XtLMv8TzBWr3vI6mHX+rKQq3lgF9lbDHWyYMzFyf8YUxHdIpAgTkdEarwKtA3H7Dl2/0ImA4zPXqNTWIPyABaREvCCiMh/0GD16AX8XS6JWNX7EUQKRQ"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 19932,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 20107,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19932
+        }
+      ],
+      "thoughtsTokenCount": 99,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "ugUPa5qMC6fhytMP9pznwAM",
+    "usage": {
+      "input_tokens": 19932,
+      "output_tokens": 175,
+      "thinking_tokens": 99,
+      "provider_usage": {
+        "promptTokenCount": 19932,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 20107,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19932
+          }
+        ],
+        "thoughtsTokenCount": 99,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

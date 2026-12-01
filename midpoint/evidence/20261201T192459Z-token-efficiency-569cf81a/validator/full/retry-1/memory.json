@@ -1,0 +1,112 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The implementation translates the Java 'LuhnCheckDigit' and its abstract parent 'ModulusCheckDigit'. It adheres to the Luhn algorithm logic where even positions (from the right) are weighted by 2 (with values > 9 having 9 subtracted) and odd positions by 1. The 'run' function acts as a facade, delegating to a singleton 'LuhnCheckDigit' instance. Java's 'GenericValidator.isBlankOrNull' is replicated via the 'is_blank_or_null' helper. Exception handling is mapped to standard Python exceptions usin",
+    "runtimes": {
+      "cpython": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '\uff11'",
+              "traceback": "Traceback (most recent call last):\n  File \"guest_driver.py\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 62, in run\n  File \"candidate.py\", line 45, in calculate\n  File \"candidate.py\", line 35, in _calculate_modulus\n  File \"candidate.py\", line 21, in _to_int\ncandidate.CheckDigitException: Invalid Character[1] = '\uff11'\n"
+            }
+          }
+        }
+      },
+      "graal": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException",
+            "diagnostic": {
+              "message": "Invalid Character[1] = '\uff11'",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 62, in run\n  File \"candidate.py\", line 45, in calculate\n  File \"candidate.py\", line 35, in _calculate_modulus\n  File \"candidate.py\", line 21, in _to_int\ncandidate.CheckDigitException: Invalid Character[1] = '\uff11'\n"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "The implementation translates the logic from 'LuhnCheckDigit' and its base 'ModulusCheckDigit'. Crucially, to fix the reported regressions with non-ASCII digits (like full-width digits), 'Character.isDigit' and 'Character.getNumericValue' are mapped to Python's 'unicodedata.category(char) == 'Nd'' and 'unicodedata.numeric(char)'. This correctly supports Unicode digits while maintaining the Luhn algorithm constraints. The 'run' function delegates to a singleton instance, and input validation foll",
+    "runtimes": {
+      "cpython": {
+        "passed": 114,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-28",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\ud835\udfd92"
+          },
+          "expected": {
+            "id": "validator-visible-28",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-28",
+            "status": "ok",
+            "value": "5"
+          }
+        }
+      },
+      "graal": {
+        "passed": 14,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-4",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0"
+          },
+          "expected": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'numeric' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 66, in run\n  File \"candidate.py\", line 49, in calculate\n  File \"candidate.py\", line 39, in _calculate_modulus\n  File \"candidate.py\", line 23, in _to_int\nAttributeError: module '_cpython_unicodedata' does not have 'numeric' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  }
+]

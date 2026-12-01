@@ -1,0 +1,51 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The implementation translates the Java Apache Commons Validator hierarchy into Python. `ModulusCheckDigit` serves as the abstract base class handling the common algorithm logic, while `LuhnCheckDigit` implements the specific `weighted_value` logic required for the Luhn algorithm. The `run` function acts as the entry point, wrapping the singleton instance of `LuhnCheckDigit` to support the requested operation signature. It correctly handles Java's `GenericValidator.isBlankOrNull` logic using Pyth",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  }
+]

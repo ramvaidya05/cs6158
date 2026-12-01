@@ -1,0 +1,2972 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 66,
+    "passed": 0,
+    "failures": [
+      {
+        "case_id": "upstream-csv-000",
+        "expected": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              ",",
+              ","
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-000",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-001",
+        "expected": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " , ",
+              " ,"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-001",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-002",
+        "expected": {
+          "id": "upstream-csv-002",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-002",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-003",
+        "expected": {
+          "id": "upstream-csv-003",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-003",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-004",
+        "expected": {
+          "id": "upstream-csv-004",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-004",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-005",
+        "expected": {
+          "id": "upstream-csv-005",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b#"
+            ],
+            [
+              "\n",
+              " ",
+              "#"
+            ],
+            [
+              "#",
+              ""
+            ],
+            [
+              "# Final comment"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-005",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-006",
+        "expected": {
+          "id": "upstream-csv-006",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-006",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-007",
+        "expected": {
+          "id": "upstream-csv-007",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-007",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-008",
+        "expected": {
+          "id": "upstream-csv-008",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-008",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-009",
+        "expected": {
+          "id": "upstream-csv-009",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-009",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-010",
+        "expected": {
+          "id": "upstream-csv-010",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-010",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-011",
+        "expected": {
+          "id": "upstream-csv-011",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-011",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-012",
+        "expected": {
+          "id": "upstream-csv-012",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-012",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-013",
+        "expected": {
+          "id": "upstream-csv-013",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-013",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-014",
+        "expected": {
+          "id": "upstream-csv-014",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-014",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-015",
+        "expected": {
+          "id": "upstream-csv-015",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-015",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-016",
+        "expected": {
+          "id": "upstream-csv-016",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-016",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-017",
+        "expected": {
+          "id": "upstream-csv-017",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-017",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-018",
+        "expected": {
+          "id": "upstream-csv-018",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-018",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-019",
+        "expected": {
+          "id": "upstream-csv-019",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-019",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-020",
+        "expected": {
+          "id": "upstream-csv-020",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-020",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-021",
+        "expected": {
+          "id": "upstream-csv-021",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-021",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-022",
+        "expected": {
+          "id": "upstream-csv-022",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-022",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-023",
+        "expected": {
+          "id": "upstream-csv-023",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-023",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-024",
+        "expected": {
+          "id": "upstream-csv-024",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-024",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-025",
+        "expected": {
+          "id": "upstream-csv-025",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-025",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-026",
+        "expected": {
+          "id": "upstream-csv-026",
+          "status": "ok",
+          "value": [
+            [
+              "value1",
+              "value2",
+              "value3",
+              "value4"
+            ],
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "  x",
+              "",
+              "",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "\"hello\"",
+              "  \"world\"",
+              "abc\ndef",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-026",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-027",
+        "expected": {
+          "id": "upstream-csv-027",
+          "status": "ok",
+          "value": [
+            [
+              "foo",
+              "baar"
+            ],
+            [
+              ""
+            ],
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-027",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-028",
+        "expected": {
+          "id": "upstream-csv-028",
+          "status": "ok",
+          "value": [
+            [
+              "foo",
+              "baar"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "",
+              "world"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-028",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-029",
+        "expected": {
+          "id": "upstream-csv-029",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "a",
+              "b",
+              "1 2"
+            ],
+            [
+              "foo baar",
+              "b",
+              ""
+            ],
+            [
+              "foo\n,,\n\",,\n\"",
+              "d",
+              "e"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-029",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-030",
+        "expected": {
+          "id": "upstream-csv-030",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-030",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-031",
+        "expected": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-031",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-032",
+        "expected": {
+          "id": "upstream-csv-032",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-032",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-033",
+        "expected": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c?d",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-033",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-034",
+        "expected": {
+          "id": "upstream-csv-034",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "upstream-csv-034",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-035",
+        "expected": {
+          "id": "upstream-csv-035",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "a",
+              "a"
+            ],
+            [
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "x",
+              "y",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-035",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-036",
+        "expected": {
+          "id": "upstream-csv-036",
+          "status": "ok",
+          "value": [
+            [
+              "a\r\n1",
+              "a\r\n2"
+            ],
+            [
+              "b\r\n1",
+              "b\r\n2"
+            ],
+            [
+              "c\r\n1",
+              "c\r\n2"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-036",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-037",
+        "expected": {
+          "id": "upstream-csv-037",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c"
+            ],
+            [
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "x",
+              "y",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-037",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-038",
+        "expected": {
+          "id": "upstream-csv-038",
+          "status": "ok",
+          "value": "'a,b,c',xyz\r\n"
+        },
+        "actual": {
+          "id": "upstream-csv-038",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-039",
+        "expected": {
+          "id": "upstream-csv-039",
+          "status": "ok",
+          "value": "a!,b!,c,xyz\r\n"
+        },
+        "actual": {
+          "id": "upstream-csv-039",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 66,
+    "passed": 0,
+    "failures": [
+      {
+        "case_id": "upstream-csv-000",
+        "expected": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              ",",
+              ","
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-000",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-001",
+        "expected": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " , ",
+              " ,"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-001",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-002",
+        "expected": {
+          "id": "upstream-csv-002",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-002",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-003",
+        "expected": {
+          "id": "upstream-csv-003",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-003",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-004",
+        "expected": {
+          "id": "upstream-csv-004",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-004",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-005",
+        "expected": {
+          "id": "upstream-csv-005",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b#"
+            ],
+            [
+              "\n",
+              " ",
+              "#"
+            ],
+            [
+              "#",
+              ""
+            ],
+            [
+              "# Final comment"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-005",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-006",
+        "expected": {
+          "id": "upstream-csv-006",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-006",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-007",
+        "expected": {
+          "id": "upstream-csv-007",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-007",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-008",
+        "expected": {
+          "id": "upstream-csv-008",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-008",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-009",
+        "expected": {
+          "id": "upstream-csv-009",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-009",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-010",
+        "expected": {
+          "id": "upstream-csv-010",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-010",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-011",
+        "expected": {
+          "id": "upstream-csv-011",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-011",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-012",
+        "expected": {
+          "id": "upstream-csv-012",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-012",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-013",
+        "expected": {
+          "id": "upstream-csv-013",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-013",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-014",
+        "expected": {
+          "id": "upstream-csv-014",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-014",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-015",
+        "expected": {
+          "id": "upstream-csv-015",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-015",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-016",
+        "expected": {
+          "id": "upstream-csv-016",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-016",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-017",
+        "expected": {
+          "id": "upstream-csv-017",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-017",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-018",
+        "expected": {
+          "id": "upstream-csv-018",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-018",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-019",
+        "expected": {
+          "id": "upstream-csv-019",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-019",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-020",
+        "expected": {
+          "id": "upstream-csv-020",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-020",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-021",
+        "expected": {
+          "id": "upstream-csv-021",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-021",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-022",
+        "expected": {
+          "id": "upstream-csv-022",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-022",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-023",
+        "expected": {
+          "id": "upstream-csv-023",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-023",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-024",
+        "expected": {
+          "id": "upstream-csv-024",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-024",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-025",
+        "expected": {
+          "id": "upstream-csv-025",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-025",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-026",
+        "expected": {
+          "id": "upstream-csv-026",
+          "status": "ok",
+          "value": [
+            [
+              "value1",
+              "value2",
+              "value3",
+              "value4"
+            ],
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "  x",
+              "",
+              "",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "\"hello\"",
+              "  \"world\"",
+              "abc\ndef",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-026",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-027",
+        "expected": {
+          "id": "upstream-csv-027",
+          "status": "ok",
+          "value": [
+            [
+              "foo",
+              "baar"
+            ],
+            [
+              ""
+            ],
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-027",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-028",
+        "expected": {
+          "id": "upstream-csv-028",
+          "status": "ok",
+          "value": [
+            [
+              "foo",
+              "baar"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "",
+              "world"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-028",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-029",
+        "expected": {
+          "id": "upstream-csv-029",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "a",
+              "b",
+              "1 2"
+            ],
+            [
+              "foo baar",
+              "b",
+              ""
+            ],
+            [
+              "foo\n,,\n\",,\n\"",
+              "d",
+              "e"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-029",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-030",
+        "expected": {
+          "id": "upstream-csv-030",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-030",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-031",
+        "expected": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-031",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-032",
+        "expected": {
+          "id": "upstream-csv-032",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-032",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-033",
+        "expected": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c?d",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-033",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-034",
+        "expected": {
+          "id": "upstream-csv-034",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "upstream-csv-034",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-035",
+        "expected": {
+          "id": "upstream-csv-035",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "a",
+              "a"
+            ],
+            [
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "x",
+              "y",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-035",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-036",
+        "expected": {
+          "id": "upstream-csv-036",
+          "status": "ok",
+          "value": [
+            [
+              "a\r\n1",
+              "a\r\n2"
+            ],
+            [
+              "b\r\n1",
+              "b\r\n2"
+            ],
+            [
+              "c\r\n1",
+              "c\r\n2"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-036",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-037",
+        "expected": {
+          "id": "upstream-csv-037",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c"
+            ],
+            [
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "x",
+              "y",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-037",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-038",
+        "expected": {
+          "id": "upstream-csv-038",
+          "status": "ok",
+          "value": "'a,b,c',xyz\r\n"
+        },
+        "actual": {
+          "id": "upstream-csv-038",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-039",
+        "expected": {
+          "id": "upstream-csv-039",
+          "status": "ok",
+          "value": "a!,b!,c,xyz\r\n"
+        },
+        "actual": {
+          "id": "upstream-csv-039",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 66,
+    "passed": 0,
+    "failures": [
+      {
+        "case_id": "upstream-csv-000",
+        "expected": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              ",",
+              ","
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-000",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-001",
+        "expected": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " , ",
+              " ,"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-001",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-002",
+        "expected": {
+          "id": "upstream-csv-002",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-002",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-003",
+        "expected": {
+          "id": "upstream-csv-003",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-003",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-004",
+        "expected": {
+          "id": "upstream-csv-004",
+          "status": "ok",
+          "value": [
+            [
+              "foo"
+            ],
+            [
+              "baar",
+              ""
+            ],
+            [
+              "hello",
+              "world"
+            ],
+            [
+              "",
+              "kanu"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-004",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-005",
+        "expected": {
+          "id": "upstream-csv-005",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b#"
+            ],
+            [
+              "\n",
+              " ",
+              "#"
+            ],
+            [
+              "#",
+              ""
+            ],
+            [
+              "# Final comment"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-005",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-006",
+        "expected": {
+          "id": "upstream-csv-006",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-006",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-007",
+        "expected": {
+          "id": "upstream-csv-007",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-007",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-008",
+        "expected": {
+          "id": "upstream-csv-008",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-008",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-009",
+        "expected": {
+          "id": "upstream-csv-009",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-009",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-010",
+        "expected": {
+          "id": "upstream-csv-010",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-010",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-011",
+        "expected": {
+          "id": "upstream-csv-011",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-011",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-012",
+        "expected": {
+          "id": "upstream-csv-012",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-012",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-013",
+        "expected": {
+          "id": "upstream-csv-013",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-013",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-014",
+        "expected": {
+          "id": "upstream-csv-014",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-014",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-015",
+        "expected": {
+          "id": "upstream-csv-015",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-015",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-016",
+        "expected": {
+          "id": "upstream-csv-016",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-016",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-017",
+        "expected": {
+          "id": "upstream-csv-017",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-017",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-018",
+        "expected": {
+          "id": "upstream-csv-018",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-018",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-019",
+        "expected": {
+          "id": "upstream-csv-019",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-019",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-020",
+        "expected": {
+          "id": "upstream-csv-020",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-020",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-021",
+        "expected": {
+          "id": "upstream-csv-021",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-021",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-022",
+        "expected": {
+          "id": "upstream-csv-022",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-022",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-023",
+        "expected": {
+          "id": "upstream-csv-023",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-023",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-024",
+        "expected": {
+          "id": "upstream-csv-024",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-024",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-025",
+        "expected": {
+          "id": "upstream-csv-025",
+          "status": "ok",
+          "value": [
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-025",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-026",
+        "expected": {
+          "id": "upstream-csv-026",
+          "status": "ok",
+          "value": [
+            [
+              "value1",
+              "value2",
+              "value3",
+              "value4"
+            ],
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "  x",
+              "",
+              "",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "\"hello\"",
+              "  \"world\"",
+              "abc\ndef",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-026",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-027",
+        "expected": {
+          "id": "upstream-csv-027",
+          "status": "ok",
+          "value": [
+            [
+              "foo",
+              "baar"
+            ],
+            [
+              ""
+            ],
+            [
+              "hello",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "world",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-027",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-028",
+        "expected": {
+          "id": "upstream-csv-028",
+          "status": "ok",
+          "value": [
+            [
+              "foo",
+              "baar"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "",
+              "world"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-028",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-029",
+        "expected": {
+          "id": "upstream-csv-029",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            [
+              "a",
+              "b",
+              "1 2"
+            ],
+            [
+              "foo baar",
+              "b",
+              ""
+            ],
+            [
+              "foo\n,,\n\",,\n\"",
+              "d",
+              "e"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-029",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-030",
+        "expected": {
+          "id": "upstream-csv-030",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-030",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-031",
+        "expected": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-031",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-032",
+        "expected": {
+          "id": "upstream-csv-032",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-032",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-033",
+        "expected": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c?d",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-033",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-034",
+        "expected": {
+          "id": "upstream-csv-034",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "upstream-csv-034",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-035",
+        "expected": {
+          "id": "upstream-csv-035",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "a",
+              "a"
+            ],
+            [
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "x",
+              "y",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-035",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-036",
+        "expected": {
+          "id": "upstream-csv-036",
+          "status": "ok",
+          "value": [
+            [
+              "a\r\n1",
+              "a\r\n2"
+            ],
+            [
+              "b\r\n1",
+              "b\r\n2"
+            ],
+            [
+              "c\r\n1",
+              "c\r\n2"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-036",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-037",
+        "expected": {
+          "id": "upstream-csv-037",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b",
+              "c"
+            ],
+            [
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "x",
+              "y",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-037",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-038",
+        "expected": {
+          "id": "upstream-csv-038",
+          "status": "ok",
+          "value": "'a,b,c',xyz\r\n"
+        },
+        "actual": {
+          "id": "upstream-csv-038",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "upstream-csv-039",
+        "expected": {
+          "id": "upstream-csv-039",
+          "status": "ok",
+          "value": "a!,b!,c,xyz\r\n"
+        },
+        "actual": {
+          "id": "upstream-csv-039",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

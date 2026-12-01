@@ -1,0 +1,81 @@
+{
+  "code": "class CheckDigitException(Exception): pass\n\ndef is_blank_or_null(code):\n    return code is None or len(code.strip()) == 0\n\ndef to_int(character, left_pos):\n    if character.isdigit():\n        return int(character)\n    raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\ndef weighted_value(char_value, right_pos):\n    position_weight = [2, 1]\n    weight = position_weight[right_pos % 2]\n    weighted_val = char_value * weight\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\n\ndef calculate_modulus(code, includes_check_digit, modulus):\n    total = 0\n    lth = len(code) + (0 if includes_check_digit else 1)\n    for i, char in enumerate(code):\n        left_pos = i + 1\n        right_pos = lth - i\n        char_value = to_int(char, left_pos)\n        total += weighted_value(char_value, right_pos)\n    if total == 0:\n        raise CheckDigitException(\"Invalid code, sum is zero\")\n    return total % modulus\n\ndef calculate(code):\n    if is_blank_or_null(code):\n        raise CheckDigitException(\"Code is missing\")\n    modulus = 10\n    modulus_result = calculate_modulus(code, False, modulus)\n    char_value = (modulus - modulus_result) % modulus\n    if 0 <= char_value <= 9:\n        return str(char_value)\n    raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\ndef is_valid(code):\n    if is_blank_or_null(code):\n        return False\n    try:\n        modulus_result = calculate_modulus(code, True, 10)\n        return modulus_result == 0\n    except CheckDigitException:\n        return False\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        try:\n            return calculate(data)\n        except CheckDigitException as e:\n            raise ValueError(str(e))\n    elif operation == \"isValid\":\n        return is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This implementation mirrors the Apache Commons Validator LuhnCheckDigit and ModulusCheckDigit hierarchy. It exposes a single `run` function as requested. It handles character validation via standard string methods (which align with Java's Character.isDigit behavior for basic digits), enforces the modulus logic (10 for Luhn), and correctly computes the weighted sum for Luhn's algorithm using the specific positional weighting logic. The `calculate` method maps specific Java-style CheckDigitExceptions to Python ValueErrors.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "Cx8Pa-iwLPmFytMP55CssQc",
+    "usage": {
+      "input_tokens": 1077,
+      "output_tokens": 800,
+      "thinking_tokens": 110,
+      "provider_usage": {
+        "promptTokenCount": 1077,
+        "candidatesTokenCount": 690,
+        "totalTokenCount": 1877,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1077
+          }
+        ],
+        "thoughtsTokenCount": 110,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 2.294
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"code\": \"class CheckDigitException(Exception): pass\\n\\ndef is_blank_or_null(code):\\n    return code is None or len(code.strip()) == 0\\n\\ndef to_int(character, left_pos):\\n    if character.isdigit():\\n        return int(character)\\n    raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\ndef weighted_value(char_value, right_pos):\\n    position_weight = [2, 1]\\n    weight = position_weight[right_pos % 2]\\n    weighted_val = char_value * weight\\n    return weighted_val - 9 if weighted_val > 9 else weighted_val\\n\\ndef calculate_modulus(code, includes_check_digit, modulus):\\n    total = 0\\n    lth = len(code) + (0 if includes_check_digit else 1)\\n    for i, char in enumerate(code):\\n        left_pos = i + 1\\n        right_pos = lth - i\\n        char_value = to_int(char, left_pos)\\n        total += weighted_value(char_value, right_pos)\\n    if total == 0:\\n        raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n    return total % modulus\\n\\ndef calculate(code):\\n    if is_blank_or_null(code):\\n        raise CheckDigitException(\\\"Code is missing\\\")\\n    modulus = 10\\n    modulus_result = calculate_modulus(code, False, modulus)\\n    char_value = (modulus - modulus_result) % modulus\\n    if 0 <= char_value <= 9:\\n        return str(char_value)\\n    raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\ndef is_valid(code):\\n    if is_blank_or_null(code):\\n        return False\\n    try:\\n        modulus_result = calculate_modulus(code, True, 10)\\n        return modulus_result == 0\\n    except CheckDigitException:\\n        return False\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        try:\\n            return calculate(data)\\n        except CheckDigitException as e:\\n            raise ValueError(str(e))\\n    elif operation == \\\"isValid\\\":\\n        return is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\", \"explanation\": \"This implementation mirrors the Apache Commons Validator LuhnCheckDigit and ModulusCheckDigit hierarchy. It exposes a single `run` function as requested. It handles character validation via standard string methods (which align with Java's Character.isDigit behavior for basic digits), enforces the modulus logic (10 for Luhn), and correctly computes the weighted sum for Luhn's algorithm using the specific positional weighting logic. The `calculate` method maps specific Java-style CheckDigitExceptions to Python ValueErrors.\"}",
+              "thoughtSignature": "EvsECvgEAVjVB3vhilsjc7qtKxvmvxSydAJT0M0vx+bN6zHPxQJQR7uxN8bj//Ydw02+27pXYIj26TG0aC8XEr2vp87h0f1SdhqQ5DE29MFrDxcVEb+yWq5di+HDrZnV5mBmPtOZxiITU1t1/yRlJjRV9biSYul9qN3ZoK664QOsh+SADWRAz8TcDxcdLGMlxcjMkaQhMqnTJqsUw3+H2UnwvcIbLGg7lcYwJer0aB5MNtOwJNWKuCb360w9wqsgJ5XdZwKAS2Nlje/0DIJuiKC7t4dode/3hlRDXsTuAeSoxrhBkkaEScyI8c7sn8l8j5VrQPIxsO0nt4AGbMPj7ILxeAk7pGFMjL04eJmFAv2iqFzqs0QH3Lv69Ptg8683iOqpPQmv34g8XbGRreGI+RmmxipHQtXIAe66+Z0m+b06LjltTCZ1ltbsSuzm5tQTp+Z4A0dYlFAEkkQq38I8XGp0Jum1jtfOITf++aj8Ti6xi95HtXCYlfPKTvHV2ylY7Gwg98C+5FYskY22DKTVseKVVL6GGd5Al/LQTj97Xj+1RRQi8sHGLB1rEVp6zRN7mJX0H+U3cEEXVzl6xCgUBqkMhOOat4eojtip+M28hJI5KvzCpt32upIfb7uEwXE/R7F3G+DGJTPxf+APpVet/W7wZ8UrDJ0r+TDlDM13E++F9nyAdSpjWEHtTsD1T62H4qLfpxIYzGZZASnC2BpjT9j/BjfSurTXNKV56cL1J8/55NBOW5dc4M3MV8hZf7/i6zF99/zAhOpjsGv/kSQklkyMYgZNflbYKZtBtSoW/shKUxiFIQYpJ+AlBfY2N6MBzpZ17EojSAVCYi5VmrE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1077,
+      "candidatesTokenCount": 690,
+      "totalTokenCount": 1877,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1077
+        }
+      ],
+      "thoughtsTokenCount": 110,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "Cx8Pa-iwLPmFytMP55CssQc",
+    "usage": {
+      "input_tokens": 1077,
+      "output_tokens": 800,
+      "thinking_tokens": 110,
+      "provider_usage": {
+        "promptTokenCount": 1077,
+        "candidatesTokenCount": 690,
+        "totalTokenCount": 1877,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1077
+          }
+        ],
+        "thoughtsTokenCount": 110,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

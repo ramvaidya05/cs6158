@@ -1,0 +1,1563 @@
+{
+  "provenance": "AlphaTrans GPT-4o-2024-11-20 automatic output (Zenodo 10.5281/zenodo.13826582), recomposed by AlphaTrans recompose.py at commit c1cabf9; no human fixes; no model calls",
+  "artifact_zip_sha256": "fa6a257d3ccdd066b98e9b6d4e90afbd919008af6551f7219f2feed4c5c22984",
+  "recompose_script_sha256": "1df098854dfa7bb0dc14e5fd30e7387846f0b8a7631e741ed1dd3b2c08cb167e",
+  "libraries": {
+    "validator": {
+      "native_package_import": {
+        "routines.checkdigit.LuhnCheckDigit": "OK"
+      },
+      "bundle_compile": "compiles",
+      "fragment_stats_in_scope": {
+        "scope_classes": [
+          "LuhnCheckDigit",
+          "ModulusCheckDigit",
+          "CheckDigit",
+          "CheckDigitException"
+        ],
+        "methods": 16,
+        "translated": 16,
+        "parseable": 16,
+        "graal_validation": {
+          "not-exercised": 5,
+          "success": 7,
+          "failure": 4
+        },
+        "test_execution": {
+          "not-exercised": 6,
+          "None": 8,
+          "pending": 2
+        }
+      },
+      "bundled_modules": [
+        "routines.checkdigit.CheckDigitException",
+        "routines.checkdigit.CheckDigit",
+        "routines.checkdigit.ModulusCheckDigit",
+        "routines.checkdigit.LuhnCheckDigit"
+      ],
+      "candidate_sha256": "c1e89907e4972d604556db5ed7bcd11a3f11e19cd08b02090a6d68878a24a42d",
+      "scores": {
+        "alphatrans_gpt4o": [
+          {
+            "candidate": "runs/20261130T232716Z-alphatrans-baseline-20777c72/alphatrans/validator/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-27",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\u00b23"
+                  },
+                  "expected": {
+                    "id": "validator-visible-27",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "validator-visible-27",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-27",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\u00b23"
+                  },
+                  "expected": {
+                    "id": "validator-visible-27",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "validator-visible-27",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 135,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-126",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\ud835\udfd91"
+                  },
+                  "expected": {
+                    "id": "paired-held-126",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  },
+                  "actual": {
+                    "id": "paired-held-126",
+                    "status": "ok",
+                    "value": "7"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 135,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-126",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\ud835\udfd91"
+                  },
+                  "expected": {
+                    "id": "paired-held-126",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  },
+                  "actual": {
+                    "id": "paired-held-126",
+                    "status": "ok",
+                    "value": "7"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          }
+        ],
+        "ours_one_shot": [
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-0/initial/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          },
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-1/initial/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          },
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-2/initial/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-27",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\u00b23"
+                  },
+                  "expected": {
+                    "id": "validator-visible-27",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "validator-visible-27",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-27",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\u00b23"
+                  },
+                  "expected": {
+                    "id": "validator-visible-27",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "validator-visible-27",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 135,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-126",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\ud835\udfd91"
+                  },
+                  "expected": {
+                    "id": "paired-held-126",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  },
+                  "actual": {
+                    "id": "paired-held-126",
+                    "status": "ok",
+                    "value": "7"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 135,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-126",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\ud835\udfd91"
+                  },
+                  "expected": {
+                    "id": "paired-held-126",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  },
+                  "actual": {
+                    "id": "paired-held-126",
+                    "status": "ok",
+                    "value": "7"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          }
+        ],
+        "ours_repair_code_only": [
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-0/initial/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          },
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-1/initial/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-22",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\uff11\uff12"
+                  },
+                  "expected": {
+                    "id": "validator-visible-22",
+                    "status": "ok",
+                    "value": "5"
+                  },
+                  "actual": {
+                    "id": "validator-visible-22",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 113,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-80",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\u0662\u0664"
+                  },
+                  "expected": {
+                    "id": "paired-held-80",
+                    "status": "ok",
+                    "value": "0"
+                  },
+                  "actual": {
+                    "id": "paired-held-80",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          },
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-2/initial/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-27",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\u00b23"
+                  },
+                  "expected": {
+                    "id": "validator-visible-27",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "validator-visible-27",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 28,
+                "total": 30,
+                "first_failure": {
+                  "case": {
+                    "id": "validator-visible-27",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\u00b23"
+                  },
+                  "expected": {
+                    "id": "validator-visible-27",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "validator-visible-27",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 135,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-126",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\ud835\udfd91"
+                  },
+                  "expected": {
+                    "id": "paired-held-126",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  },
+                  "actual": {
+                    "id": "paired-held-126",
+                    "status": "ok",
+                    "value": "7"
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 135,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-126",
+                    "task": "commons_validator_luhn",
+                    "operation": "calculate",
+                    "data": "\ud835\udfd91"
+                  },
+                  "expected": {
+                    "id": "paired-held-126",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  },
+                  "actual": {
+                    "id": "paired-held-126",
+                    "status": "ok",
+                    "value": "7"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          }
+        ],
+        "ours_repair_diagnosis": [
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-0/diagnosis/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 30,
+                "total": 30,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 30,
+                "total": 30,
+                "first_failure": null
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 136,
+                "total": 136,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 136,
+                "total": 136,
+                "first_failure": null
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": true
+          },
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-1/diagnosis/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 30,
+                "total": 30,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 30,
+                "total": 30,
+                "first_failure": null
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 136,
+                "total": 136,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 136,
+                "total": 136,
+                "first_failure": null
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": true
+          },
+          {
+            "candidate": "evidence/20261123T015139Z-validator-paired-diagnosis-7c6aa7be/trial-2/diagnosis/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 30,
+                "total": 30,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 30,
+                "total": 30,
+                "first_failure": null
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 136,
+                "total": 136,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 133,
+                "total": 136,
+                "first_failure": {
+                  "case": {
+                    "id": "paired-held-121",
+                    "task": "commons_validator_luhn",
+                    "operation": "isValid",
+                    "data": "\ud800"
+                  },
+                  "expected": {
+                    "id": "paired-held-121",
+                    "status": "ok",
+                    "value": false
+                  },
+                  "actual": {
+                    "id": "paired-held-121",
+                    "status": "exception",
+                    "type": "CheckDigitException"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 75,
+                "total": 75,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          }
+        ]
+      },
+      "version_filter": {
+        "ours_visible": {
+          "total": 30,
+          "dropped": 0,
+          "dropped_ids": [],
+          "dropped_examples": []
+        },
+        "ours_holdout": {
+          "total": 136,
+          "dropped": 0,
+          "dropped_ids": [],
+          "dropped_examples": []
+        },
+        "upstream": {
+          "total": 75,
+          "dropped": 0,
+          "dropped_ids": [],
+          "dropped_examples": []
+        }
+      }
+    },
+    "codec": {
+      "native_package_import": {
+        "binary.Hex": "NameError: name 'Hex' is not defined @ main/org/apache/commons/codec/binary/Hex.py:105"
+      },
+      "bundle_compile": "compiles",
+      "fragment_stats_in_scope": {
+        "scope_classes": [
+          "Hex",
+          "DecoderException"
+        ],
+        "methods": 36,
+        "translated": 30,
+        "parseable": 29,
+        "graal_validation": {
+          "success": 17,
+          "pending": 7,
+          "failure": 9,
+          "error": 3
+        },
+        "test_execution": {
+          "None": 9,
+          "not-exercised": 10,
+          "pending": 17
+        }
+      },
+      "bundled_modules": [
+        "DecoderException",
+        "Decoder",
+        "BinaryDecoder",
+        "EncoderException",
+        "Encoder",
+        "BinaryEncoder",
+        "CharEncoding",
+        "binary.Hex"
+      ],
+      "candidate_sha256": "9f4d0c86c009656e8e40166d1d7a9f459e567ac33753624bec7951b0b617e67a",
+      "scores": {
+        "alphatrans_gpt4o": [
+          {
+            "candidate": "runs/20261130T232716Z-alphatrans-baseline-20777c72/alphatrans/codec/candidate.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 21,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": ""
+                }
+              },
+              "graal": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 21,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": ""
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 110,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": ""
+                }
+              },
+              "graal": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 110,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": ""
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 37,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": ""
+                }
+              },
+              "graal": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 37,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": ""
+                }
+              }
+            },
+            "full_pass": false
+          }
+        ],
+        "ours_one_shot": [
+          {
+            "candidate": "evidence/20261121T230658Z-codec-hex-pilot/candidate-0.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 20,
+                "total": 21,
+                "first_failure": {
+                  "case": {
+                    "id": "codec-v2-visible-18",
+                    "task": "commons_codec_hex",
+                    "operation": "decode",
+                    "data": "\ud835\udfd1b",
+                    "lower": true
+                  },
+                  "expected": {
+                    "id": "codec-v2-visible-18",
+                    "status": "exception",
+                    "type": "DecoderException"
+                  },
+                  "actual": {
+                    "id": "codec-v2-visible-18",
+                    "status": "ok",
+                    "value": [
+                      59
+                    ]
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 15,
+                "total": 21,
+                "first_failure": {
+                  "case": {
+                    "id": "codec-visible-012",
+                    "task": "commons_codec_hex",
+                    "operation": "decode",
+                    "data": "abz1",
+                    "lower": true
+                  },
+                  "expected": {
+                    "id": "codec-visible-012",
+                    "status": "exception",
+                    "type": "DecoderException"
+                  },
+                  "actual": {
+                    "id": "codec-visible-012",
+                    "status": "exception",
+                    "type": "AttributeError",
+                    "diagnostic": {
+                      "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+                      "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+                    }
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 109,
+                "total": 110,
+                "first_failure": {
+                  "case": {
+                    "id": "codec-v2-holdout-104",
+                    "task": "commons_codec_hex",
+                    "operation": "decode",
+                    "data": "\ud835\udfd6e",
+                    "lower": true
+                  },
+                  "expected": {
+                    "id": "codec-v2-holdout-104",
+                    "status": "exception",
+                    "type": "DecoderException"
+                  },
+                  "actual": {
+                    "id": "codec-v2-holdout-104",
+                    "status": "ok",
+                    "value": [
+                      142
+                    ]
+                  }
+                }
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 103,
+                "total": 110,
+                "first_failure": {
+                  "case": {
+                    "id": "codec-v2-holdout-102",
+                    "task": "commons_codec_hex",
+                    "operation": "decode",
+                    "data": "\u0664B",
+                    "lower": true
+                  },
+                  "expected": {
+                    "id": "codec-v2-holdout-102",
+                    "status": "ok",
+                    "value": [
+                      75
+                    ]
+                  },
+                  "actual": {
+                    "id": "codec-v2-holdout-102",
+                    "status": "exception",
+                    "type": "AttributeError",
+                    "diagnostic": {
+                      "message": "module '_cpython_unicodedata' does not have 'decimal' attribute",
+                      "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 60, in evaluate_candidate\n  File \"candidate.py\", line 72, in run\n  File \"candidate.py\", line 52, in decode_hex\n  File \"candidate.py\", line 36, in _to_digit\n  File \"candidate.py\", line 28, in _character_digit_radix_16\nAttributeError: module '_cpython_unicodedata' does not have 'decimal' attribute\n"
+                    }
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 37,
+                "total": 37,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 37,
+                "total": 37,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          }
+        ],
+        "ours_repair": [
+          {
+            "candidate": "evidence/20261121T230658Z-codec-hex-pilot/candidate-1.py",
+            "ours_visible": {
+              "cpython": {
+                "status": "completed",
+                "passed": 21,
+                "total": 21,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 20,
+                "total": 21,
+                "first_failure": {
+                  "case": {
+                    "id": "codec-v2-visible-17",
+                    "task": "commons_codec_hex",
+                    "operation": "decode",
+                    "data": "\u0662a",
+                    "lower": true
+                  },
+                  "expected": {
+                    "id": "codec-v2-visible-17",
+                    "status": "ok",
+                    "value": [
+                      42
+                    ]
+                  },
+                  "actual": {
+                    "id": "codec-v2-visible-17",
+                    "status": "exception",
+                    "type": "DecoderException"
+                  }
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "completed",
+                "passed": 110,
+                "total": 110,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 108,
+                "total": 110,
+                "first_failure": {
+                  "case": {
+                    "id": "codec-v2-holdout-102",
+                    "task": "commons_codec_hex",
+                    "operation": "decode",
+                    "data": "\u0664B",
+                    "lower": true
+                  },
+                  "expected": {
+                    "id": "codec-v2-holdout-102",
+                    "status": "ok",
+                    "value": [
+                      75
+                    ]
+                  },
+                  "actual": {
+                    "id": "codec-v2-holdout-102",
+                    "status": "exception",
+                    "type": "DecoderException"
+                  }
+                }
+              }
+            },
+            "upstream": {
+              "cpython": {
+                "status": "completed",
+                "passed": 37,
+                "total": 37,
+                "first_failure": null
+              },
+              "graal": {
+                "status": "completed",
+                "passed": 37,
+                "total": 37,
+                "first_failure": null
+              }
+            },
+            "full_pass": false
+          }
+        ]
+      },
+      "version_filter": {
+        "method": "source inspection of AlphaTrans Hex.java 1.16 against pinned 1.22.1",
+        "finding": "same toDigit/decode/encode logic; only DecoderException message text differs, which the scorer does not compare",
+        "dropped": 0
+      }
+    },
+    "csv": {
+      "native_package_import": {
+        "CSVFormat": "RuntimeError: super(): no arguments @ main/org/apache/commons/csv/ExtendedBufferedReader.py:106",
+        "CSVParser": "RuntimeError: super(): no arguments @ main/org/apache/commons/csv/ExtendedBufferedReader.py:106",
+        "CSVPrinter": "RuntimeError: super(): no arguments @ main/org/apache/commons/csv/ExtendedBufferedReader.py:106",
+        "QuoteMode": "OK"
+      },
+      "bundle_compile": "compiles",
+      "fragment_stats_in_scope": {
+        "scope_classes": [
+          "CSVFormat",
+          "CSVParser",
+          "CSVPrinter",
+          "CSVRecord",
+          "Lexer",
+          "Token",
+          "ExtendedBufferedReader",
+          "QuoteMode",
+          "Constants"
+        ],
+        "methods": 194,
+        "translated": 193,
+        "parseable": 192,
+        "graal_validation": {
+          "success": 74,
+          "not-exercised": 21,
+          "failure": 56,
+          "error": 41,
+          "pending": 2
+        },
+        "test_execution": {
+          "pending": 87,
+          "not-exercised": 96,
+          "None": 11
+        }
+      },
+      "bundled_modules": [
+        "Constants",
+        "CSVRecord",
+        "DuplicateHeaderMode",
+        "ExtendedBufferedReader",
+        "Token",
+        "Lexer",
+        "QuoteMode",
+        "CSVParser",
+        "IOUtils",
+        "CSVPrinter",
+        "CSVFormat"
+      ],
+      "candidate_sha256": "e8e6580cc37e0e5847ecdee12f1f5cae40c7e5205b0dbd736f143405d634836b",
+      "scores": {
+        "alphatrans_gpt4o": [
+          {
+            "ours_visible": {
+              "cpython": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 101,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": "",
+                  "stderr": "Traceback (most recent call last):\n  File \"/runner/worker.py\", line 19, in <module>\n    main()\n  File \"/runner/worker.py\", line 15, in main\n    exec(compile((folder / \"guest_driver.py\").read_text(), \"guest_driver.py\", \"exec\"), scope)\n  File \"guest_driver.py\", line 88, in <module>\n  File \"guest_driver.py\", line 5, in evaluate_candidate\n  File \"candidate.py\", line 161, in <module>\n  File \"candidate.py\", line 255, in ExtendedBufferedReader\nRuntimeError: super(): no arguments\n"
+                }
+              },
+              "graal": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 101,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": "",
+                  "stderr": "Exception in thread \"main\" RuntimeError: RuntimeError: super(): no arguments\n\tat <python> ExtendedBufferedReader(Unknown)\n\tat <python> <module>(Unknown)\n\tat <python> evaluate_candidate(Unknown)\n\tat <python> <module>(Unknown)\n\tat org.graalvm.polyglot.Context.eval(Context.java:449)\n\tat lab.GuestHarness.main(GuestHarness.java:32)\n"
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 59,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": "",
+                  "stderr": "Traceback (most recent call last):\n  File \"/runner/worker.py\", line 19, in <module>\n    main()\n  File \"/runner/worker.py\", line 15, in main\n    exec(compile((folder / \"guest_driver.py\").read_text(), \"guest_driver.py\", \"exec\"), scope)\n  File \"guest_driver.py\", line 88, in <module>\n  File \"guest_driver.py\", line 5, in evaluate_candidate\n  File \"candidate.py\", line 161, in <module>\n  File \"candidate.py\", line 255, in ExtendedBufferedReader\nRuntimeError: super(): no arguments\n"
+                }
+              },
+              "graal": {
+                "status": "execution_error",
+                "passed": 0,
+                "total": 59,
+                "first_failure": {
+                  "kind": "execution_error",
+                  "detail": "",
+                  "stderr": "Exception in thread \"main\" RuntimeError: RuntimeError: super(): no arguments\n\tat <python> ExtendedBufferedReader(Unknown)\n\tat <python> <module>(Unknown)\n\tat <python> evaluate_candidate(Unknown)\n\tat <python> <module>(Unknown)\n\tat org.graalvm.polyglot.Context.eval(Context.java:449)\n\tat lab.GuestHarness.main(GuestHarness.java:32)\n"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "archived_ours": "evidence/20261121T232749Z-csv-v2-main-d4aa60a3"
+    },
+    "cli": {
+      "native_package_import": {
+        "Option": "SyntaxError: 'return' outside function (Option.py, line 139) @ <frozen importlib._bootstrap>:549",
+        "Options": "SyntaxError: 'return' outside function (Option.py, line 139) @ main/org/apache/commons/cli/Options.py:6",
+        "DefaultParser": "SyntaxError: 'return' outside function (Option.py, line 139) @ main/org/apache/commons/cli/AlreadySelectedException.py:4",
+        "CommandLine": "SyntaxError: 'return' outside function (Option.py, line 139) @ main/org/apache/commons/cli/CommandLine.py:7",
+        "OptionGroup": "SyntaxError: 'return' outside function (Option.py, line 139) @ main/org/apache/commons/cli/AlreadySelectedException.py:4"
+      },
+      "bundle_compile": "SyntaxError: 'return' outside function (bundle line 172: )",
+      "fragment_stats_in_scope": {
+        "scope_classes": [
+          "Option",
+          "Options",
+          "DefaultParser",
+          "CommandLine",
+          "OptionGroup"
+        ],
+        "methods": 127,
+        "translated": 127,
+        "parseable": 126,
+        "graal_validation": {
+          "error": 9,
+          "failure": 10,
+          "success": 104,
+          "not-exercised": 3,
+          "pending": 1
+        },
+        "test_execution": {
+          "pending": 10,
+          "not-exercised": 91,
+          "None": 26
+        }
+      },
+      "bundled_modules": [
+        "OptionValidator",
+        "Option",
+        "ParseException",
+        "AlreadySelectedException",
+        "OptionGroup",
+        "Util",
+        "Options",
+        "UnrecognizedOptionException",
+        "AmbiguousOptionException",
+        "PatternOptionBuilder",
+        "TypeHandler",
+        "CommandLine",
+        "CommandLineParser",
+        "MissingArgumentException",
+        "MissingOptionException",
+        "DefaultParser"
+      ],
+      "candidate_sha256": "e6f8baba66bb1c1227b2dfe5eee6fa664385d073252a1c35393a2b6a36ab1ef7",
+      "scores": {
+        "alphatrans_gpt4o": [
+          {
+            "ours_visible": {
+              "cpython": {
+                "status": "dependency_policy",
+                "passed": 0,
+                "total": 44,
+                "first_failure": {
+                  "kind": "dependency_policy",
+                  "detail": "{\"status\": \"blocked\", \"stdlib_imports\": [\"__future__\", \"abc\", \"configparser\", \"copy\", \"datetime\", \"enum\", \"io\", \"numbers\", \"os\", \"pathlib\", \"re\", \"time\", \"typing\", \"urllib\"], \"unresolved_imports\": [], \"dynamic_loading_lines\": [763, 793], \"requirements\": [], \"policy\": \"Single Python module, standard-library only. No third-party distributions approved. Static inspection is not a security sandbox or a runtime compatibility guarantee.\"}",
+                  "stderr": ""
+                }
+              },
+              "graal": {
+                "status": "dependency_policy",
+                "passed": 0,
+                "total": 44,
+                "first_failure": {
+                  "kind": "dependency_policy",
+                  "detail": "{\"status\": \"blocked\", \"stdlib_imports\": [\"__future__\", \"abc\", \"configparser\", \"copy\", \"datetime\", \"enum\", \"io\", \"numbers\", \"os\", \"pathlib\", \"re\", \"time\", \"typing\", \"urllib\"], \"unresolved_imports\": [], \"dynamic_loading_lines\": [763, 793], \"requirements\": [], \"policy\": \"Single Python module, standard-library only. No third-party distributions approved. Static inspection is not a security sandbox or a runtime compatibility guarantee.\"}",
+                  "stderr": ""
+                }
+              }
+            },
+            "ours_holdout": {
+              "cpython": {
+                "status": "dependency_policy",
+                "passed": 0,
+                "total": 28,
+                "first_failure": {
+                  "kind": "dependency_policy",
+                  "detail": "{\"status\": \"blocked\", \"stdlib_imports\": [\"__future__\", \"abc\", \"configparser\", \"copy\", \"datetime\", \"enum\", \"io\", \"numbers\", \"os\", \"pathlib\", \"re\", \"time\", \"typing\", \"urllib\"], \"unresolved_imports\": [], \"dynamic_loading_lines\": [763, 793], \"requirements\": [], \"policy\": \"Single Python module, standard-library only. No third-party distributions approved. Static inspection is not a security sandbox or a runtime compatibility guarantee.\"}",
+                  "stderr": ""
+                }
+              },
+              "graal": {
+                "status": "dependency_policy",
+                "passed": 0,
+                "total": 28,
+                "first_failure": {
+                  "kind": "dependency_policy",
+                  "detail": "{\"status\": \"blocked\", \"stdlib_imports\": [\"__future__\", \"abc\", \"configparser\", \"copy\", \"datetime\", \"enum\", \"io\", \"numbers\", \"os\", \"pathlib\", \"re\", \"time\", \"typing\", \"urllib\"], \"unresolved_imports\": [], \"dynamic_loading_lines\": [763, 793], \"requirements\": [], \"policy\": \"Single Python module, standard-library only. No third-party distributions approved. Static inspection is not a security sandbox or a runtime compatibility guarantee.\"}",
+                  "stderr": ""
+                }
+              }
+            }
+          }
+        ]
+      },
+      "archived_ours": "evidence/20261118T003004Z-cli-v3-memory-8ca90532"
+    }
+  },
+  "status": "completed"
+}

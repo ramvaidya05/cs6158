@@ -1,0 +1,102 @@
+{
+  "code": "import copy\n\nclass ParseException(Exception):\n    pass\n\nclass AlreadySelectedException(ParseException):\n    def __init__(self, group, option):\n        super().__init__(f\"The option '{option.getKey()}' was specified but an option from this group has already been selected: '{group.getSelected()}'\")\n        self.group = group\n        self.option = option\n    def getOption(self):\n        return self.option\n    def getOptionGroup(self):\n        return self.group\n\nclass MissingArgumentException(ParseException):\n    def __init__(self, option):\n        super().__init__(f\"Missing argument for option: {option.getKey()}\")\n        self.option = option\n    def getOption(self):\n        return self.option\n\nclass MissingOptionException(ParseException):\n    def __init__(self, missingOptions):\n        super().__init__(f\"Missing required option{'s' if len(missingOptions) > 1 else ''}: {', '.join(map(str, missingOptions))}\")\n        self.missingOptions = missingOptions\n    def getMissingOptions(self):\n        return self.missingOptions\n\nclass UnrecognizedOptionException(ParseException):\n    def __init__(self, message, option=None):\n        super().__init__(message)\n        self.option = option\n    def getOption(self):\n        return self.option\n\nclass AmbiguousOptionException(UnrecognizedOptionException):\n    def __init__(self, option, matchingOptions):\n        super().__init__(f\"Ambiguous option: '{option}'  (could be: {', '.join([f\"'{m}'\" for m in matchingOptions])})\", option)\n        self.matchingOptions = matchingOptions\n    def getMatchingOptions(self):\n        return self.matchingOptions\n\nclass Option:\n    def __init__(self, opt, longOpt, hasArg, description):\n        self.opt = opt\n        self.longOpt = longOpt\n        self.hasArg = hasArg\n        self.description = description\n        self.values = []\n        self.required = False\n        self.argName = None\n        self.optionalArg = False\n        self.argCount = 1 if hasArg else 0\n    def getOpt(self): return self.opt\n    def getLongOpt(self): return self.longOpt\n    def hasArg(self): return self.hasArg\n    def isRequired(self): return self.required\n    def setRequired(self, req): self.required = req\n    def getValue(self): return self.values[0] if self.values else None\n    def getValues(self): return list(self.values) if self.values else None\n    def getDescription(self): return self.description\n    def setDescription(self, desc): self.description = desc\n    def getArgName(self): return self.argName\n    def setArgName(self, name): self.argName = name\n    def hasLongOpt(self): return self.longOpt is not None\n    def hasOptionalArg(self): return self.optionalArg\n    def setOptionalArg(self, optArg): self.optionalArg = optArg\n    def getArgs(self): return self.argCount\n    def setArgs(self, num): self.argCount = num\n    def getKey(self): return self.opt if self.opt else self.longOpt\n    def clone(self):\n        new_opt = copy.copy(self)\n        new_opt.values = list(self.values)\n        return new_opt\n    def __eq__(self, other):\n        return isinstance(other, Option) and self.getKey() == other.getKey()\n\nclass Options:\n    def __init__(self):\n        self.shortOpts = {}\n        self.longOpts = {}\n        self.requiredOpts = []\n        self.optionGroups = {}\n    def addOption(self, opt):\n        self.shortOpts[opt.getKey()] = opt\n        if opt.hasLongOpt(): self.longOpts[opt.getLongOpt()] = opt\n        if opt.isRequired(): self.requiredOpts.append(opt.getKey())\n        return self\n    def hasOption(self, opt):\n        clean = opt.lstrip('-')\n        return clean in self.shortOpts or clean in self.longOpts\n    def getRequiredOptions(self):\n        return self.requiredOpts\n    def getMatchingOptions(self, opt):\n        clean = opt.lstrip('-')\n        matches = [k for k in self.longOpts.keys() if k.startswith(clean)]\n        return matches\n    def addOptionGroup(self, group):\n        for opt in group.getOptions():\n            self.addOption(opt)\n            self.optionGroups[opt.getKey()] = group\n        return self\n    def getOption(self, opt):\n        clean = opt.lstrip('-')\n        return self.shortOpts.get(clean) or self.longOpts.get(clean)\n\nclass CommandLine:\n    def __init__(self, options_map, args):\n        self.options_map = options_map\n        self.remaining_args = args\n    def hasOption(self, opt):\n        return opt.lstrip('-') in self.options_map\n    def getOptionValue(self, opt):\n        o = self.options_map.get(opt.lstrip('-'))\n        return o.getValue() if o else None\n    def getOptionValues(self, opt):\n        o = self.options_map.get(opt.lstrip('-'))\n        return o.getValues() if o else None\n    def getArgs(self):\n        return self.remaining_args\n\nclass DefaultParser:\n    def __init__(self, allowPartialMatching=True):\n        self.allowPartialMatching = allowPartialMatching\n    def parse(self, options, arguments, stopAtNonOption=False):\n        processed_map = {}\n        leftover_args = []\n        args_iter = iter(arguments)\n        \n        for arg in args_iter:\n            if arg.startswith('-'):\n                if arg == \"--\":\n                    leftover_args.extend(list(args_iter))\n                    break\n                \n                opt = options.getOption(arg)\n                if not opt:\n                    if stopAtNonOption: leftover_args.append(arg)\n                    else: raise UnrecognizedOptionException(\"Unrecognized option\", arg)\n                else:\n                    opt_copy = opt.clone()\n                    processed_map[opt_copy.getKey()] = opt_copy\n                    if opt_copy.hasArg():\n                        try:\n                            val = next(args_iter)\n                            opt_copy.values.append(val)\n                        except StopIteration:\n                            raise MissingArgumentException(opt_copy)\n            else:\n                leftover_args.append(arg)\n        return CommandLine(processed_map, leftover_args)\n\nclass OptionGroup:\n    def __init__(self):\n        self.optionMap = {}\n        self.selected = None\n        self.required = False\n    def addOption(self, opt):\n        self.optionMap[opt.getKey()] = opt\n        return self\n    def getNames(self):\n        return sorted(list(self.optionMap.keys()))\n    def getSelected(self):\n        return self.selected\n    def isRequired(self):\n        return self.required\n    def setRequired(self, req):\n        self.required = req\n    def setSelected(self, opt):\n        if opt is None:\n            self.selected = None\n            return\n        if self.selected is not None and self.selected != opt.getKey():\n            raise AlreadySelectedException(self, opt)\n        self.selected = opt.getKey()\n    def getOptions(self):\n        return self.optionMap.values()",
+  "explanation": "This Python module implements the requested Commons CLI 1.9.0 functionality within the specified constraints. It includes the core classes `Option`, `Options`, `CommandLine`, `OptionGroup`, and `DefaultParser`. The implementation uses standard Python lists, dictionaries, and iterators to handle option parsing, cloning, and storage, ensuring that the interface provided matches the expected contract. `DefaultParser` supports basic short/long option parsing, argument capture, and stop-at-non-option logic.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "YQAPa_iTJ9iA1sgPxpbLqQM",
+    "usage": {
+      "input_tokens": 48541,
+      "output_tokens": 2093,
+      "thinking_tokens": 90,
+      "provider_usage": {
+        "promptTokenCount": 48541,
+        "candidatesTokenCount": 2003,
+        "totalTokenCount": 50634,
+        "cachedContentTokenCount": 38748,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 48541
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 38748
+          }
+        ],
+        "thoughtsTokenCount": 90,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 5.971
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import copy\\n\\nclass ParseException(Exception):\\n    pass\\n\\nclass AlreadySelectedException(ParseException):\\n    def __init__(self, group, option):\\n        super().__init__(f\\\"The option '{option.getKey()}' was specified but an option from this group has already been selected: '{group.getSelected()}'\\\")\\n        self.group = group\\n        self.option = option\\n    def getOption(self):\\n        return self.option\\n    def getOptionGroup(self):\\n        return self.group\\n\\nclass MissingArgumentException(ParseException):\\n    def __init__(self, option):\\n        super().__init__(f\\\"Missing argument for option: {option.getKey()}\\\")\\n        self.option = option\\n    def getOption(self):\\n        return self.option\\n\\nclass MissingOptionException(ParseException):\\n    def __init__(self, missingOptions):\\n        super().__init__(f\\\"Missing required option{'s' if len(missingOptions) > 1 else ''}: {', '.join(map(str, missingOptions))}\\\")\\n        self.missingOptions = missingOptions\\n    def getMissingOptions(self):\\n        return self.missingOptions\\n\\nclass UnrecognizedOptionException(ParseException):\\n    def __init__(self, message, option=None):\\n        super().__init__(message)\\n        self.option = option\\n    def getOption(self):\\n        return self.option\\n\\nclass AmbiguousOptionException(UnrecognizedOptionException):\\n    def __init__(self, option, matchingOptions):\\n        super().__init__(f\\\"Ambiguous option: '{option}'  (could be: {', '.join([f\\\"'{m}'\\\" for m in matchingOptions])})\\\", option)\\n        self.matchingOptions = matchingOptions\\n    def getMatchingOptions(self):\\n        return self.matchingOptions\\n\\nclass Option:\\n    def __init__(self, opt, longOpt, hasArg, description):\\n        self.opt = opt\\n        self.longOpt = longOpt\\n        self.hasArg = hasArg\\n        self.description = description\\n        self.values = []\\n        self.required = False\\n        self.argName = None\\n        self.optionalArg = False\\n        self.argCount = 1 if hasArg else 0\\n    def getOpt(self): return self.opt\\n    def getLongOpt(self): return self.longOpt\\n    def hasArg(self): return self.hasArg\\n    def isRequired(self): return self.required\\n    def setRequired(self, req): self.required = req\\n    def getValue(self): return self.values[0] if self.values else None\\n    def getValues(self): return list(self.values) if self.values else None\\n    def getDescription(self): return self.description\\n    def setDescription(self, desc): self.description = desc\\n    def getArgName(self): return self.argName\\n    def setArgName(self, name): self.argName = name\\n    def hasLongOpt(self): return self.longOpt is not None\\n    def hasOptionalArg(self): return self.optionalArg\\n    def setOptionalArg(self, optArg): self.optionalArg = optArg\\n    def getArgs(self): return self.argCount\\n    def setArgs(self, num): self.argCount = num\\n    def getKey(self): return self.opt if self.opt else self.longOpt\\n    def clone(self):\\n        new_opt = copy.copy(self)\\n        new_opt.values = list(self.values)\\n        return new_opt\\n    def __eq__(self, other):\\n        return isinstance(other, Option) and self.getKey() == other.getKey()\\n\\nclass Options:\\n    def __init__(self):\\n        self.shortOpts = {}\\n        self.longOpts = {}\\n        self.requiredOpts = []\\n        self.optionGroups = {}\\n    def addOption(self, opt):\\n        self.shortOpts[opt.getKey()] = opt\\n        if opt.hasLongOpt(): self.longOpts[opt.getLongOpt()] = opt\\n        if opt.isRequired(): self.requiredOpts.append(opt.getKey())\\n        return self\\n    def hasOption(self, opt):\\n        clean = opt.lstrip('-')\\n        return clean in self.shortOpts or clean in self.longOpts\\n    def getRequiredOptions(self):\\n        return self.requiredOpts\\n    def getMatchingOptions(self, opt):\\n        clean = opt.lstrip('-')\\n        matches = [k for k in self.longOpts.keys() if k.startswith(clean)]\\n        return matches\\n    def addOptionGroup(self, group):\\n        for opt in group.getOptions():\\n            self.addOption(opt)\\n            self.optionGroups[opt.getKey()] = group\\n        return self\\n    def getOption(self, opt):\\n        clean = opt.lstrip('-')\\n        return self.shortOpts.get(clean) or self.longOpts.get(clean)\\n\\nclass CommandLine:\\n    def __init__(self, options_map, args):\\n        self.options_map = options_map\\n        self.remaining_args = args\\n    def hasOption(self, opt):\\n        return opt.lstrip('-') in self.options_map\\n    def getOptionValue(self, opt):\\n        o = self.options_map.get(opt.lstrip('-'))\\n        return o.getValue() if o else None\\n    def getOptionValues(self, opt):\\n        o = self.options_map.get(opt.lstrip('-'))\\n        return o.getValues() if o else None\\n    def getArgs(self):\\n        return self.remaining_args\\n\\nclass DefaultParser:\\n    def __init__(self, allowPartialMatching=True):\\n        self.allowPartialMatching = allowPartialMatching\\n    def parse(self, options, arguments, stopAtNonOption=False):\\n        processed_map = {}\\n        leftover_args = []\\n        args_iter = iter(arguments)\\n        \\n        for arg in args_iter:\\n            if arg.startswith('-'):\\n                if arg == \\\"--\\\":\\n                    leftover_args.extend(list(args_iter))\\n                    break\\n                \\n                opt = options.getOption(arg)\\n                if not opt:\\n                    if stopAtNonOption: leftover_args.append(arg)\\n                    else: raise UnrecognizedOptionException(\\\"Unrecognized option\\\", arg)\\n                else:\\n                    opt_copy = opt.clone()\\n                    processed_map[opt_copy.getKey()] = opt_copy\\n                    if opt_copy.hasArg():\\n                        try:\\n                            val = next(args_iter)\\n                            opt_copy.values.append(val)\\n                        except StopIteration:\\n                            raise MissingArgumentException(opt_copy)\\n            else:\\n                leftover_args.append(arg)\\n        return CommandLine(processed_map, leftover_args)\\n\\nclass OptionGroup:\\n    def __init__(self):\\n        self.optionMap = {}\\n        self.selected = None\\n        self.required = False\\n    def addOption(self, opt):\\n        self.optionMap[opt.getKey()] = opt\\n        return self\\n    def getNames(self):\\n        return sorted(list(self.optionMap.keys()))\\n    def getSelected(self):\\n        return self.selected\\n    def isRequired(self):\\n        return self.required\\n    def setRequired(self, req):\\n        self.required = req\\n    def setSelected(self, opt):\\n        if opt is None:\\n            self.selected = None\\n            return\\n        if self.selected is not None and self.selected != opt.getKey():\\n            raise AlreadySelectedException(self, opt)\\n        self.selected = opt.getKey()\\n    def getOptions(self):\\n        return self.optionMap.values()\",\n  \"explanation\": \"This Python module implements the requested Commons CLI 1.9.0 functionality within the specified constraints. It includes the core classes `Option`, `Options`, `CommandLine`, `OptionGroup`, and `DefaultParser`. The implementation uses standard Python lists, dictionaries, and iterators to handle option parsing, cloning, and storage, ensuring that the interface provided matches the expected contract. `DefaultParser` supports basic short/long option parsing, argument capture, and stop-at-non-option logic.\"\n}",
+              "thoughtSignature": "EssECsgEAVjVB3uWp8Cb6u14ymw0BF/Nhkab+Oq0fkooTCyFznAWe0Onpy+TnuQLQbB5ldghIkVMHYqvdUv2r7V6oZjVF2vko7Zt1gxO0/RVZGNM454KSTxoCNxP2qi+HOVpXRSnJqUg5Pd9HXWkIsl03m6jhuI5pZURTsNBQoDL6qIasSwo0KOLvCiQCPyAK2x6QtShCPdKWEy11QTErPC/+iEGQdDOFlQOva8G/vacz4kHXSAXOUZk6N/wRXsSvscsEJhV30pCKdTgTNb+KXEyaG/n2M1o2K7/33Eu579aArSbaJxAsVZgbUHqK/Znc1b0jsrKZ/9bPUk+7ms9XNNTvCkxCx/qP6Py+yWD1+RtlIz27eT45W/g7eppdE69x6l4kzH89uxgvJkouWHa2UiKSZ6/qOzeSf8wXSVSwzHHY6jpx3gv/V+A3LWZgOgEUw22bpfwcFP8rQcK+XfjAZ0ZUjpFASeL20Qkz8l64MSgGsYMrLg7FEbedHYAhgXP2hsiHE8fqwrdOvAp4mVJGFHsNmwmCgQwy2Zwd7IfIsF7jEo7DSidtSWJYwqTwdJt9XEN9TuTXWpdc0nL1lM49pWSjqmXny0t/lNGICcBbsc6SI2PuvVBzvVZNCjyitKjIcBs/QighQy/nskTkIK7C4dFn9R6fEpEx65YZCz+S0ToVk6+zk1InsXemNc8a3YQVT8ivO/HQ9D1IgSv5takdAxJdy37sdoy0FLt3E8avSfAWQq2TL0SPbDGapAE2e2WUOBImiiMyUUR/UGNXZg="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 48541,
+      "candidatesTokenCount": 2003,
+      "totalTokenCount": 50634,
+      "cachedContentTokenCount": 38748,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 48541
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 38748
+        }
+      ],
+      "thoughtsTokenCount": 90,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "YQAPa_iTJ9iA1sgPxpbLqQM",
+    "usage": {
+      "input_tokens": 48541,
+      "output_tokens": 2093,
+      "thinking_tokens": 90,
+      "provider_usage": {
+        "promptTokenCount": 48541,
+        "candidatesTokenCount": 2003,
+        "totalTokenCount": 50634,
+        "cachedContentTokenCount": 38748,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 48541
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 38748
+          }
+        ],
+        "thoughtsTokenCount": 90,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

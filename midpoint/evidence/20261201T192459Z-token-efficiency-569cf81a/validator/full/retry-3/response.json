@@ -1,0 +1,81 @@
+{
+  "code": "import string\n\nclass CheckDigitException(Exception):\n    pass\n\ndef is_blank_or_null(value):\n    return value is None or len(value.strip()) == 0\n\nclass ModulusCheckDigit:\n    def __init__(self, modulus=10):\n        self.modulus = modulus\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        raise NotImplementedError(\"Subclasses must implement weighted_value\")\n\n    def to_int(self, character, left_pos, right_pos):\n        if character.isdigit():\n            return int(character)\n        raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\n    def to_check_digit(self, char_value):\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value = {char_value}\")\n\n    def calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        lth = len(code) + (0 if includes_check_digit else 1)\n        for i, char in enumerate(code):\n            left_pos = i + 1\n            right_pos = lth - i\n            char_value = self.to_int(char, left_pos, right_pos)\n            total += self.weighted_value(char_value, left_pos, right_pos)\n        \n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self.modulus\n\n    def calculate(self, code):\n        if is_blank_or_null(code):\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self.calculate_modulus(code, False)\n        char_value = (self.modulus - modulus_result) % self.modulus\n        return self.to_check_digit(char_value)\n\n    def is_valid(self, code):\n        if is_blank_or_null(code):\n            return False\n        try:\n            modulus_result = self.calculate_modulus(code, True)\n            return modulus_result == 0\n        except CheckDigitException:\n            return False\n\nclass LuhnCheckDigit(ModulusCheckDigit):\n    def __init__(self):\n        super().__init__(modulus=10)\n        self._position_weight = [2, 1]\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        weight = self._position_weight[right_pos % 2]\n        weighted_val = char_value * weight\n        return (weighted_val - 9) if (weighted_val > 9) else weighted_val\n\n_luhn_instance = LuhnCheckDigit()\n\ndef run(operation, data):\n    if operation == 'calculate':\n        return _luhn_instance.calculate(data)\n    elif operation == 'isValid':\n        return _luhn_instance.is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This implementation mirrors the Apache Commons Validator structure. It uses an abstract base class 'ModulusCheckDigit' which handles the core summation and modular arithmetic logic, while 'LuhnCheckDigit' implements the specific weighting requirements. To ensure compatibility with non-ASCII digits (which were failing in previous iterations), it uses Python's str.isdigit() and int() conversion, which natively support Unicode digits in compliance with Java's Character.isDigit() and getNumericValue() semantics. The calculation logic correctly handles the right-to-left positioning for the check digit, ensuring 'isValid' and 'calculate' operations function precisely as the original Java code.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "FyEPa6-pBa3gytMPm7v6uAY",
+    "usage": {
+      "input_tokens": 8603,
+      "output_tokens": 2063,
+      "thinking_tokens": 1143,
+      "provider_usage": {
+        "promptTokenCount": 8603,
+        "candidatesTokenCount": 920,
+        "totalTokenCount": 10666,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8603
+          }
+        ],
+        "thoughtsTokenCount": 1143,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 5.372
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import string\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef is_blank_or_null(value):\\n    return value is None or len(value.strip()) == 0\\n\\nclass ModulusCheckDigit:\\n    def __init__(self, modulus=10):\\n        self.modulus = modulus\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        raise NotImplementedError(\\\"Subclasses must implement weighted_value\\\")\\n\\n    def to_int(self, character, left_pos, right_pos):\\n        if character.isdigit():\\n            return int(character)\\n        raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\n    def to_check_digit(self, char_value):\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value = {char_value}\\\")\\n\\n    def calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        lth = len(code) + (0 if includes_check_digit else 1)\\n        for i, char in enumerate(code):\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_value = self.to_int(char, left_pos, right_pos)\\n            total += self.weighted_value(char_value, left_pos, right_pos)\\n        \\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self.modulus\\n\\n    def calculate(self, code):\\n        if is_blank_or_null(code):\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self.calculate_modulus(code, False)\\n        char_value = (self.modulus - modulus_result) % self.modulus\\n        return self.to_check_digit(char_value)\\n\\n    def is_valid(self, code):\\n        if is_blank_or_null(code):\\n            return False\\n        try:\\n            modulus_result = self.calculate_modulus(code, True)\\n            return modulus_result == 0\\n        except CheckDigitException:\\n            return False\\n\\nclass LuhnCheckDigit(ModulusCheckDigit):\\n    def __init__(self):\\n        super().__init__(modulus=10)\\n        self._position_weight = [2, 1]\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        weight = self._position_weight[right_pos % 2]\\n        weighted_val = char_value * weight\\n        return (weighted_val - 9) if (weighted_val > 9) else weighted_val\\n\\n_luhn_instance = LuhnCheckDigit()\\n\\ndef run(operation, data):\\n    if operation == 'calculate':\\n        return _luhn_instance.calculate(data)\\n    elif operation == 'isValid':\\n        return _luhn_instance.is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"This implementation mirrors the Apache Commons Validator structure. It uses an abstract base class 'ModulusCheckDigit' which handles the core summation and modular arithmetic logic, while 'LuhnCheckDigit' implements the specific weighting requirements. To ensure compatibility with non-ASCII digits (which were failing in previous iterations), it uses Python's str.isdigit() and int() conversion, which natively support Unicode digits in compliance with Java's Character.isDigit() and getNumericValue() semantics. The calculation logic correctly handles the right-to-left positioning for the check digit, ensuring 'isValid' and 'calculate' operations function precisely as the original Java code.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 8603,
+      "candidatesTokenCount": 920,
+      "totalTokenCount": 10666,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8603
+        }
+      ],
+      "thoughtsTokenCount": 1143,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "FyEPa6-pBa3gytMPm7v6uAY",
+    "usage": {
+      "input_tokens": 8603,
+      "output_tokens": 2063,
+      "thinking_tokens": 1143,
+      "provider_usage": {
+        "promptTokenCount": 8603,
+        "candidatesTokenCount": 920,
+        "totalTokenCount": 10666,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 8603
+          }
+        ],
+        "thoughtsTokenCount": 1143,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

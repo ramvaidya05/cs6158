@@ -1,0 +1,55 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python module implements the Luhn algorithm logic derived from Apache Commons Validator. It translates the abstract ModulusCheckDigit hierarchy into a concrete class structure. Key transformations include: using unicodedata for robust digit validation to align with Java's Character.isDigit/getNumericValue, implementing custom logic for the weighted sum check used in the Luhn algorithm, and mapping Java exceptions to Python's Exception hierarchy. The `run` function acts as the requested entr",
+    "runtimes": {
+      "cpython": {
+        "passed": 28,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-26",
+            "status": "ok",
+            "value": "2"
+          }
+        }
+      },
+      "graal": {
+        "passed": 18,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-18",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "12a"
+          },
+          "expected": {
+            "id": "validator-visible-18",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-18",
+            "status": "exception",
+            "type": "AttributeError",
+            "diagnostic": {
+              "message": "module '_cpython_unicodedata' does not have 'digit' attribute",
+              "traceback": "Traceback (most recent call last):\n  File \"Unnamed\", line 38, in evaluate_candidate\n  File \"candidate.py\", line 62, in run\n  File \"candidate.py\", line 31, in calculate\n  File \"candidate.py\", line 52, in _calculate_modulus\n  File \"candidate.py\", line 14, in to_int\nAttributeError: module '_cpython_unicodedata' does not have 'digit' attribute\n"
+            }
+          }
+        }
+      }
+    }
+  }
+]

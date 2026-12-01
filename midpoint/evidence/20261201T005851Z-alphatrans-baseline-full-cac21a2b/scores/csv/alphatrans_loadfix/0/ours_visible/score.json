@@ -1,0 +1,2003 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 101,
+    "passed": 3,
+    "failures": [
+      {
+        "case_id": "csv-v2-visible-promoted-000",
+        "expected": {
+          "id": "csv-v2-visible-promoted-000",
+          "status": "ok",
+          "value": []
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-000",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-001",
+        "expected": {
+          "id": "csv-v2-visible-promoted-001",
+          "status": "ok",
+          "value": []
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-001",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-002",
+        "expected": {
+          "id": "csv-v2-visible-promoted-002",
+          "status": "ok",
+          "value": [
+            [
+              "a"
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-002",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-003",
+        "expected": {
+          "id": "csv-v2-visible-promoted-003",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "",
+              ""
+            ],
+            [
+              "b",
+              "c",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-003",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-004",
+        "expected": {
+          "id": "csv-v2-visible-promoted-004",
+          "status": "ok",
+          "value": [
+            [
+              "",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-004",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-005",
+        "expected": {
+          "id": "csv-v2-visible-promoted-005",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b,c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-005",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-006",
+        "expected": {
+          "id": "csv-v2-visible-promoted-006",
+          "status": "ok",
+          "value": [
+            [
+              "say \"hi\"",
+              "end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-006",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-007",
+        "expected": {
+          "id": "csv-v2-visible-promoted-007",
+          "status": "ok",
+          "value": [
+            [
+              "line1\nline2",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-007",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-008",
+        "expected": {
+          "id": "csv-v2-visible-promoted-008",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "c",
+              "d"
+            ],
+            [
+              "e",
+              "f"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-008",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-009",
+        "expected": {
+          "id": "csv-v2-visible-promoted-009",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b;c",
+              "d"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-009",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-010",
+        "expected": {
+          "id": "csv-v2-visible-promoted-010",
+          "status": "ok",
+          "value": [
+            [
+              "a\"b",
+              "c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-010",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-011",
+        "expected": {
+          "id": "csv-v2-visible-promoted-011",
+          "status": "ok",
+          "value": [
+            [
+              " a ",
+              " b "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-011",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-012",
+        "expected": {
+          "id": "csv-v2-visible-promoted-012",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              " b "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-012",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-013",
+        "expected": {
+          "id": "csv-v2-visible-promoted-013",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-013",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-014",
+        "expected": {
+          "id": "csv-v2-visible-promoted-014",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-014",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-015",
+        "expected": {
+          "id": "csv-v2-visible-promoted-015",
+          "status": "ok",
+          "value": [
+            [
+              "\u03b1",
+              "\ud83d\ude80",
+              "e\u0301"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-015",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-016",
+        "expected": {
+          "id": "csv-v2-visible-promoted-016",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "\"b\"",
+              "c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-016",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-017",
+        "expected": {
+          "id": "csv-v2-visible-promoted-017",
+          "status": "ok",
+          "value": [
+            [
+              "a|b"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-017",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-018",
+        "expected": {
+          "id": "csv-v2-visible-promoted-018",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-018",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-019",
+        "expected": {
+          "id": "csv-v2-visible-promoted-019",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-019",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-021",
+        "expected": {
+          "id": "csv-v2-visible-promoted-021",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-021",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-022",
+        "expected": {
+          "id": "csv-v2-visible-promoted-022",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-022",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-024",
+        "expected": {
+          "id": "csv-v2-visible-promoted-024",
+          "status": "ok",
+          "value": "\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-024",
+          "status": "exception",
+          "type": "AttributeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-025",
+        "expected": {
+          "id": "csv-v2-visible-promoted-025",
+          "status": "ok",
+          "value": "a,b\r\nc,d\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-025",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-026",
+        "expected": {
+          "id": "csv-v2-visible-promoted-026",
+          "status": "ok",
+          "value": "\"a,b\",\"say \"\"hi\"\"\",\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-026",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-027",
+        "expected": {
+          "id": "csv-v2-visible-promoted-027",
+          "status": "ok",
+          "value": "\"a\nb\",\"c\rd\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-027",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-028",
+        "expected": {
+          "id": "csv-v2-visible-promoted-028",
+          "status": "ok",
+          "value": "\u4e2d,\ud83d\ude80,\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-028",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-029",
+        "expected": {
+          "id": "csv-v2-visible-promoted-029",
+          "status": "ok",
+          "value": "NULL,NULL,\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-029",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-030",
+        "expected": {
+          "id": "csv-v2-visible-promoted-030",
+          "status": "ok",
+          "value": "\"a\",\"b\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-030",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-031",
+        "expected": {
+          "id": "csv-v2-visible-promoted-031",
+          "status": "ok",
+          "value": "N,\"\",\"x\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-031",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-032",
+        "expected": {
+          "id": "csv-v2-visible-promoted-032",
+          "status": "ok",
+          "value": "\"12\",\"x\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-032",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-033",
+        "expected": {
+          "id": "csv-v2-visible-promoted-033",
+          "status": "ok",
+          "value": "a\\,b,c\\nd\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-033",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-034",
+        "expected": {
+          "id": "csv-v2-visible-promoted-034",
+          "status": "ok",
+          "value": "\"a;b\";\" c \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-034",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-035",
+        "expected": {
+          "id": "csv-v2-visible-promoted-035",
+          "status": "ok",
+          "value": "a,b\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-035",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-036",
+        "expected": {
+          "id": "csv-v2-visible-promoted-036",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-036",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-037",
+        "expected": {
+          "id": "csv-v2-visible-promoted-037",
+          "status": "ok",
+          "value": [
+            [
+              "head",
+              "first\r\nsecond",
+              ""
+            ],
+            [
+              "",
+              "",
+              "tail"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-037",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-038",
+        "expected": {
+          "id": "csv-v2-visible-promoted-038",
+          "status": "ok",
+          "value": [
+            [
+              "a,b",
+              "c"
+            ],
+            [
+              ""
+            ],
+            [
+              "d",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-038",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-039",
+        "expected": {
+          "id": "csv-v2-visible-promoted-039",
+          "status": "ok",
+          "value": [
+            [
+              "\"x\"\ry",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-039",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-040",
+        "expected": {
+          "id": "csv-v2-visible-promoted-040",
+          "status": "ok",
+          "value": [
+            [
+              "\u4e2d",
+              "x\ty",
+              "\ud83d\ude80"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-040",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-041",
+        "expected": {
+          "id": "csv-v2-visible-promoted-041",
+          "status": "ok",
+          "value": [
+            [
+              "one,two",
+              "three\nline"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-041",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 101,
+    "passed": 3,
+    "failures": [
+      {
+        "case_id": "csv-v2-visible-promoted-000",
+        "expected": {
+          "id": "csv-v2-visible-promoted-000",
+          "status": "ok",
+          "value": []
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-000",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-001",
+        "expected": {
+          "id": "csv-v2-visible-promoted-001",
+          "status": "ok",
+          "value": []
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-001",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-002",
+        "expected": {
+          "id": "csv-v2-visible-promoted-002",
+          "status": "ok",
+          "value": [
+            [
+              "a"
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-002",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-003",
+        "expected": {
+          "id": "csv-v2-visible-promoted-003",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "",
+              ""
+            ],
+            [
+              "b",
+              "c",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-003",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-004",
+        "expected": {
+          "id": "csv-v2-visible-promoted-004",
+          "status": "ok",
+          "value": [
+            [
+              "",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-004",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-005",
+        "expected": {
+          "id": "csv-v2-visible-promoted-005",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b,c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-005",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-006",
+        "expected": {
+          "id": "csv-v2-visible-promoted-006",
+          "status": "ok",
+          "value": [
+            [
+              "say \"hi\"",
+              "end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-006",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-007",
+        "expected": {
+          "id": "csv-v2-visible-promoted-007",
+          "status": "ok",
+          "value": [
+            [
+              "line1\nline2",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-007",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-008",
+        "expected": {
+          "id": "csv-v2-visible-promoted-008",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "c",
+              "d"
+            ],
+            [
+              "e",
+              "f"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-008",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-009",
+        "expected": {
+          "id": "csv-v2-visible-promoted-009",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b;c",
+              "d"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-009",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-010",
+        "expected": {
+          "id": "csv-v2-visible-promoted-010",
+          "status": "ok",
+          "value": [
+            [
+              "a\"b",
+              "c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-010",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-011",
+        "expected": {
+          "id": "csv-v2-visible-promoted-011",
+          "status": "ok",
+          "value": [
+            [
+              " a ",
+              " b "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-011",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-012",
+        "expected": {
+          "id": "csv-v2-visible-promoted-012",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              " b "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-012",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-013",
+        "expected": {
+          "id": "csv-v2-visible-promoted-013",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-013",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-014",
+        "expected": {
+          "id": "csv-v2-visible-promoted-014",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-014",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-015",
+        "expected": {
+          "id": "csv-v2-visible-promoted-015",
+          "status": "ok",
+          "value": [
+            [
+              "\u03b1",
+              "\ud83d\ude80",
+              "e\u0301"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-015",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-016",
+        "expected": {
+          "id": "csv-v2-visible-promoted-016",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "\"b\"",
+              "c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-016",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-017",
+        "expected": {
+          "id": "csv-v2-visible-promoted-017",
+          "status": "ok",
+          "value": [
+            [
+              "a|b"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-017",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-018",
+        "expected": {
+          "id": "csv-v2-visible-promoted-018",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-018",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-019",
+        "expected": {
+          "id": "csv-v2-visible-promoted-019",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-019",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-021",
+        "expected": {
+          "id": "csv-v2-visible-promoted-021",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-021",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-022",
+        "expected": {
+          "id": "csv-v2-visible-promoted-022",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-022",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-024",
+        "expected": {
+          "id": "csv-v2-visible-promoted-024",
+          "status": "ok",
+          "value": "\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-024",
+          "status": "exception",
+          "type": "AttributeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-025",
+        "expected": {
+          "id": "csv-v2-visible-promoted-025",
+          "status": "ok",
+          "value": "a,b\r\nc,d\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-025",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-026",
+        "expected": {
+          "id": "csv-v2-visible-promoted-026",
+          "status": "ok",
+          "value": "\"a,b\",\"say \"\"hi\"\"\",\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-026",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-027",
+        "expected": {
+          "id": "csv-v2-visible-promoted-027",
+          "status": "ok",
+          "value": "\"a\nb\",\"c\rd\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-027",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-028",
+        "expected": {
+          "id": "csv-v2-visible-promoted-028",
+          "status": "ok",
+          "value": "\u4e2d,\ud83d\ude80,\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-028",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-029",
+        "expected": {
+          "id": "csv-v2-visible-promoted-029",
+          "status": "ok",
+          "value": "NULL,NULL,\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-029",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-030",
+        "expected": {
+          "id": "csv-v2-visible-promoted-030",
+          "status": "ok",
+          "value": "\"a\",\"b\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-030",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-031",
+        "expected": {
+          "id": "csv-v2-visible-promoted-031",
+          "status": "ok",
+          "value": "N,\"\",\"x\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-031",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-032",
+        "expected": {
+          "id": "csv-v2-visible-promoted-032",
+          "status": "ok",
+          "value": "\"12\",\"x\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-032",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-033",
+        "expected": {
+          "id": "csv-v2-visible-promoted-033",
+          "status": "ok",
+          "value": "a\\,b,c\\nd\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-033",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-034",
+        "expected": {
+          "id": "csv-v2-visible-promoted-034",
+          "status": "ok",
+          "value": "\"a;b\";\" c \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-034",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-035",
+        "expected": {
+          "id": "csv-v2-visible-promoted-035",
+          "status": "ok",
+          "value": "a,b\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-035",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-036",
+        "expected": {
+          "id": "csv-v2-visible-promoted-036",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-036",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-037",
+        "expected": {
+          "id": "csv-v2-visible-promoted-037",
+          "status": "ok",
+          "value": [
+            [
+              "head",
+              "first\r\nsecond",
+              ""
+            ],
+            [
+              "",
+              "",
+              "tail"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-037",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-038",
+        "expected": {
+          "id": "csv-v2-visible-promoted-038",
+          "status": "ok",
+          "value": [
+            [
+              "a,b",
+              "c"
+            ],
+            [
+              ""
+            ],
+            [
+              "d",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-038",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-039",
+        "expected": {
+          "id": "csv-v2-visible-promoted-039",
+          "status": "ok",
+          "value": [
+            [
+              "\"x\"\ry",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-039",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-040",
+        "expected": {
+          "id": "csv-v2-visible-promoted-040",
+          "status": "ok",
+          "value": [
+            [
+              "\u4e2d",
+              "x\ty",
+              "\ud83d\ude80"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-040",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-041",
+        "expected": {
+          "id": "csv-v2-visible-promoted-041",
+          "status": "ok",
+          "value": [
+            [
+              "one,two",
+              "three\nline"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-041",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 101,
+    "passed": 3,
+    "failures": [
+      {
+        "case_id": "csv-v2-visible-promoted-000",
+        "expected": {
+          "id": "csv-v2-visible-promoted-000",
+          "status": "ok",
+          "value": []
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-000",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-001",
+        "expected": {
+          "id": "csv-v2-visible-promoted-001",
+          "status": "ok",
+          "value": []
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-001",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-002",
+        "expected": {
+          "id": "csv-v2-visible-promoted-002",
+          "status": "ok",
+          "value": [
+            [
+              "a"
+            ],
+            [
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-002",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-003",
+        "expected": {
+          "id": "csv-v2-visible-promoted-003",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "",
+              ""
+            ],
+            [
+              "b",
+              "c",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-003",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-004",
+        "expected": {
+          "id": "csv-v2-visible-promoted-004",
+          "status": "ok",
+          "value": [
+            [
+              "",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-004",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-005",
+        "expected": {
+          "id": "csv-v2-visible-promoted-005",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b,c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-005",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-006",
+        "expected": {
+          "id": "csv-v2-visible-promoted-006",
+          "status": "ok",
+          "value": [
+            [
+              "say \"hi\"",
+              "end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-006",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-007",
+        "expected": {
+          "id": "csv-v2-visible-promoted-007",
+          "status": "ok",
+          "value": [
+            [
+              "line1\nline2",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-007",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-008",
+        "expected": {
+          "id": "csv-v2-visible-promoted-008",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "c",
+              "d"
+            ],
+            [
+              "e",
+              "f"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-008",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-009",
+        "expected": {
+          "id": "csv-v2-visible-promoted-009",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b;c",
+              "d"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-009",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-010",
+        "expected": {
+          "id": "csv-v2-visible-promoted-010",
+          "status": "ok",
+          "value": [
+            [
+              "a\"b",
+              "c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-010",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-011",
+        "expected": {
+          "id": "csv-v2-visible-promoted-011",
+          "status": "ok",
+          "value": [
+            [
+              " a ",
+              " b "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-011",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-012",
+        "expected": {
+          "id": "csv-v2-visible-promoted-012",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              " b "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-012",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-013",
+        "expected": {
+          "id": "csv-v2-visible-promoted-013",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-013",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-014",
+        "expected": {
+          "id": "csv-v2-visible-promoted-014",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              "x"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-014",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-015",
+        "expected": {
+          "id": "csv-v2-visible-promoted-015",
+          "status": "ok",
+          "value": [
+            [
+              "\u03b1",
+              "\ud83d\ude80",
+              "e\u0301"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-015",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-016",
+        "expected": {
+          "id": "csv-v2-visible-promoted-016",
+          "status": "ok",
+          "value": [
+            [
+              "a",
+              "\"b\"",
+              "c"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-016",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-017",
+        "expected": {
+          "id": "csv-v2-visible-promoted-017",
+          "status": "ok",
+          "value": [
+            [
+              "a|b"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-017",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-018",
+        "expected": {
+          "id": "csv-v2-visible-promoted-018",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-018",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-019",
+        "expected": {
+          "id": "csv-v2-visible-promoted-019",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-019",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-021",
+        "expected": {
+          "id": "csv-v2-visible-promoted-021",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-021",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-022",
+        "expected": {
+          "id": "csv-v2-visible-promoted-022",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-022",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-024",
+        "expected": {
+          "id": "csv-v2-visible-promoted-024",
+          "status": "ok",
+          "value": "\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-024",
+          "status": "exception",
+          "type": "AttributeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-025",
+        "expected": {
+          "id": "csv-v2-visible-promoted-025",
+          "status": "ok",
+          "value": "a,b\r\nc,d\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-025",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-026",
+        "expected": {
+          "id": "csv-v2-visible-promoted-026",
+          "status": "ok",
+          "value": "\"a,b\",\"say \"\"hi\"\"\",\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-026",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-027",
+        "expected": {
+          "id": "csv-v2-visible-promoted-027",
+          "status": "ok",
+          "value": "\"a\nb\",\"c\rd\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-027",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-028",
+        "expected": {
+          "id": "csv-v2-visible-promoted-028",
+          "status": "ok",
+          "value": "\u4e2d,\ud83d\ude80,\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-028",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-029",
+        "expected": {
+          "id": "csv-v2-visible-promoted-029",
+          "status": "ok",
+          "value": "NULL,NULL,\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-029",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-030",
+        "expected": {
+          "id": "csv-v2-visible-promoted-030",
+          "status": "ok",
+          "value": "\"a\",\"b\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-030",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-031",
+        "expected": {
+          "id": "csv-v2-visible-promoted-031",
+          "status": "ok",
+          "value": "N,\"\",\"x\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-031",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-032",
+        "expected": {
+          "id": "csv-v2-visible-promoted-032",
+          "status": "ok",
+          "value": "\"12\",\"x\"\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-032",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-033",
+        "expected": {
+          "id": "csv-v2-visible-promoted-033",
+          "status": "ok",
+          "value": "a\\,b,c\\nd\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-033",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-034",
+        "expected": {
+          "id": "csv-v2-visible-promoted-034",
+          "status": "ok",
+          "value": "\"a;b\";\" c \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-034",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-035",
+        "expected": {
+          "id": "csv-v2-visible-promoted-035",
+          "status": "ok",
+          "value": "a,b\r\n"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-035",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-036",
+        "expected": {
+          "id": "csv-v2-visible-promoted-036",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-036",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-037",
+        "expected": {
+          "id": "csv-v2-visible-promoted-037",
+          "status": "ok",
+          "value": [
+            [
+              "head",
+              "first\r\nsecond",
+              ""
+            ],
+            [
+              "",
+              "",
+              "tail"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-037",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-038",
+        "expected": {
+          "id": "csv-v2-visible-promoted-038",
+          "status": "ok",
+          "value": [
+            [
+              "a,b",
+              "c"
+            ],
+            [
+              ""
+            ],
+            [
+              "d",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-038",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-039",
+        "expected": {
+          "id": "csv-v2-visible-promoted-039",
+          "status": "ok",
+          "value": [
+            [
+              "\"x\"\ry",
+              "z"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-039",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-040",
+        "expected": {
+          "id": "csv-v2-visible-promoted-040",
+          "status": "ok",
+          "value": [
+            [
+              "\u4e2d",
+              "x\ty",
+              "\ud83d\ude80"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-040",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-visible-promoted-041",
+        "expected": {
+          "id": "csv-v2-visible-promoted-041",
+          "status": "ok",
+          "value": [
+            [
+              "one,two",
+              "three\nline"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-visible-promoted-041",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

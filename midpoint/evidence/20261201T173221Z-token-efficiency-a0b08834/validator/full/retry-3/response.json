@@ -1,0 +1,102 @@
+{
+  "code": "class CheckDigitException(Exception):\n    pass\n\nclass LuhnCheckDigit:\n    def __init__(self):\n        self.modulus = 10\n        self._position_weight = [2, 1]\n\n    @staticmethod\n    def _is_blank_or_null(code):\n        return code is None or not code.strip()\n\n    def _to_int(self, character, left_pos, right_pos):\n        if '0' <= character <= '9':\n            return ord(character) - ord('0')\n        raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\n    def _to_check_digit(self, char_value):\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value = {char_value}\")\n\n    def _weighted_value(self, char_value, left_pos, right_pos):\n        weight = self._position_weight[right_pos % 2]\n        weighted_val = char_value * weight\n        return weighted_val - 9 if weighted_val > 9 else weighted_val\n\n    def _calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        lth = len(code) + (0 if includes_check_digit else 1)\n        for i, char in enumerate(code):\n            left_pos = i + 1\n            right_pos = lth - i\n            char_value = self._to_int(char, left_pos, right_pos)\n            total += self._weighted_value(char_value, left_pos, right_pos)\n        \n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self.modulus\n\n    def calculate(self, code):\n        if self._is_blank_or_null(code):\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self._calculate_modulus(code, False)\n        char_value = (self.modulus - modulus_result) % self.modulus\n        return self._to_check_digit(char_value)\n\n    def is_valid(self, code):\n        if self._is_blank_or_null(code):\n            return False\n        try:\n            return self._calculate_modulus(code, True) == 0\n        except CheckDigitException:\n            return False\n\n_LUHN_INSTANCE = LuhnCheckDigit()\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        return _LUHN_INSTANCE.calculate(data)\n    elif operation == \"isValid\":\n        return _LUHN_INSTANCE.is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This implementation mirrors the Java Apache Commons Validator `LuhnCheckDigit` and `ModulusCheckDigit` logic. Key features include: 1) A consolidated class structure that flattens the Java inheritance while preserving the functional behavior. 2) Replacement of `Character.isDigit` and `Character.getNumericValue` with explicit ASCII-range checks (`'0' <= character <= '9'`), ensuring strictly numeric input (as required for Luhn calculations) while avoiding unintended matches with Unicode digit variants (like superscript digits) that differ between Java and Python's string processing. 3) Correct exception handling for `isValid`, which catches `CheckDigitException` and returns `False` as required by the contract. 4) The `run` function acts as a clean entry point dispatching to the instantiated singleton object.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "eQUPa4fECbSrxdIPhJnuyQc",
+    "usage": {
+      "input_tokens": 5157,
+      "output_tokens": 2982,
+      "thinking_tokens": 2097,
+      "provider_usage": {
+        "promptTokenCount": 5157,
+        "candidatesTokenCount": 885,
+        "totalTokenCount": 8139,
+        "cachedContentTokenCount": 1969,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5157
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1969
+          }
+        ],
+        "thoughtsTokenCount": 2097,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 8.021
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"class CheckDigitException(Exception):\\n    pass\\n\\nclass LuhnCheckDigit:\\n    def __init__(self):\\n        self.modulus = 10\\n        self._position_weight = [2, 1]\\n\\n    @staticmethod\\n    def _is_blank_or_null(code):\\n        return code is None or not code.strip()\\n\\n    def _to_int(self, character, left_pos, right_pos):\\n        if '0' <= character <= '9':\\n            return ord(character) - ord('0')\\n        raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\n    def _to_check_digit(self, char_value):\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value = {char_value}\\\")\\n\\n    def _weighted_value(self, char_value, left_pos, right_pos):\\n        weight = self._position_weight[right_pos % 2]\\n        weighted_val = char_value * weight\\n        return weighted_val - 9 if weighted_val > 9 else weighted_val\\n\\n    def _calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        lth = len(code) + (0 if includes_check_digit else 1)\\n        for i, char in enumerate(code):\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_value = self._to_int(char, left_pos, right_pos)\\n            total += self._weighted_value(char_value, left_pos, right_pos)\\n        \\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self.modulus\\n\\n    def calculate(self, code):\\n        if self._is_blank_or_null(code):\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self._calculate_modulus(code, False)\\n        char_value = (self.modulus - modulus_result) % self.modulus\\n        return self._to_check_digit(char_value)\\n\\n    def is_valid(self, code):\\n        if self._is_blank_or_null(code):\\n            return False\\n        try:\\n            return self._calculate_modulus(code, True) == 0\\n        except CheckDigitException:\\n            return False\\n\\n_LUHN_INSTANCE = LuhnCheckDigit()\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        return _LUHN_INSTANCE.calculate(data)\\n    elif operation == \\\"isValid\\\":\\n        return _LUHN_INSTANCE.is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"This implementation mirrors the Java Apache Commons Validator `LuhnCheckDigit` and `ModulusCheckDigit` logic. Key features include: 1) A consolidated class structure that flattens the Java inheritance while preserving the functional behavior. 2) Replacement of `Character.isDigit` and `Character.getNumericValue` with explicit ASCII-range checks (`'0' <= character <= '9'`), ensuring strictly numeric input (as required for Luhn calculations) while avoiding unintended matches with Unicode digit variants (like superscript digits) that differ between Java and Python's string processing. 3) Correct exception handling for `isValid`, which catches `CheckDigitException` and returns `False` as required by the contract. 4) The `run` function acts as a clean entry point dispatching to the instantiated singleton object.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5157,
+      "candidatesTokenCount": 885,
+      "totalTokenCount": 8139,
+      "cachedContentTokenCount": 1969,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5157
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1969
+        }
+      ],
+      "thoughtsTokenCount": 2097,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "eQUPa4fECbSrxdIPhJnuyQc",
+    "usage": {
+      "input_tokens": 5157,
+      "output_tokens": 2982,
+      "thinking_tokens": 2097,
+      "provider_usage": {
+        "promptTokenCount": 5157,
+        "candidatesTokenCount": 885,
+        "totalTokenCount": 8139,
+        "cachedContentTokenCount": 1969,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5157
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1969
+          }
+        ],
+        "thoughtsTokenCount": 2097,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

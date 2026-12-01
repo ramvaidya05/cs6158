@@ -1,0 +1,82 @@
+{
+  "library": "validator",
+  "arm": "auto_guidance",
+  "generation_seconds": 189.762,
+  "calls": 4,
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": true,
+      "cumulative_model_tokens": 3551,
+      "usage": {
+        "input_tokens": 1278,
+        "output_tokens": 795,
+        "thinking_tokens": 116,
+        "provider_usage": {
+          "promptTokenCount": 1278,
+          "candidatesTokenCount": 679,
+          "totalTokenCount": 2073,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1278
+            }
+          ],
+          "thoughtsTokenCount": 116,
+          "serviceTier": "standard"
+        }
+      },
+      "visible": {
+        "cpython": {
+          "passed": 21,
+          "total": 30,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 21,
+          "total": 30,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "cumulative_model_tokens": 8934,
+      "usage": {
+        "input_tokens": 2967,
+        "output_tokens": 2416,
+        "thinking_tokens": 1685,
+        "provider_usage": {
+          "promptTokenCount": 2967,
+          "candidatesTokenCount": 731,
+          "totalTokenCount": 5383,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2967
+            }
+          ],
+          "thoughtsTokenCount": 1685,
+          "serviceTier": "standard"
+        }
+      },
+      "visible": {
+        "cpython": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        },
+        "graal": {
+          "passed": 28,
+          "total": 30,
+          "status": "completed"
+        }
+      }
+    }
+  ],
+  "development_validation_seconds": 10.195,
+  "accounted_usd": 0.0628875,
+  "usage_known": false,
+  "status": "generated"
+}

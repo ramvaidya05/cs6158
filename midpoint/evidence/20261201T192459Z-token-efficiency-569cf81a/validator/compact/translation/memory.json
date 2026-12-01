@@ -1,0 +1,51 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This implementation mirrors the Apache Commons Validator LuhnCheckDigit and ModulusCheckDigit hierarchy. It exposes a single `run` function as requested. It handles character validation via standard string methods (which align with Java's Character.isDigit behavior for basic digits), enforces the modulus logic (10 for Luhn), and correctly computes the weighted sum for Luhn's algorithm using the specific positional weighting logic. The `calculate` method maps specific Java-style CheckDigitExcepti",
+    "runtimes": {
+      "cpython": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  }
+]

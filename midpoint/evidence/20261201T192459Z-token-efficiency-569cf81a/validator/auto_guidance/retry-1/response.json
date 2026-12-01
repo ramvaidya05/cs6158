@@ -1,0 +1,81 @@
+{
+  "code": "import unicodedata\n\nclass CheckDigitException(Exception):\n    pass\n\ndef is_blank_or_null(code):\n    if code is None:\n        return True\n    return len(code.strip()) == 0\n\nclass ModulusCheckDigit:\n    def __init__(self, modulus=10):\n        self.modulus = modulus\n\n    def to_int(self, char, left_pos, right_pos):\n        # Mimicking Java's Character.getNumericValue logic which handles digit unicode characters\n        # Java's Character.isDigit() checks if the char is a digit, then getNumericValue converts it.\n        # This handles characters like '\uff11' (FULLWIDTH DIGIT ONE) correctly.\n        try:\n            val = unicodedata.numeric(char)\n            if val >= 0 and val <= 9:\n                return int(val)\n        except (ValueError, TypeError):\n            pass\n        raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{char}'\")\n\n    def to_check_digit(self, char_value):\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value = {char_value}\")\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        raise NotImplementedError()\n\n    def calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        lth = len(code) + (0 if includes_check_digit else 1)\n        for i, char in enumerate(code):\n            left_pos = i + 1\n            right_pos = lth - i\n            char_value = self.to_int(char, left_pos, right_pos)\n            total += self.weighted_value(char_value, left_pos, right_pos)\n        \n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self.modulus\n\n    def calculate(self, code):\n        if is_blank_or_null(code):\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self.calculate_modulus(code, False)\n        char_value = (self.modulus - modulus_result) % self.modulus\n        return self.to_check_digit(char_value)\n\n    def is_valid(self, code):\n        if is_blank_or_null(code):\n            return False\n        try:\n            modulus_result = self.calculate_modulus(code, True)\n            return modulus_result == 0\n        except CheckDigitException:\n            return False\n\nclass LuhnCheckDigit(ModulusCheckDigit):\n    POSITION_WEIGHT = [2, 1]\n\n    def __init__(self):\n        super().__init__(10)\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        # Logic: weight = POSITION_WEIGHT[right_pos % 2]\n        weight = self.POSITION_WEIGHT[right_pos % 2]\n        weighted_val = char_value * weight\n        return (weighted_val - 9) if weighted_val > 9 else weighted_val\n\n_luhn_instance = LuhnCheckDigit()\n\ndef run(operation, data):\n    if operation == 'calculate':\n        try:\n            return _luhn_instance.calculate(data)\n        except CheckDigitException as e:\n            raise ValueError(str(e))\n    elif operation == 'isValid':\n        return _luhn_instance.is_valid(data)\n    else:\n        raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This implementation mirrors the Apache Commons Validator LuhnCheckDigit by subclassing a ModulusCheckDigit base. Crucially, I replaced the simple digit check with `unicodedata.numeric()`, which correctly handles non-ASCII digit characters (like Fullwidth digits or Arabic-Indic digits) as `Character.getNumericValue()` does in Java. The modulus and weighted sum logic is kept consistent with Java's integer operations. The `run` function safely translates Java exceptions to standard Python ValueError or boolean results.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "fx8Pa7CKOLeM_PUPxNq_6AI",
+    "usage": {
+      "input_tokens": 3802,
+      "output_tokens": 1144,
+      "thinking_tokens": 112,
+      "provider_usage": {
+        "promptTokenCount": 3802,
+        "candidatesTokenCount": 1032,
+        "totalTokenCount": 4946,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3802
+          }
+        ],
+        "thoughtsTokenCount": 112,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 53.621
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import unicodedata\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef is_blank_or_null(code):\\n    if code is None:\\n        return True\\n    return len(code.strip()) == 0\\n\\nclass ModulusCheckDigit:\\n    def __init__(self, modulus=10):\\n        self.modulus = modulus\\n\\n    def to_int(self, char, left_pos, right_pos):\\n        # Mimicking Java's Character.getNumericValue logic which handles digit unicode characters\\n        # Java's Character.isDigit() checks if the char is a digit, then getNumericValue converts it.\\n        # This handles characters like '\\uFF11' (FULLWIDTH DIGIT ONE) correctly.\\n        try:\\n            val = unicodedata.numeric(char)\\n            if val >= 0 and val <= 9:\\n                return int(val)\\n        except (ValueError, TypeError):\\n            pass\\n        raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{char}'\\\")\\n\\n    def to_check_digit(self, char_value):\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value = {char_value}\\\")\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        raise NotImplementedError()\\n\\n    def calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        lth = len(code) + (0 if includes_check_digit else 1)\\n        for i, char in enumerate(code):\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_value = self.to_int(char, left_pos, right_pos)\\n            total += self.weighted_value(char_value, left_pos, right_pos)\\n        \\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self.modulus\\n\\n    def calculate(self, code):\\n        if is_blank_or_null(code):\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self.calculate_modulus(code, False)\\n        char_value = (self.modulus - modulus_result) % self.modulus\\n        return self.to_check_digit(char_value)\\n\\n    def is_valid(self, code):\\n        if is_blank_or_null(code):\\n            return False\\n        try:\\n            modulus_result = self.calculate_modulus(code, True)\\n            return modulus_result == 0\\n        except CheckDigitException:\\n            return False\\n\\nclass LuhnCheckDigit(ModulusCheckDigit):\\n    POSITION_WEIGHT = [2, 1]\\n\\n    def __init__(self):\\n        super().__init__(10)\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        # Logic: weight = POSITION_WEIGHT[right_pos % 2]\\n        weight = self.POSITION_WEIGHT[right_pos % 2]\\n        weighted_val = char_value * weight\\n        return (weighted_val - 9) if weighted_val > 9 else weighted_val\\n\\n_luhn_instance = LuhnCheckDigit()\\n\\ndef run(operation, data):\\n    if operation == 'calculate':\\n        try:\\n            return _luhn_instance.calculate(data)\\n        except CheckDigitException as e:\\n            raise ValueError(str(e))\\n    elif operation == 'isValid':\\n        return _luhn_instance.is_valid(data)\\n    else:\\n        raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"This implementation mirrors the Apache Commons Validator LuhnCheckDigit by subclassing a ModulusCheckDigit base. Crucially, I replaced the simple digit check with `unicodedata.numeric()`, which correctly handles non-ASCII digit characters (like Fullwidth digits or Arabic-Indic digits) as `Character.getNumericValue()` does in Java. The modulus and weighted sum logic is kept consistent with Java's integer operations. The `run` function safely translates Java exceptions to standard Python ValueError or boolean results.\"\n}",
+              "thoughtSignature": "EucECuQEAVjVB3uHev7hOFNKV/VAGNB79/hO7gaFQvvi4icU0SFkhHtpIL6v6c3H85Bx17lL2UxAhakkfjL9dDGfzFG22UHRoGBtzRXZ6qMwOr1UYFlB42hTmNhhUcgqkKHFPELQ8pqVc52NYWET6OnZ58AB8LwyaKLgHBw6DlC8hoEVbikS1esxluUZvEyYrgxi4108PqlZONw8ikcT/qD4Jv8MRId3/I2hxuwCP7EMVlh3rbfrioLBms76NQM6H/ecHpeWIijO7+DjWtLKrs6b+4ldcCL/Lm5srcVaUJerp+Zq9CIyZf+yM/im5wRxJqAguT2iieBT0Aq+ckruLyRPpqFit/dZmhjAeZEzsHJSN748VZTlm2foUpAKabEuOzw6e6JxQPCW1a+z9Ghu/SZOBNIwMa8KvNU15jB2+I+izz9TGcjhCB17muS2qIqXudkrOgViOgKPViEJ0kda5fuophvy5qir7tBrJtrycmNAjhw+Ok0m+ntTDOE3/+OesDYb3rhlSgeguDbJt+n2rEPGQdDzbrucWGf/F+yptNIdduR5vaEYq0ReR6rBVW90ilwIQ7xoPy82m/WZqIHMjimcF/Zm88ksqoEfkuPA3D5x+zxCa00PaSTBNH3KTJJ/3mOYDjhjFhStuOnxUofjpcYXXtG4w7b/dbqCISSWGzIW8yaQwh865OXNZCKn/PnywEmMhRqBnWn5E372shDx9wF6YDcMctXtQC8yPn3atGpHDXRz4Bc7Bgw8Uq2kJ16+jjoqqDfH9u1x3pOvBSVwKWhgit+whpsNGK7CdK7/Zso8MrXJof01IIga"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 3802,
+      "candidatesTokenCount": 1032,
+      "totalTokenCount": 4946,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3802
+        }
+      ],
+      "thoughtsTokenCount": 112,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "fx8Pa7CKOLeM_PUPxNq_6AI",
+    "usage": {
+      "input_tokens": 3802,
+      "output_tokens": 1144,
+      "thinking_tokens": 112,
+      "provider_usage": {
+        "promptTokenCount": 3802,
+        "candidatesTokenCount": 1032,
+        "totalTokenCount": 4946,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3802
+          }
+        ],
+        "thoughtsTokenCount": 112,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

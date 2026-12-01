@@ -1,0 +1,37 @@
+{
+  "limit_usd": 0.65,
+  "accounted_usd": 0.217003125,
+  "input_usd_per_million": 0.75,
+  "output_usd_per_million": 3.75,
+  "policy": "UTF-8 request bytes + 4096 overhead as conservative input-token allowance; 1.25x input rate reserves cache-write premium; unknown charges retain full reservation. Estimate at supplied prices, not a provider billing guarantee.",
+  "calls": [
+    {
+      "reserved_usd": 0.08119125,
+      "accounted_usd": 0.02023875,
+      "usage_known": true,
+      "usage": {
+        "input_tokens": 19932,
+        "output_tokens": 414,
+        "thinking_tokens": 112,
+        "provider_usage": {
+          "promptTokenCount": 19932,
+          "candidatesTokenCount": 302,
+          "totalTokenCount": 20346,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 19932
+            }
+          ],
+          "thoughtsTokenCount": 112,
+          "serviceTier": "standard"
+        }
+      }
+    },
+    {
+      "reserved_usd": 0.196764375,
+      "accounted_usd": 0.196764375,
+      "usage_known": false
+    }
+  ]
+}

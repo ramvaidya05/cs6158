@@ -1,0 +1,54 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 110,
+    "passed": 110,
+    "failures": [],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 110,
+    "passed": 108,
+    "failures": [
+      {
+        "case_id": "codec-v2-holdout-102",
+        "expected": {
+          "id": "codec-v2-holdout-102",
+          "status": "ok",
+          "value": [
+            75
+          ]
+        },
+        "actual": {
+          "id": "codec-v2-holdout-102",
+          "status": "exception",
+          "type": "DecoderException"
+        }
+      },
+      {
+        "case_id": "codec-v2-holdout-103",
+        "expected": {
+          "id": "codec-v2-holdout-103",
+          "status": "ok",
+          "value": [
+            108
+          ]
+        },
+        "actual": {
+          "id": "codec-v2-holdout-103",
+          "status": "exception",
+          "type": "DecoderException"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 110,
+    "passed": 110,
+    "failures": [],
+    "detail": ""
+  }
+}

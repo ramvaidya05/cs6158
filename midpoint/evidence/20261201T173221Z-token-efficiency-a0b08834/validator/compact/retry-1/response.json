@@ -1,0 +1,81 @@
+{
+  "code": "class CheckDigitException(Exception):\n    pass\n\nclass ModulusCheckDigit:\n    def __init__(self, modulus=10):\n        self.modulus = modulus\n\n    def _is_blank_or_null(self, code):\n        return code is None or len(code.strip()) == 0\n\n    def _to_int(self, char, left_pos, right_pos):\n        if '0' <= char <= '9':\n            return ord(char) - ord('0')\n        raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{char}'\")\n\n    def _to_check_digit(self, char_value):\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        raise NotImplementedError\n\n    def calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        length = len(code)\n        for i in range(length):\n            lth = length + (0 if includes_check_digit else 1)\n            left_pos = i + 1\n            right_pos = lth - i\n            char_value = self._to_int(code[i], left_pos, right_pos)\n            total += self.weighted_value(char_value, left_pos, right_pos)\n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self.modulus\n\n    def calculate(self, code):\n        if self._is_blank_or_null(code):\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self.calculate_modulus(code, False)\n        char_value = (self.modulus - modulus_result) % self.modulus\n        return self._to_check_digit(char_value)\n\n    def is_valid(self, code):\n        if self._is_blank_or_null(code):\n            return False\n        try:\n            modulus_result = self.calculate_modulus(code, True)\n            return modulus_result == 0\n        except CheckDigitException:\n            return False\n\nclass LuhnCheckDigit(ModulusCheckDigit):\n    POSITION_WEIGHT = [2, 1]\n\n    def __init__(self):\n        super().__init__(modulus=10)\n\n    def weighted_value(self, char_value, left_pos, right_pos):\n        weight = self.POSITION_WEIGHT[right_pos % 2]\n        weighted_val = char_value * weight\n        return weighted_val - 9 if weighted_val > 9 else weighted_val\n\n_luhn_instance = LuhnCheckDigit()\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        return _luhn_instance.calculate(data)\n    if operation == \"isValid\":\n        return _luhn_instance.is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "The primary issue was the `Character.isDigit` equivalent in Python. Python's `str.isdigit()` is unicode-aware and returns true for many non-ASCII digits (like superscript '2'), which Java's `Character.isDigit()` also handles but Apache Commons `toInt` expects only specific ASCII digits (Java's `Character.getNumericValue` behavior in this context is strict). To fix the regressions, I replaced `str.isdigit()` with an explicit ASCII check (`'0' <= char <= '9'`). This ensures the logic matches Java's strict expectations where non-ASCII characters trigger exceptions (for `calculate`) or false (for `isValid`) rather than being incorrectly processed as numbers.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "vwQPa9XZK_rhytMPie_1qQM",
+    "usage": {
+      "input_tokens": 2574,
+      "output_tokens": 1034,
+      "thinking_tokens": 94,
+      "provider_usage": {
+        "promptTokenCount": 2574,
+        "candidatesTokenCount": 940,
+        "totalTokenCount": 3608,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2574
+          }
+        ],
+        "thoughtsTokenCount": 94,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 5.93
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"class CheckDigitException(Exception):\\n    pass\\n\\nclass ModulusCheckDigit:\\n    def __init__(self, modulus=10):\\n        self.modulus = modulus\\n\\n    def _is_blank_or_null(self, code):\\n        return code is None or len(code.strip()) == 0\\n\\n    def _to_int(self, char, left_pos, right_pos):\\n        if '0' <= char <= '9':\\n            return ord(char) - ord('0')\\n        raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{char}'\\\")\\n\\n    def _to_check_digit(self, char_value):\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        raise NotImplementedError\\n\\n    def calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        length = len(code)\\n        for i in range(length):\\n            lth = length + (0 if includes_check_digit else 1)\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_value = self._to_int(code[i], left_pos, right_pos)\\n            total += self.weighted_value(char_value, left_pos, right_pos)\\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self.modulus\\n\\n    def calculate(self, code):\\n        if self._is_blank_or_null(code):\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self.calculate_modulus(code, False)\\n        char_value = (self.modulus - modulus_result) % self.modulus\\n        return self._to_check_digit(char_value)\\n\\n    def is_valid(self, code):\\n        if self._is_blank_or_null(code):\\n            return False\\n        try:\\n            modulus_result = self.calculate_modulus(code, True)\\n            return modulus_result == 0\\n        except CheckDigitException:\\n            return False\\n\\nclass LuhnCheckDigit(ModulusCheckDigit):\\n    POSITION_WEIGHT = [2, 1]\\n\\n    def __init__(self):\\n        super().__init__(modulus=10)\\n\\n    def weighted_value(self, char_value, left_pos, right_pos):\\n        weight = self.POSITION_WEIGHT[right_pos % 2]\\n        weighted_val = char_value * weight\\n        return weighted_val - 9 if weighted_val > 9 else weighted_val\\n\\n_luhn_instance = LuhnCheckDigit()\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        return _luhn_instance.calculate(data)\\n    if operation == \\\"isValid\\\":\\n        return _luhn_instance.is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"The primary issue was the `Character.isDigit` equivalent in Python. Python's `str.isdigit()` is unicode-aware and returns true for many non-ASCII digits (like superscript '2'), which Java's `Character.isDigit()` also handles but Apache Commons `toInt` expects only specific ASCII digits (Java's `Character.getNumericValue` behavior in this context is strict). To fix the regressions, I replaced `str.isdigit()` with an explicit ASCII check (`'0' <= char <= '9'`). This ensures the logic matches Java's strict expectations where non-ASCII characters trigger exceptions (for `calculate`) or false (for `isValid`) rather than being incorrectly processed as numbers.\"\n}",
+              "thoughtSignature": "EuUECuIEAVjVB3s6rOWpU11s4FF+ZJfYaBtto6uuQV3bhw0ywCsPL9wr5pShlUHzuAHTW2zodlzRDERTsfHUnNA7My7aEg8wEYJeM/VxYwk87J2RSPm7N2bswEaHxn97emkp+25w+7YzXVkqXETd9dOrRft4mkqNlcAjLEYu/xJSjxT9vV/O9O/Kd0W16X9NTojNOIedsg4VuKYRP3lXK3mteMrJl+FdJ/DSOP6zmXHVnZ7ZemX0ZPPobm2UDaCQP3Q5+/AdaeBRRtsrr343q02Sj7CxiGnfzY/RyXethIGXOhnk3Csa1vI3dBVTg9Hv4RII4qj2aTB7vW9vrl7qFWFTibz3mtyot2Co8S+KE1wajJFXBHKwm+sI6cH3En9DmIVHSuvKcBz5EU7Ag2lmDgSTzLWHVDlUkgKmv9QRQqTAAJEEOqpuey8b6sEuGLZx5dabCe24wozJ0kcPgBklgThNAuVoG8wQZzdDu5kTPs44XgbMw4lQvgZu+zpOtfguvvGNQOLLBzzOH7fOhaRyy6Pw61ndEB7MFm/UwKDXmNefL0YhhG+1QCT2CsTpe8dppaW3yVZC3OtoERVLZwkhFyaZMWbu+VZbL6SxgFoPtkdIy7Epog0nqgzsaXnwsHoDj6ukaEQyvxiqxbMAYPoRdPnm4tcCN+KsG44QZXljeUVYHa/1ba/4AqQse+o/9LfaIaw13hXl6CJEKhRFlXSPwiBWdYNz0sny+U6OSVPeq1cj+tL9CYXYreGa0zopAcZSvXsjXDQQ9YTRw4LNG50o19LdSYot4TWTPIZADIpuBKxoedGDLLqi+w=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2574,
+      "candidatesTokenCount": 940,
+      "totalTokenCount": 3608,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2574
+        }
+      ],
+      "thoughtsTokenCount": 94,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "vwQPa9XZK_rhytMPie_1qQM",
+    "usage": {
+      "input_tokens": 2574,
+      "output_tokens": 1034,
+      "thinking_tokens": 94,
+      "provider_usage": {
+        "promptTokenCount": 2574,
+        "candidatesTokenCount": 940,
+        "totalTokenCount": 3608,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2574
+          }
+        ],
+        "thoughtsTokenCount": 94,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

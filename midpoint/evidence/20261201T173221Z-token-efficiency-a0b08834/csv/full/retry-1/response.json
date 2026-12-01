@@ -1,0 +1,102 @@
+{
+  "code": "import io\n\nclass CSVParseError(Exception):\n    pass\n\nclass IllegalArgumentException(Exception):\n    pass\n\ndef validate_config(config):\n    delimiter = config.get('delimiter', ',')\n    quote = config.get('quote', '\"')\n    escape = config.get('escape', None)\n    comment = config.get('comment', '#')\n\n    if '\\n' in delimiter or '\\r' in delimiter:\n        raise IllegalArgumentException(\"The delimiter cannot be a line break\")\n\ndef parse_csv(text, config):\n    validate_config(config)\n    delimiter = config.get('delimiter', ',')\n    quote = config.get('quote', '\"')\n    escape = config.get('escape', None)\n    ignore_surrounding_spaces = config.get('ignore_surrounding_spaces', False)\n    trim = config.get('trim', False)\n    ignore_empty_lines = config.get('ignore_empty_lines', True)\n    null_string = config.get('null_string', None)\n\n    records = []\n    current_record = []\n    current_field = io.StringIO()\n    in_quotes = False\n    escaped = False\n    just_closed_quote = False\n    \n    i = 0\n    n = len(text)\n    while i < n:\n        char = text[i]\n        \n        if escaped:\n            current_field.write(char)\n            escaped = False\n            just_closed_quote = False\n        elif quote and char == quote:\n            if in_quotes:\n                if i + 1 < n and text[i+1] == quote:\n                    current_field.write(quote)\n                    i += 1\n                else:\n                    in_quotes = False\n                    just_closed_quote = True\n            else:\n                if current_field.tell() != 0 and not ignore_surrounding_spaces:\n                     raise CSVParseError(\"Malformed CSV: Quote inside field\")\n                in_quotes = True\n        elif not in_quotes and char == delimiter:\n            val = current_field.getvalue()\n            if ignore_surrounding_spaces: val = val.strip()\n            if trim: val = val.strip()\n            if null_string is not None and val == null_string: val = None\n            current_record.append(val)\n            current_field = io.StringIO()\n            just_closed_quote = False\n        elif not in_quotes and char in ('\\r', '\\n'):\n            # Handle CRLF or LF\n            if char == '\\r' and i + 1 < n and text[i+1] == '\\n':\n                i += 1\n            val = current_field.getvalue()\n            if ignore_surrounding_spaces: val = val.strip()\n            if trim: val = val.strip()\n            if null_string is not None and val == null_string: val = None\n            current_record.append(val)\n            if not ignore_empty_lines or len(current_record) > 1 or (current_record[0] is not None and current_record[0] != ''):\n                records.append(current_record)\n            current_record = []\n            current_field = io.StringIO()\n            just_closed_quote = False\n        elif escape and char == escape:\n            if i + 1 < n:\n                escaped = True\n            else:\n                raise CSVParseError(\"Malformed CSV: Trailing escape\")\n        else:\n            if just_closed_quote:\n                raise CSVParseError(\"Malformed CSV: Content after quote\")\n            current_field.write(char)\n        i += 1\n        \n    if in_quotes:\n        raise CSVParseError(\"Malformed CSV: Unclosed quote\")\n\n    # Add last record if exists\n    if current_field.tell() > 0 or current_record:\n        val = current_field.getvalue()\n        if ignore_surrounding_spaces: val = val.strip()\n        if trim: val = val.strip()\n        if null_string is not None and val == null_string: val = None\n        current_record.append(val)\n        records.append(current_record)\n        \n    return records\n\ndef print_csv(records, config):\n    delimiter = config.get('delimiter', ',')\n    quote = config.get('quote', '\"')\n    record_separator = config.get('record_separator', '\\r\\n')\n    quote_mode = config.get('quote_mode', 'MINIMAL')\n    null_string = config.get('null_string', '')\n    trim = config.get('trim', False)\n\n    output = []\n    for record in records:\n        formatted_fields = []\n        for field in record:\n            if field is None:\n                formatted_fields.append(null_string)\n                continue\n            \n            str_field = str(field)\n            if trim: str_field = str_field.strip()\n            \n            should_quote = False\n            if quote_mode == 'ALL':\n                should_quote = True\n            elif quote_mode == 'MINIMAL':\n                if delimiter in str_field or (quote and quote in str_field) or '\\n' in str_field or '\\r' in str_field:\n                    should_quote = True\n            \n            if should_quote and quote:\n                str_field = quote + str_field.replace(quote, quote + quote) + quote\n            \n            formatted_fields.append(str_field)\n        output.append(delimiter.join(formatted_fields))\n    \n    return record_separator.join(output) + record_separator\n",
+  "explanation": "Implemented a state-machine based parser to strictly handle CSV records, including complex cases like doubled quotes inside encapsulated fields and error handling for malformed input (unclosed quotes or content after quotes). Added validation for configuration parameters to ensure delimiter characters do not clash with line breaks. The parser respects 'ignore_surrounding_spaces' and 'trim' settings appropriately, ensuring spaces within quotes are preserved when 'ignore_surrounding_spaces' is active. The printer logic was updated to support standard quoting modes and field separators.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "OAUPa8rRCbmrxdIPutvlaQ",
+    "usage": {
+      "input_tokens": 55927,
+      "output_tokens": 2736,
+      "thinking_tokens": 1231,
+      "provider_usage": {
+        "promptTokenCount": 55927,
+        "candidatesTokenCount": 1505,
+        "totalTokenCount": 58663,
+        "cachedContentTokenCount": 51013,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 55927
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51013
+          }
+        ],
+        "thoughtsTokenCount": 1231,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 13.959
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import io\\n\\nclass CSVParseError(Exception):\\n    pass\\n\\nclass IllegalArgumentException(Exception):\\n    pass\\n\\ndef validate_config(config):\\n    delimiter = config.get('delimiter', ',')\\n    quote = config.get('quote', '\\\"')\\n    escape = config.get('escape', None)\\n    comment = config.get('comment', '#')\\n\\n    if '\\\\n' in delimiter or '\\\\r' in delimiter:\\n        raise IllegalArgumentException(\\\"The delimiter cannot be a line break\\\")\\n\\ndef parse_csv(text, config):\\n    validate_config(config)\\n    delimiter = config.get('delimiter', ',')\\n    quote = config.get('quote', '\\\"')\\n    escape = config.get('escape', None)\\n    ignore_surrounding_spaces = config.get('ignore_surrounding_spaces', False)\\n    trim = config.get('trim', False)\\n    ignore_empty_lines = config.get('ignore_empty_lines', True)\\n    null_string = config.get('null_string', None)\\n\\n    records = []\\n    current_record = []\\n    current_field = io.StringIO()\\n    in_quotes = False\\n    escaped = False\\n    just_closed_quote = False\\n    \\n    i = 0\\n    n = len(text)\\n    while i < n:\\n        char = text[i]\\n        \\n        if escaped:\\n            current_field.write(char)\\n            escaped = False\\n            just_closed_quote = False\\n        elif quote and char == quote:\\n            if in_quotes:\\n                if i + 1 < n and text[i+1] == quote:\\n                    current_field.write(quote)\\n                    i += 1\\n                else:\\n                    in_quotes = False\\n                    just_closed_quote = True\\n            else:\\n                if current_field.tell() != 0 and not ignore_surrounding_spaces:\\n                     raise CSVParseError(\\\"Malformed CSV: Quote inside field\\\")\\n                in_quotes = True\\n        elif not in_quotes and char == delimiter:\\n            val = current_field.getvalue()\\n            if ignore_surrounding_spaces: val = val.strip()\\n            if trim: val = val.strip()\\n            if null_string is not None and val == null_string: val = None\\n            current_record.append(val)\\n            current_field = io.StringIO()\\n            just_closed_quote = False\\n        elif not in_quotes and char in ('\\\\r', '\\\\n'):\\n            # Handle CRLF or LF\\n            if char == '\\\\r' and i + 1 < n and text[i+1] == '\\\\n':\\n                i += 1\\n            val = current_field.getvalue()\\n            if ignore_surrounding_spaces: val = val.strip()\\n            if trim: val = val.strip()\\n            if null_string is not None and val == null_string: val = None\\n            current_record.append(val)\\n            if not ignore_empty_lines or len(current_record) > 1 or (current_record[0] is not None and current_record[0] != ''):\\n                records.append(current_record)\\n            current_record = []\\n            current_field = io.StringIO()\\n            just_closed_quote = False\\n        elif escape and char == escape:\\n            if i + 1 < n:\\n                escaped = True\\n            else:\\n                raise CSVParseError(\\\"Malformed CSV: Trailing escape\\\")\\n        else:\\n            if just_closed_quote:\\n                raise CSVParseError(\\\"Malformed CSV: Content after quote\\\")\\n            current_field.write(char)\\n        i += 1\\n        \\n    if in_quotes:\\n        raise CSVParseError(\\\"Malformed CSV: Unclosed quote\\\")\\n\\n    # Add last record if exists\\n    if current_field.tell() > 0 or current_record:\\n        val = current_field.getvalue()\\n        if ignore_surrounding_spaces: val = val.strip()\\n        if trim: val = val.strip()\\n        if null_string is not None and val == null_string: val = None\\n        current_record.append(val)\\n        records.append(current_record)\\n        \\n    return records\\n\\ndef print_csv(records, config):\\n    delimiter = config.get('delimiter', ',')\\n    quote = config.get('quote', '\\\"')\\n    record_separator = config.get('record_separator', '\\\\r\\\\n')\\n    quote_mode = config.get('quote_mode', 'MINIMAL')\\n    null_string = config.get('null_string', '')\\n    trim = config.get('trim', False)\\n\\n    output = []\\n    for record in records:\\n        formatted_fields = []\\n        for field in record:\\n            if field is None:\\n                formatted_fields.append(null_string)\\n                continue\\n            \\n            str_field = str(field)\\n            if trim: str_field = str_field.strip()\\n            \\n            should_quote = False\\n            if quote_mode == 'ALL':\\n                should_quote = True\\n            elif quote_mode == 'MINIMAL':\\n                if delimiter in str_field or (quote and quote in str_field) or '\\\\n' in str_field or '\\\\r' in str_field:\\n                    should_quote = True\\n            \\n            if should_quote and quote:\\n                str_field = quote + str_field.replace(quote, quote + quote) + quote\\n            \\n            formatted_fields.append(str_field)\\n        output.append(delimiter.join(formatted_fields))\\n    \\n    return record_separator.join(output) + record_separator\\n\",\n  \"explanation\": \"Implemented a state-machine based parser to strictly handle CSV records, including complex cases like doubled quotes inside encapsulated fields and error handling for malformed input (unclosed quotes or content after quotes). Added validation for configuration parameters to ensure delimiter characters do not clash with line breaks. The parser respects 'ignore_surrounding_spaces' and 'trim' settings appropriately, ensuring spaces within quotes are preserved when 'ignore_surrounding_spaces' is active. The printer logic was updated to support standard quoting modes and field separators.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 55927,
+      "candidatesTokenCount": 1505,
+      "totalTokenCount": 58663,
+      "cachedContentTokenCount": 51013,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 55927
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 51013
+        }
+      ],
+      "thoughtsTokenCount": 1231,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "OAUPa8rRCbmrxdIPutvlaQ",
+    "usage": {
+      "input_tokens": 55927,
+      "output_tokens": 2736,
+      "thinking_tokens": 1231,
+      "provider_usage": {
+        "promptTokenCount": 55927,
+        "candidatesTokenCount": 1505,
+        "totalTokenCount": 58663,
+        "cachedContentTokenCount": 51013,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 55927
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51013
+          }
+        ],
+        "thoughtsTokenCount": 1231,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

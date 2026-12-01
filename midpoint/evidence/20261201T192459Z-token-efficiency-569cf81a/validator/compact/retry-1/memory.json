@@ -1,0 +1,100 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This implementation mirrors the Apache Commons Validator LuhnCheckDigit and ModulusCheckDigit hierarchy. It exposes a single `run` function as requested. It handles character validation via standard string methods (which align with Java's Character.isDigit behavior for basic digits), enforces the modulus logic (10 for Luhn), and correctly computes the weighted sum for Luhn's algorithm using the specific positional weighting logic. The `calculate` method maps specific Java-style CheckDigitExcepti",
+    "runtimes": {
+      "cpython": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": true,
+    "model_summary": "This translation ensures strict compliance with Apache Commons Validator by mirroring the exact mathematical behavior of the Luhn algorithm. The critical fix involves the handling of Java Character/String semantics; Java's `Character.isDigit` is more nuanced than Python's `str.isdigit` (which in Python sometimes includes superscripts like \u00b2). By using `unicodedata.category` to specifically target 'Nd' (Decimal Digit), we ensure compatibility with the Java implementation's `Character.isDigit` log",
+    "runtimes": {
+      "cpython": {
+        "passed": 114,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-28",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\ud835\udfd92"
+          },
+          "expected": {
+            "id": "validator-visible-28",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-28",
+            "status": "ok",
+            "value": "5"
+          }
+        }
+      },
+      "graal": {
+        "passed": 114,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-28",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\ud835\udfd92"
+          },
+          "expected": {
+            "id": "validator-visible-28",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-28",
+            "status": "ok",
+            "value": "5"
+          }
+        }
+      }
+    }
+  }
+]

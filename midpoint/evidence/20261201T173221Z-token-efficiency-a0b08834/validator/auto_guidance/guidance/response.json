@@ -1,0 +1,81 @@
+{
+  "code": "1. Character.getNumericValue vs int(); 2. charAt behavior (UTF-16 surrogate pairs); 3. Integer overflow/division; 4. Modulo operator behavior (%); 5. GenericValidator.isBlankOrNull equivalence; 6. Exception hierarchy handling",
+  "explanation": "1. Character.getNumericValue handles non-ASCII digits differently than int() or ord(); 2. Python strings are Unicode, but Java char is UTF-16; string iteration must ensure surrogate pairs don't break indexing; 3. Java int is fixed-width (32-bit), while Python handles arbitrary precision integers automatically; 4. Java's % operator can return negative results on negative dividends, unlike Python's modular arithmetic consistency; 5. Java's trim().length() == 0 check needs a custom Python equivalent to handle whitespace and nulls correctly; 6. Python lacks the checked exception mechanism; explicit error handling is needed for CheckDigitException equivalence.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "5gQPa6WLLeeg5NoPs5mj2Q8",
+    "usage": {
+      "input_tokens": 1114,
+      "output_tokens": 359,
+      "thinking_tokens": 148,
+      "provider_usage": {
+        "promptTokenCount": 1114,
+        "candidatesTokenCount": 211,
+        "totalTokenCount": 1473,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1114
+          }
+        ],
+        "thoughtsTokenCount": 148,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 1.941
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"code\": \"1. Character.getNumericValue vs int(); 2. charAt behavior (UTF-16 surrogate pairs); 3. Integer overflow/division; 4. Modulo operator behavior (%); 5. GenericValidator.isBlankOrNull equivalence; 6. Exception hierarchy handling\", \"explanation\": \"1. Character.getNumericValue handles non-ASCII digits differently than int() or ord(); 2. Python strings are Unicode, but Java char is UTF-16; string iteration must ensure surrogate pairs don't break indexing; 3. Java int is fixed-width (32-bit), while Python handles arbitrary precision integers automatically; 4. Java's % operator can return negative results on negative dividends, unlike Python's modular arithmetic consistency; 5. Java's trim().length() == 0 check needs a custom Python equivalent to handle whitespace and nulls correctly; 6. Python lacks the checked exception mechanism; explicit error handling is needed for CheckDigitException equivalence.\"}",
+              "thoughtSignature": "EtgFCtUFAVjVB3tNBUtArl8SrA1YwSt63Kbht/WJcEPtC6UuDM/h7XdOV3ZyPGDobWrikk7BDjKgt6sSa+ZZyhliCHjr/1O8y07bnHnsTv7yWNc29c4woR96ctzQrIRitQaxX8LwRsZ5daZqyCxilrMz6frNCEQ1sk81VeGigx5x1lAG3TR0YrBV4/lQt7+Y+ZMX1BAGj1VGxQFOrCEMTcEdlGXlaKpwjIK0z7ZZXw5gR1B6Ey5SChDmEr09C0f4Dhyiq+XQA456h8a4xXGRxKEGNVoNdwBEVuV8UY2ux8yz0+EPMh8eOHQotZ97q+zGCbijSkPz2ogHJ478S8ZPz7hkFMr3R1J4ttg1hmjH4qHa1wJlSvdG2L9sMXGgnjchPOn+ZYssTkq+jmZpzgChqg2SaLihFon8MP+tGBsOP9CwbmjfD1U4KJ3gWOZrkFG2Td5+643hru1YcvN8AF1wC7e3XWWd4/WK6EgNPnfvqNnjdsWQAlgqM3gKMLpFML1DDvzisTaRypj9W6AdNeHpAgvb635enKHIzvgaxsBntXOm6LzWJ44zcHfEdr/0W48Zs+M2oIK2+jF6LdiNWHnzBsHoMYs2dxtg9DAQPAl9aapeqQGYduFUurnJTz4CiZw/lhEZAtCRy9UmoC+xpa+t40DpAc0PC9FbKHgFr2T2v38SgFCWNyC7gXh7t3/eTE+4H6IJJ551IoGkssQz4Sh/X54H0mFWJly0aMPGC0yTkNQpUk+Svq1zeUqNV0XPTY5xM7oaFI9wBs8J28n9qhow/br491GJ8xIeaU1yNdrid9Y1rRrKITTw1yEiIwVPKQk4q/wha4fzMMQeUAfwxJVP+heNug/1MJgp7pBV/CeUQaZCb7a2qad6Gf08KmSSSFLBQrLmb210Pb6bc1GbF8WHAeH5omDH4N28y9Wmp9f9VGCILOQNAxV2Mbbgt3m/MTrs5zMV6peOIeYwHwc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1114,
+      "candidatesTokenCount": 211,
+      "totalTokenCount": 1473,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 1114
+        }
+      ],
+      "thoughtsTokenCount": 148,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "5gQPa6WLLeeg5NoPs5mj2Q8",
+    "usage": {
+      "input_tokens": 1114,
+      "output_tokens": 359,
+      "thinking_tokens": 148,
+      "provider_usage": {
+        "promptTokenCount": 1114,
+        "candidatesTokenCount": 211,
+        "totalTokenCount": 1473,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1114
+          }
+        ],
+        "thoughtsTokenCount": 148,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

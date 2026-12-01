@@ -1,0 +1,590 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 66,
+    "passed": 62,
+    "failures": [
+      {
+        "case_id": "upstream-csv-000",
+        "expected": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              ",",
+              ","
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "/,",
+              "/,"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-001",
+        "expected": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " , ",
+              " ,"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " /, ",
+              " /,"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-031",
+        "expected": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a!,b!,c",
+              "xyz"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-033",
+        "expected": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c?d",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a?,b?,c?d",
+              "xyz"
+            ]
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 66,
+    "passed": 62,
+    "failures": [
+      {
+        "case_id": "upstream-csv-000",
+        "expected": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              ",",
+              ","
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "/,",
+              "/,"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-001",
+        "expected": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " , ",
+              " ,"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " /, ",
+              " /,"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-031",
+        "expected": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a!,b!,c",
+              "xyz"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-033",
+        "expected": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c?d",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a?,b?,c?d",
+              "xyz"
+            ]
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 66,
+    "passed": 62,
+    "failures": [
+      {
+        "case_id": "upstream-csv-000",
+        "expected": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              ",",
+              ","
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-000",
+          "status": "ok",
+          "value": [
+            [
+              "one",
+              "two",
+              "three"
+            ],
+            [
+              "",
+              ""
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "'",
+              "'"
+            ],
+            [
+              "/,",
+              "/,"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "/",
+              "/"
+            ],
+            [
+              "   8   ",
+              "   \"quoted \"\" /\" / string\"   "
+            ],
+            [
+              "9",
+              "   \n   "
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-001",
+        "expected": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " , ",
+              " ,"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-001",
+          "status": "ok",
+          "value": [
+            [
+              " ",
+              " ",
+              " "
+            ],
+            [
+              " \t ",
+              "  ",
+              " "
+            ],
+            [
+              " / ",
+              " /, ",
+              " /,"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-031",
+        "expected": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-031",
+          "status": "ok",
+          "value": [
+            [
+              "a!,b!,c",
+              "xyz"
+            ]
+          ]
+        }
+      },
+      {
+        "case_id": "upstream-csv-033",
+        "expected": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a,b,c?d",
+              "xyz"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "upstream-csv-033",
+          "status": "ok",
+          "value": [
+            [
+              "a?,b?,c?d",
+              "xyz"
+            ]
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

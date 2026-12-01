@@ -1,0 +1,51 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "The implementation translates the Java hierarchy by creating a base class 'ModulusCheckDigit' and a concrete 'LuhnCheckDigit'. Java's 'CheckDigitException' is mapped to a custom Python exception class. 'GenericValidator.isBlankOrNull' is implemented as a helper function. The 'weighted_value' logic uses Python's standard modulo and arithmetic operators which handle the integer math identical to Java for these ranges. The 'run' function acts as the interface, mapping the 'calculate' operation to t",
+    "runtimes": {
+      "cpython": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 101,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          "expected": {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          "actual": {
+            "id": "validator-visible-22",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  }
+]

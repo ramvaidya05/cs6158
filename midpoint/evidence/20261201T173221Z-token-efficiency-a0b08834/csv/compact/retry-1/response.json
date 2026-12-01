@@ -1,0 +1,102 @@
+{
+  "code": "import io\n\nclass CSVParseError(Exception):\n    pass\n\nclass IllegalArgumentException(Exception):\n    pass\n\nclass CSVParser:\n    def __init__(self, text, config):\n        self.text = text\n        self.delimiter = config.get('delimiter', ',')\n        self.quote = config.get('quote', '\"')\n        self.escape = config.get('escape', None)\n        self.ignore_empty_lines = config.get('ignore_empty_lines', False)\n        self.ignore_surrounding_spaces = config.get('ignore_surrounding_spaces', False)\n        self.trim = config.get('trim', False)\n        self.null_string = config.get('null_string', None)\n        self.records = []\n        self._parse()\n\n    def _parse(self):\n        lines = self._split_lines(self.text)\n        for line in lines:\n            if self.ignore_empty_lines and not line.strip():\n                continue\n            \n            if not line.strip() and not self.ignore_empty_lines:\n                self.records.append([])\n                continue\n\n            parts = self._split_fields(line)\n            processed = []\n            for part in parts:\n                if self.ignore_surrounding_spaces or self.trim:\n                    part = part.strip()\n                if self.null_string is not None and part == self.null_string:\n                    processed.append(None)\n                else:\n                    processed.append(part)\n            self.records.append(processed)\n\n    def _split_lines(self, text):\n        return text.replace('\\r\\n', '\\n').replace('\\r', '\\n').split('\\n')\n\n    def _split_fields(self, line):\n        result = []\n        current = []\n        in_quotes = False\n        i = 0\n        while i < len(line):\n            char = line[i]\n            if self.quote and char == self.quote:\n                in_quotes = not in_quotes\n            elif self.escape and char == self.escape and i + 1 < len(line):\n                current.append(line[i + 1])\n                i += 1\n            elif not in_quotes and line.startswith(self.delimiter, i):\n                result.append(\"\".join(current))\n                current = []\n                i += len(self.delimiter) - 1\n            else:\n                current.append(char)\n            i += 1\n        result.append(\"\".join(current))\n        return result\n\ndef parse_csv(text, config):\n    try:\n        parser = CSVParser(text, config)\n        return parser.records\n    except Exception as e:\n        raise CSVParseError(str(e))\n\ndef print_csv(records, config):\n    delimiter = config.get('delimiter', ',')\n    quote = config.get('quote', '\"')\n    escape = config.get('escape', None)\n    null_string = config.get('null_string', '')\n    record_separator = config.get('record_separator', '\\r\\n')\n    \n    output = []\n    for record in records:\n        row = []\n        for field in record:\n            if field is None:\n                row.append(null_string)\n            else:\n                val = str(field)\n                if delimiter in val or quote in val:\n                    val = f\"{quote}{val.replace(quote, escape + quote if escape else quote + quote)}{quote}\"\n                row.append(val)\n        output.append(delimiter.join(row))\n    \n    return record_separator.join(output) + record_separator",
+  "explanation": "This implementation replaces the high-level 'csv' module with a custom parser capable of handling the granular logic required by Commons CSV. It processes the input text line-by-line (normalizing line endings), handles quoted/escaped fields using a state-machine approach, and applies specific configurations like null strings and whitespace trimming. The printer performs inverse formatting to ensure exact matches for the requested behaviors.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "kwUPa7LVDtzUiLMPqOjd8Ak",
+    "usage": {
+      "input_tokens": 22624,
+      "output_tokens": 1108,
+      "thinking_tokens": 109,
+      "provider_usage": {
+        "promptTokenCount": 22624,
+        "candidatesTokenCount": 999,
+        "totalTokenCount": 23732,
+        "cachedContentTokenCount": 18266,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 22624
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18266
+          }
+        ],
+        "thoughtsTokenCount": 109,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 3.369
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import io\\n\\nclass CSVParseError(Exception):\\n    pass\\n\\nclass IllegalArgumentException(Exception):\\n    pass\\n\\nclass CSVParser:\\n    def __init__(self, text, config):\\n        self.text = text\\n        self.delimiter = config.get('delimiter', ',')\\n        self.quote = config.get('quote', '\\\"')\\n        self.escape = config.get('escape', None)\\n        self.ignore_empty_lines = config.get('ignore_empty_lines', False)\\n        self.ignore_surrounding_spaces = config.get('ignore_surrounding_spaces', False)\\n        self.trim = config.get('trim', False)\\n        self.null_string = config.get('null_string', None)\\n        self.records = []\\n        self._parse()\\n\\n    def _parse(self):\\n        lines = self._split_lines(self.text)\\n        for line in lines:\\n            if self.ignore_empty_lines and not line.strip():\\n                continue\\n            \\n            if not line.strip() and not self.ignore_empty_lines:\\n                self.records.append([])\\n                continue\\n\\n            parts = self._split_fields(line)\\n            processed = []\\n            for part in parts:\\n                if self.ignore_surrounding_spaces or self.trim:\\n                    part = part.strip()\\n                if self.null_string is not None and part == self.null_string:\\n                    processed.append(None)\\n                else:\\n                    processed.append(part)\\n            self.records.append(processed)\\n\\n    def _split_lines(self, text):\\n        return text.replace('\\\\r\\\\n', '\\\\n').replace('\\\\r', '\\\\n').split('\\\\n')\\n\\n    def _split_fields(self, line):\\n        result = []\\n        current = []\\n        in_quotes = False\\n        i = 0\\n        while i < len(line):\\n            char = line[i]\\n            if self.quote and char == self.quote:\\n                in_quotes = not in_quotes\\n            elif self.escape and char == self.escape and i + 1 < len(line):\\n                current.append(line[i + 1])\\n                i += 1\\n            elif not in_quotes and line.startswith(self.delimiter, i):\\n                result.append(\\\"\\\".join(current))\\n                current = []\\n                i += len(self.delimiter) - 1\\n            else:\\n                current.append(char)\\n            i += 1\\n        result.append(\\\"\\\".join(current))\\n        return result\\n\\ndef parse_csv(text, config):\\n    try:\\n        parser = CSVParser(text, config)\\n        return parser.records\\n    except Exception as e:\\n        raise CSVParseError(str(e))\\n\\ndef print_csv(records, config):\\n    delimiter = config.get('delimiter', ',')\\n    quote = config.get('quote', '\\\"')\\n    escape = config.get('escape', None)\\n    null_string = config.get('null_string', '')\\n    record_separator = config.get('record_separator', '\\\\r\\\\n')\\n    \\n    output = []\\n    for record in records:\\n        row = []\\n        for field in record:\\n            if field is None:\\n                row.append(null_string)\\n            else:\\n                val = str(field)\\n                if delimiter in val or quote in val:\\n                    val = f\\\"{quote}{val.replace(quote, escape + quote if escape else quote + quote)}{quote}\\\"\\n                row.append(val)\\n        output.append(delimiter.join(row))\\n    \\n    return record_separator.join(output) + record_separator\",\n  \"explanation\": \"This implementation replaces the high-level 'csv' module with a custom parser capable of handling the granular logic required by Commons CSV. It processes the input text line-by-line (normalizing line endings), handles quoted/escaped fields using a state-machine approach, and applies specific configurations like null strings and whitespace trimming. The printer performs inverse formatting to ensure exact matches for the requested behaviors.\"\n}",
+              "thoughtSignature": "EssFCsgFAVjVB3tNLdp+74eqRWBC9getWyXmN4SliJPkp0/YAD/df7caqPYx8uHkMObO12HWT+6CIPb6HEu5IP0jiY/KcplrBAnNvHO6tPb0Lt1opEM6hJgxwwjMCDMzHZprJ75hShUgldOpzNzps90oiuNtwRiCYGnkC54CJL69YQAzVg+HfY7inCZ9aUfSv2iJVlGBQ9kdmBTranX6w8IxxvMWx1XS+h7GQQk5+qBG+RgqIvgebQqOiFfhOKo3TLApuvvMG5zEkz4Bu1X68bP4PUUOGOoyZRvYQ1b4KukAIlDvIvrwlqBWqE7xQ2Y3DBgLI8XFJToWEso0oJrPhdwPXk0CW6ZeN09vTbtpH63UwMOV5+paS7lCLlc1lLPr+i8QDJtmfyEPjFD6U+cafDL6/rqZQKeRuAyrOyl59/6+d6FiI8JXElzoT3eMzbvtpi2DHimiNR6CktwdoqtmpGvI6BABIbdTtf/yN7uv8r/GT7lWd6NoyRc3N0ccVfp59VLp5iM9uw91FdwKLdbX4YgOoKA9V0U2rdr480OOPFXlAeTJ6vCCVE9bWVdfzjylX+okcZWDJopsLVXOW6MRPubd6StHfIWZCxN6lu20VrTLxEY0XDn9E2gNKt7tpHiv5rf6hjIOqqoaB93OwSXUM79VQmEFjXEiKFzVZsElYQSh0Wt+kCrRo5B2lHokAFP7gB050ibLfed5s+AUfG6jKF+SOnD24HxFkqIfGTKh83PDi949Qqgb7jEbclgswM+VJs6jEeZJVsIYri1rNDp5w0GXHAZF/cUCNqeFDrszsew7k/KWWMrDgSgfA6vjvCvAm46IG4aZDSWo8HVDGRgUbal4/JLkvM18YNzd/lk/8pgOHJxQ9u7INsnQCuQ473buEBNmu/mZ8mr7Z1SFTLKipQDSlqcZnDF8WmeqWj+GT3biZiTFzL6YeLy+bK+0+Q=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 22624,
+      "candidatesTokenCount": 999,
+      "totalTokenCount": 23732,
+      "cachedContentTokenCount": 18266,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 22624
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 18266
+        }
+      ],
+      "thoughtsTokenCount": 109,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "kwUPa7LVDtzUiLMPqOjd8Ak",
+    "usage": {
+      "input_tokens": 22624,
+      "output_tokens": 1108,
+      "thinking_tokens": 109,
+      "provider_usage": {
+        "promptTokenCount": 22624,
+        "candidatesTokenCount": 999,
+        "totalTokenCount": 23732,
+        "cachedContentTokenCount": 18266,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 22624
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18266
+          }
+        ],
+        "thoughtsTokenCount": 109,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

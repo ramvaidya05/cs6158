@@ -1,0 +1,1802 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 28,
+    "passed": 24,
+    "failures": [
+      {
+        "case_id": "semantic-v2-holdout-disabled-prefix-stop",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--out=value",
+                "-v"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-disabled-prefix-stop"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-disabled-prefix-stop",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--out=value",
+                "-v"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-terminator-after-value",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": "-"
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": [
+                "-o",
+                "ignored",
+                "--verbose"
+              ]
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-terminator-after-value"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-terminator-after-value",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": "-"
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": [
+                "-o",
+                "ignored",
+                "--verbose"
+              ]
+            },
+            {
+              "step": 9,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-flag-equals-stop",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--verbose=yes",
+                "-o",
+                "ignored"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-flag-equals-stop"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-flag-equals-stop",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--verbose=yes",
+                "-o",
+                "ignored"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-stop-mode-switch",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": {
+                "ref": "second"
+              }
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": true
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": [
+                "file"
+              ]
+            },
+            {
+              "step": 10,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-stop-mode-switch"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-stop-mode-switch",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": {
+                "ref": "second"
+              }
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": true
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": [
+                "file"
+              ]
+            },
+            {
+              "step": 10,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 28,
+    "passed": 24,
+    "failures": [
+      {
+        "case_id": "semantic-v2-holdout-disabled-prefix-stop",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--out=value",
+                "-v"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-disabled-prefix-stop"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-disabled-prefix-stop",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--out=value",
+                "-v"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-terminator-after-value",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": "-"
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": [
+                "-o",
+                "ignored",
+                "--verbose"
+              ]
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-terminator-after-value"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-terminator-after-value",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": "-"
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": [
+                "-o",
+                "ignored",
+                "--verbose"
+              ]
+            },
+            {
+              "step": 9,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-flag-equals-stop",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--verbose=yes",
+                "-o",
+                "ignored"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-flag-equals-stop"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-flag-equals-stop",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--verbose=yes",
+                "-o",
+                "ignored"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-stop-mode-switch",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": {
+                "ref": "second"
+              }
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": true
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": [
+                "file"
+              ]
+            },
+            {
+              "step": 10,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-stop-mode-switch"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-stop-mode-switch",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": {
+                "ref": "second"
+              }
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": true
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": [
+                "file"
+              ]
+            },
+            {
+              "step": 10,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 28,
+    "passed": 24,
+    "failures": [
+      {
+        "case_id": "semantic-v2-holdout-disabled-prefix-stop",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--out=value",
+                "-v"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-disabled-prefix-stop"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-disabled-prefix-stop",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--out=value",
+                "-v"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-terminator-after-value",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": "-"
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": [
+                "-o",
+                "ignored",
+                "--verbose"
+              ]
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-terminator-after-value"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-terminator-after-value",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": "-"
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": [
+                "-o",
+                "ignored",
+                "--verbose"
+              ]
+            },
+            {
+              "step": 9,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-flag-equals-stop",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--verbose=yes",
+                "-o",
+                "ignored"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-flag-equals-stop"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-flag-equals-stop",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": [
+                "--verbose=yes",
+                "-o",
+                "ignored"
+              ]
+            },
+            {
+              "step": 8,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "semantic-v2-holdout-stop-mode-switch",
+        "expected": {
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": {
+                "ref": "second"
+              }
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": true
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": [
+                "file"
+              ]
+            },
+            {
+              "step": 10,
+              "status": "ok",
+              "value": false
+            }
+          ],
+          "status": "ok",
+          "id": "semantic-v2-holdout-stop-mode-switch"
+        },
+        "actual": {
+          "id": "semantic-v2-holdout-stop-mode-switch",
+          "status": "ok",
+          "trace": [
+            {
+              "step": 0,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 1,
+              "status": "ok",
+              "value": {
+                "ref": "out"
+              }
+            },
+            {
+              "step": 2,
+              "status": "ok",
+              "value": {
+                "ref": "verbose"
+              }
+            },
+            {
+              "step": 3,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 4,
+              "status": "ok",
+              "value": {
+                "ref": "opts"
+              }
+            },
+            {
+              "step": 5,
+              "status": "ok",
+              "value": {
+                "ref": "parser"
+              }
+            },
+            {
+              "step": 6,
+              "status": "ok",
+              "value": {
+                "ref": "cmd"
+              }
+            },
+            {
+              "step": 7,
+              "status": "ok",
+              "value": {
+                "ref": "second"
+              }
+            },
+            {
+              "step": 8,
+              "status": "ok",
+              "value": true
+            },
+            {
+              "step": 9,
+              "status": "ok",
+              "value": [
+                "file"
+              ]
+            },
+            {
+              "step": 10,
+              "status": "exception",
+              "type": "RecursionError"
+            }
+          ]
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

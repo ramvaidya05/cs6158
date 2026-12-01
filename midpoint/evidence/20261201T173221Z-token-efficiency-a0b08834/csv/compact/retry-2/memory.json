@@ -1,0 +1,179 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python implementation translates the core behavior of Apache Commons CSV 1.10.0 by utilizing the standard `csv` module as an engine, wrapped to adhere to the requested interface and behavior. \n\n1. `parse_csv`: This function configures a standard `csv.reader` based on the provided configuration dictionary. It manually handles post-processing logic such as `trim` (cleaning whitespace), `null_string` conversion (mapping specific strings to `None`), and `ignore_empty_lines` (filtering rows that",
+    "runtimes": {
+      "cpython": {
+        "passed": 12,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [],
+              []
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 12,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [],
+              []
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": false,
+    "model_summary": "This implementation replaces the high-level 'csv' module with a custom parser capable of handling the granular logic required by Commons CSV. It processes the input text line-by-line (normalizing line endings), handles quoted/escaped fields using a state-machine approach, and applies specific configurations like null strings and whitespace trimming. The printer performs inverse formatting to ensure exact matches for the requested behaviors.",
+    "runtimes": {
+      "cpython": {
+        "passed": 32,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-000",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-000",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-000",
+            "status": "ok",
+            "value": [
+              []
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 32,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-000",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-000",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-000",
+            "status": "ok",
+            "value": [
+              []
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": false,
+    "model_summary": "This implementation manually processes the CSV text using a character-level state machine to ensure compliance with Commons CSV's specific, often non-standard (relative to Python's csv module) behavior regarding quoting, escaping, and line endings. Parsing logic tracks quote/escape states to correctly split fields and handle line breaks as record delimiters. The printing logic performs an inverse transformation, manually escaping and quoting fields based on content to match the configured format",
+    "runtimes": {
+      "cpython": {
+        "passed": 41,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 41,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [
+                ""
+              ],
+              [
+                ""
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

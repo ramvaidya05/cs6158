@@ -1,0 +1,81 @@
+{
+  "code": "import io\n\nclass CSVParseError(Exception):\n    pass\n\nclass IllegalArgumentException(Exception):\n    pass\n\nclass CSVFormat:\n    def __init__(self, delimiter=',', quote='\"', escape=None, record_separator='\\r\\n', null_string=None, quote_mode='MINIMAL', ignore_empty_lines=True, ignore_surrounding_spaces=False, trim=False):\n        self.delimiter = delimiter\n        self.quote = quote\n        self.escape = escape\n        self.record_separator = record_separator\n        self.null_string = null_string\n        self.quote_mode = quote_mode\n        self.ignore_empty_lines = ignore_empty_lines\n        self.ignore_surrounding_spaces = ignore_surrounding_spaces\n        self.trim = trim\n\ndef parse_csv(text, config):\n    fmt = CSVFormat(**config)\n    result = []\n    current_record = []\n    current_field = []\n    in_quotes = False\n    i = 0\n    n = len(text)\n    \n    def is_delimiter(idx):\n        return text.startswith(fmt.delimiter, idx)\n\n    while i < n:\n        char = text[i]\n        if in_quotes:\n            if fmt.quote and char == fmt.quote:\n                if i + 1 < n and text[i+1] == fmt.quote:\n                    current_field.append(fmt.quote)\n                    i += 1\n                else:\n                    in_quotes = False\n            elif fmt.escape and char == fmt.escape:\n                if i + 1 < n:\n                    i += 1\n                    current_field.append(text[i])\n            else:\n                current_field.append(char)\n        else:\n            if fmt.quote and char == fmt.quote:\n                in_quotes = True\n            elif is_delimiter(i):\n                current_record.append(\"\".join(current_field))\n                current_field = []\n                i += len(fmt.delimiter) - 1\n            elif char in ('\\r', '\\n'):\n                current_record.append(\"\".join(current_field))\n                result.append(current_record)\n                current_record = []\n                current_field = []\n                if char == '\\r' and i + 1 < n and text[i+1] == '\\n':\n                    i += 1\n            else:\n                current_field.append(char)\n        i += 1\n    \n    if current_field or current_record:\n        current_record.append(\"\".join(current_field))\n        result.append(current_record)\n\n    processed = []\n    for rec in result:\n        processed.append([None if x == fmt.null_string else x for x in rec])\n    return processed\n\ndef print_csv(records, config):\n    fmt = CSVFormat(**config)\n    out = io.StringIO()\n    for i, record in enumerate(records):\n        line = []\n        for field in record:\n            if field is None:\n                line.append(fmt.null_string if fmt.null_string is not None else \"\")\n            else:\n                val = str(field)\n                if fmt.quote and (fmt.quote_mode == 'ALL' or any(c in val for c in [fmt.delimiter, fmt.quote, '\\r', '\\n'])):\n                    val = val.replace(fmt.quote, fmt.quote + fmt.quote)\n                    val = fmt.quote + val + fmt.quote\n                line.append(val)\n        out.write(fmt.delimiter.join(line))\n        if i < len(records) - 1:\n            out.write(fmt.record_separator)\n    return out.getvalue()",
+  "explanation": "This module provides 'parse_csv' and 'print_csv' functions. The implementation uses a state-machine approach to mimic the character-by-character processing of Apache Commons CSV. It handles quoted fields, escaped characters, custom delimiters, and record separators. The null value handling logic converts identified null strings to Python None, and empty strings are preserved. Exception classes are defined to match the specified contract. Configuration is handled via a dictionary unpacked into a internal CSVFormat object.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "4AAPa5zpIJ2e5NoP3sbDgQk",
+    "usage": {
+      "input_tokens": 19895,
+      "output_tokens": 1875,
+      "thinking_tokens": 834,
+      "provider_usage": {
+        "promptTokenCount": 19895,
+        "candidatesTokenCount": 1041,
+        "totalTokenCount": 21770,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19895
+          }
+        ],
+        "thoughtsTokenCount": 834,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 9.202
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import io\\n\\nclass CSVParseError(Exception):\\n    pass\\n\\nclass IllegalArgumentException(Exception):\\n    pass\\n\\nclass CSVFormat:\\n    def __init__(self, delimiter=',', quote='\\\"', escape=None, record_separator='\\\\r\\\\n', null_string=None, quote_mode='MINIMAL', ignore_empty_lines=True, ignore_surrounding_spaces=False, trim=False):\\n        self.delimiter = delimiter\\n        self.quote = quote\\n        self.escape = escape\\n        self.record_separator = record_separator\\n        self.null_string = null_string\\n        self.quote_mode = quote_mode\\n        self.ignore_empty_lines = ignore_empty_lines\\n        self.ignore_surrounding_spaces = ignore_surrounding_spaces\\n        self.trim = trim\\n\\ndef parse_csv(text, config):\\n    fmt = CSVFormat(**config)\\n    result = []\\n    current_record = []\\n    current_field = []\\n    in_quotes = False\\n    i = 0\\n    n = len(text)\\n    \\n    def is_delimiter(idx):\\n        return text.startswith(fmt.delimiter, idx)\\n\\n    while i < n:\\n        char = text[i]\\n        if in_quotes:\\n            if fmt.quote and char == fmt.quote:\\n                if i + 1 < n and text[i+1] == fmt.quote:\\n                    current_field.append(fmt.quote)\\n                    i += 1\\n                else:\\n                    in_quotes = False\\n            elif fmt.escape and char == fmt.escape:\\n                if i + 1 < n:\\n                    i += 1\\n                    current_field.append(text[i])\\n            else:\\n                current_field.append(char)\\n        else:\\n            if fmt.quote and char == fmt.quote:\\n                in_quotes = True\\n            elif is_delimiter(i):\\n                current_record.append(\\\"\\\".join(current_field))\\n                current_field = []\\n                i += len(fmt.delimiter) - 1\\n            elif char in ('\\\\r', '\\\\n'):\\n                current_record.append(\\\"\\\".join(current_field))\\n                result.append(current_record)\\n                current_record = []\\n                current_field = []\\n                if char == '\\\\r' and i + 1 < n and text[i+1] == '\\\\n':\\n                    i += 1\\n            else:\\n                current_field.append(char)\\n        i += 1\\n    \\n    if current_field or current_record:\\n        current_record.append(\\\"\\\".join(current_field))\\n        result.append(current_record)\\n\\n    processed = []\\n    for rec in result:\\n        processed.append([None if x == fmt.null_string else x for x in rec])\\n    return processed\\n\\ndef print_csv(records, config):\\n    fmt = CSVFormat(**config)\\n    out = io.StringIO()\\n    for i, record in enumerate(records):\\n        line = []\\n        for field in record:\\n            if field is None:\\n                line.append(fmt.null_string if fmt.null_string is not None else \\\"\\\")\\n            else:\\n                val = str(field)\\n                if fmt.quote and (fmt.quote_mode == 'ALL' or any(c in val for c in [fmt.delimiter, fmt.quote, '\\\\r', '\\\\n'])):\\n                    val = val.replace(fmt.quote, fmt.quote + fmt.quote)\\n                    val = fmt.quote + val + fmt.quote\\n                line.append(val)\\n        out.write(fmt.delimiter.join(line))\\n        if i < len(records) - 1:\\n            out.write(fmt.record_separator)\\n    return out.getvalue()\",\n  \"explanation\": \"This module provides 'parse_csv' and 'print_csv' functions. The implementation uses a state-machine approach to mimic the character-by-character processing of Apache Commons CSV. It handles quoted fields, escaped characters, custom delimiters, and record separators. The null value handling logic converts identified null strings to Python None, and empty strings are preserved. Exception classes are defined to match the specified contract. Configuration is handled via a dictionary unpacked into a internal CSVFormat object.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 19895,
+      "candidatesTokenCount": 1041,
+      "totalTokenCount": 21770,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19895
+        }
+      ],
+      "thoughtsTokenCount": 834,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "4AAPa5zpIJ2e5NoP3sbDgQk",
+    "usage": {
+      "input_tokens": 19895,
+      "output_tokens": 1875,
+      "thinking_tokens": 834,
+      "provider_usage": {
+        "promptTokenCount": 19895,
+        "candidatesTokenCount": 1041,
+        "totalTokenCount": 21770,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19895
+          }
+        ],
+        "thoughtsTokenCount": 834,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

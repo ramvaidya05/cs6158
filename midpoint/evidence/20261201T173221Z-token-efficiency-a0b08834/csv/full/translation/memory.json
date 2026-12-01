@@ -1,0 +1,73 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This module provides 'parse_csv' and 'print_csv' functions. The parser uses a character-by-character state machine to handle delimiters, quotes, and escapes, while respecting the configuration dictionary provided. The printer formats records into strings, applying quoting rules defined by the 'quote_mode' (e.g., 'MINIMAL' vs 'ALL'). It handles nulls via 'null_string' and joins records with the specified 'record_separator'.",
+    "runtimes": {
+      "cpython": {
+        "passed": 45,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-006",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"say \"\"hi\"\"\",end",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say \"hi\"",
+                "end"
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say hi",
+                "end"
+              ]
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 45,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-006",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"say \"\"hi\"\"\",end",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say \"hi\"",
+                "end"
+              ]
+            ]
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-006",
+            "status": "ok",
+            "value": [
+              [
+                "say hi",
+                "end"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+]

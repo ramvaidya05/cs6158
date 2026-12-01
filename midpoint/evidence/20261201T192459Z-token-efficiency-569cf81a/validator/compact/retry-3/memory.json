@@ -1,0 +1,130 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This implementation mirrors the Apache Commons Validator LuhnCheckDigit and ModulusCheckDigit hierarchy. It exposes a single `run` function as requested. It handles character validation via standard string methods (which align with Java's Character.isDigit behavior for basic digits), enforces the modulus logic (10 for Luhn), and correctly computes the weighted sum for Luhn's algorithm using the specific positional weighting logic. The `calculate` method maps specific Java-style CheckDigitExcepti",
+    "runtimes": {
+      "cpython": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      },
+      "graal": {
+        "passed": 113,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          "expected": {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          "actual": {
+            "id": "validator-visible-27",
+            "status": "exception",
+            "type": "CheckDigitException"
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 1,
+    "accepted": true,
+    "model_summary": "This translation ensures strict compliance with Apache Commons Validator by mirroring the exact mathematical behavior of the Luhn algorithm. The critical fix involves the handling of Java Character/String semantics; Java's `Character.isDigit` is more nuanced than Python's `str.isdigit` (which in Python sometimes includes superscripts like \u00b2). By using `unicodedata.category` to specifically target 'Nd' (Decimal Digit), we ensure compatibility with the Java implementation's `Character.isDigit` log",
+    "runtimes": {
+      "cpython": {
+        "passed": 114,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-28",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\ud835\udfd92"
+          },
+          "expected": {
+            "id": "validator-visible-28",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-28",
+            "status": "ok",
+            "value": "5"
+          }
+        }
+      },
+      "graal": {
+        "passed": 114,
+        "first_failure": {
+          "case": {
+            "id": "validator-visible-28",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\ud835\udfd92"
+          },
+          "expected": {
+            "id": "validator-visible-28",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          "actual": {
+            "id": "validator-visible-28",
+            "status": "ok",
+            "value": "5"
+          }
+        }
+      }
+    }
+  },
+  {
+    "attempt": 2,
+    "accepted": true,
+    "model_summary": "The failure was caused by Python's `unicodedata.category` incorrectly identifying supplementary plane characters (like the math digit used in the test case) as 'Nd' (digit), whereas Java's `char` type (UTF-16) only supports the Basic Multilingual Plane (BMP). By explicitly adding an `ord(char) >= 0x10000` check to `_is_java_digit`, we enforce that only BMP digits are accepted, faithfully replicating Java's strict `Character.isDigit` semantics and causing the test cases to correctly raise excepti",
+    "runtimes": {
+      "cpython": {
+        "passed": 116,
+        "first_failure": null
+      },
+      "graal": {
+        "passed": 116,
+        "first_failure": null
+      }
+    }
+  },
+  {
+    "attempt": 3,
+    "accepted": false,
+    "model_summary": "This translation implements the Luhn check digit algorithm by adhering to the Apache Commons Validator structure. It correctly handles the Java-specific nuances of `Character.isDigit` and `char` semantics by restricting validation to characters within the Basic Multilingual Plane (BMP) using `ord(char) < 0x10000`, ensuring that supplementary characters (which cannot exist as a single Java `char`) do not trigger incorrect logic. The positional weighting and modulo arithmetic are faithfully reprod",
+    "runtimes": {
+      "cpython": {
+        "passed": 116,
+        "first_failure": null
+      },
+      "graal": {
+        "passed": 116,
+        "first_failure": null
+      }
+    }
+  }
+]

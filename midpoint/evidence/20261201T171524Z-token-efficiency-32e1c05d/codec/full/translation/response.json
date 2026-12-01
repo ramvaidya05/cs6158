@@ -1,0 +1,81 @@
+{
+  "code": "def run(operation, data, lower=True):\n    if operation == 'encode':\n        return encode_hex(data, lower)\n    elif operation == 'decode':\n        return decode_hex(data)\n    raise ValueError(f\"Unknown operation: {operation}\")\n\ndef _to_digit(ch, index):\n    try:\n        digit = int(ch, 16)\n        return digit\n    except (ValueError, TypeError):\n        raise ValueError(f\"Illegal hexadecimal character {hex(ord(ch))} at index {index}\")\n\ndef decode_hex(data):\n    if not isinstance(data, str):\n        raise ValueError(\"Data must be a string for decoding\")\n    \n    length = len(data)\n    if length % 2 != 0:\n        raise ValueError(f\"Odd number of characters: {length}\")\n    \n    out = bytearray()\n    for i in range(0, length, 2):\n        high = _to_digit(data[i], i)\n        low = _to_digit(data[i + 1], i + 1)\n        out.append((high << 4) | low)\n    return list(out)\n\ndef encode_hex(data, lower=True):\n    if not isinstance(data, (list, bytes, bytearray)):\n        raise ValueError(\"Data must be a list of bytes or byte-like object\")\n    \n    digits = '0123456789abcdef' if lower else '0123456789ABCDEF'\n    result = []\n    for byte in data:\n        if not 0 <= byte <= 255:\n            raise ValueError(f\"Byte value {byte} out of range\")\n        result.append(digits[(byte & 0xF0) >> 4])\n        result.append(digits[byte & 0x0F])\n    return ''.join(result)",
+  "explanation": "This module implements the requested Hex encoding/decoding behavior, mirroring the Apache Commons Codec logic. The 'run' function acts as a dispatcher. The 'encode_hex' function converts a list of integers (0-255) into a hexadecimal string using a specified case. The 'decode_hex' function processes a string in pairs, converting each character pair back into an unsigned byte value, raising a ValueError for malformed inputs, consistent with Java's Character.digit() behavior for hex characters.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "-gAPa5PAGoLhytMPlfKzsAE",
+    "usage": {
+      "input_tokens": 6279,
+      "output_tokens": 698,
+      "thinking_tokens": 120,
+      "provider_usage": {
+        "promptTokenCount": 6279,
+        "candidatesTokenCount": 578,
+        "totalTokenCount": 6977,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6279
+          }
+        ],
+        "thoughtsTokenCount": 120,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 2.975
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"def run(operation, data, lower=True):\\n    if operation == 'encode':\\n        return encode_hex(data, lower)\\n    elif operation == 'decode':\\n        return decode_hex(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\\n\\ndef _to_digit(ch, index):\\n    try:\\n        digit = int(ch, 16)\\n        return digit\\n    except (ValueError, TypeError):\\n        raise ValueError(f\\\"Illegal hexadecimal character {hex(ord(ch))} at index {index}\\\")\\n\\ndef decode_hex(data):\\n    if not isinstance(data, str):\\n        raise ValueError(\\\"Data must be a string for decoding\\\")\\n    \\n    length = len(data)\\n    if length % 2 != 0:\\n        raise ValueError(f\\\"Odd number of characters: {length}\\\")\\n    \\n    out = bytearray()\\n    for i in range(0, length, 2):\\n        high = _to_digit(data[i], i)\\n        low = _to_digit(data[i + 1], i + 1)\\n        out.append((high << 4) | low)\\n    return list(out)\\n\\ndef encode_hex(data, lower=True):\\n    if not isinstance(data, (list, bytes, bytearray)):\\n        raise ValueError(\\\"Data must be a list of bytes or byte-like object\\\")\\n    \\n    digits = '0123456789abcdef' if lower else '0123456789ABCDEF'\\n    result = []\\n    for byte in data:\\n        if not 0 <= byte <= 255:\\n            raise ValueError(f\\\"Byte value {byte} out of range\\\")\\n        result.append(digits[(byte & 0xF0) >> 4])\\n        result.append(digits[byte & 0x0F])\\n    return ''.join(result)\",\n  \"explanation\": \"This module implements the requested Hex encoding/decoding behavior, mirroring the Apache Commons Codec logic. The 'run' function acts as a dispatcher. The 'encode_hex' function converts a list of integers (0-255) into a hexadecimal string using a specified case. The 'decode_hex' function processes a string in pairs, converting each character pair back into an unsigned byte value, raising a ValueError for malformed inputs, consistent with Java's Character.digit() behavior for hex characters.\"\n}",
+              "thoughtSignature": "EtwECtkEAVjVB3u/dApNfFzvzzpUW/hVzrzmLN3wMnKZnN8G99X3JiUR0KQy+fzLacC/AO0C8TbBdqgftBeQ6xVlh1GKON92UIb5MMUcLR/qKwVBH1bvjS1RjfbimigtZFJjvUgKRmBkZCLMWC+JZQFL08LQ+UfszjDu6kuWJirF3LbfbYlI0pLBo0+fY6qvaObffhw0hRLtl8q/KCBDed90BoNYYa3BwTeGvU0es8eKyn0eCKlD8PdTm8UfhnRUoCNk2CEutkE4PLbxiaBw3hLaEQOKJdWifiAlx/KKR7AqnXOA9n6RvnfjDAmy4pYqmB4yA1fY6jCKEAIKiASuF0Pa7pSOo7zmFS+PZUFpQqRf3wQllGja3JcBLL6jmhoORFHv+VD8yYh8zYO1gqZg4ZgT9/wHfdxrJFTbnu31L0kpJI1w06+s9HjJdSwOYm3kNTpnzVgRc0nW66R8OD4W+fjeyFRkwkT+6uuPV5RVkRF8LhlIKAqHpC5giFqGGAoX1XAMyjUfz4ivrI/8YolpHx5cm9z4zYiPa5n3byleD3osliA7SF3Ae1YNqB1i58CS66tDYz9YWTM06nkxyGl/6JSR3+NNG7YAZ1jqocxnqLRAm7yKxtU2zXbTMwz3KQRciOD5ko7j5EZa//mLR6QHGXATzEyxXrwCHbZVuXfmprZcIkeXXW1o1ltI/82Jmf3ewhVbwmerlxC0mLvvyRHiWZDWqto0uwjLV/swd7DXLRwOnDVQsPZPZ++ZAgKEG5VkOdCCxFwiSEvAkdw2KRKgAUZGD5QxiyDoMb/ZrX5/VQ=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 6279,
+      "candidatesTokenCount": 578,
+      "totalTokenCount": 6977,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6279
+        }
+      ],
+      "thoughtsTokenCount": 120,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "-gAPa5PAGoLhytMPlfKzsAE",
+    "usage": {
+      "input_tokens": 6279,
+      "output_tokens": 698,
+      "thinking_tokens": 120,
+      "provider_usage": {
+        "promptTokenCount": 6279,
+        "candidatesTokenCount": 578,
+        "totalTokenCount": 6977,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6279
+          }
+        ],
+        "thoughtsTokenCount": 120,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

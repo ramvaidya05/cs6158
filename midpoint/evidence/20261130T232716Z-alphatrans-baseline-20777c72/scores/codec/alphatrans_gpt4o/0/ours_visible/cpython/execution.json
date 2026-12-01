@@ -1,0 +1,90 @@
+{
+  "status": "execution_error",
+  "rows": [],
+  "detail": "",
+  "process": {
+    "command": [
+      "docker",
+      "run",
+      "--name",
+      "migration-56f45a9fd8d94397936d73a554c48112",
+      "--pull=never",
+      "--interactive",
+      "--network=none",
+      "--read-only",
+      "--user=65532:65532",
+      "--cap-drop=ALL",
+      "--security-opt=no-new-privileges",
+      "--cpus=1",
+      "--memory=256m",
+      "--memory-swap=256m",
+      "--pids-limit=128",
+      "--ulimit=nofile=256:256",
+      "--ipc=none",
+      "--log-driver=none",
+      "--workdir=/tmp",
+      "--tmpfs=/tmp:rw,nosuid,nodev,noexec,size=64m,mode=1777",
+      "--env=HOME=/tmp",
+      "--env=LANG=C.UTF-8",
+      "--env=LC_ALL=C.UTF-8",
+      "--env=TZ=UTC",
+      "--env=PYTHONDONTWRITEBYTECODE=1",
+      "--mount",
+      "type=bind,src=/var/folders/38/_pj7vwwn29nbw_px6wzrlndm0000gn/T/migration-candidate-s7wikkx9/candidate.py,dst=/candidate.py,readonly",
+      "sha256:9d5a7a2e7bec42546f8a4df9b9f30a278d68f2016e3555f788000e67cc12f432",
+      "/candidate.py"
+    ],
+    "exit_code": 1,
+    "timed_out": false,
+    "elapsed_seconds": 0.219216,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/runner/worker.py\", line 19, in <module>\n    main()\n  File \"/runner/worker.py\", line 15, in main\n    exec(compile((folder / \"guest_driver.py\").read_text(), \"guest_driver.py\", \"exec\"), scope)\n  File \"guest_driver.py\", line 88, in <module>\n  File \"guest_driver.py\", line 5, in evaluate_candidate\n  File \"candidate.py\", line 111, in <module>\n  File \"candidate.py\", line 200, in Hex\nNameError: name 'Hex' is not defined. Did you mean: 'hex'?\n",
+    "output_truncated": false,
+    "container_state": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 1,
+      "Error": "",
+      "StartedAt": "2026-11-30T23:29:34.68059075Z",
+      "FinishedAt": "2026-11-30T23:29:34.82701Z"
+    },
+    "isolation": {
+      "backend": "docker",
+      "images": {
+        "cpython": {
+          "id": "sha256:9d5a7a2e7bec42546f8a4df9b9f30a278d68f2016e3555f788000e67cc12f432",
+          "tag": "migration-lab-cpython:v1",
+          "architecture": "arm64",
+          "os": "linux"
+        },
+        "graal": {
+          "id": "sha256:39ad2fc5c70b94e66dd0ecc960870f7823432165d037a503ed096a14f8bad33c",
+          "tag": "migration-lab-graal:v1",
+          "architecture": "arm64",
+          "os": "linux"
+        }
+      },
+      "network": "none",
+      "read_only": true,
+      "user": "65532:65532",
+      "cpus": 1,
+      "memory_mb": {
+        "cpython": 256,
+        "graal": 1536
+      },
+      "pids": 128,
+      "tmpfs_mb": {
+        "cpython": 64,
+        "graal": 512
+      },
+      "output_bytes_per_stream": 2000000,
+      "fault": "none",
+      "graal_cache": "/tmp/graalvm"
+    }
+  }
+}

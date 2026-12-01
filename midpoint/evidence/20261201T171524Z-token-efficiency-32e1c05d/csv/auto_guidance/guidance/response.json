@@ -1,0 +1,81 @@
+{
+  "code": "1. Null Handling: Java null vs. empty string vs. 'nullString'. 2. Character vs. String: Java allows char for delimiters; Python requires length-1 strings. 3. Line Endings: System.lineSeparator() platform-dependence vs. explicit record_separator setting. 4. Escaping Logic: Java's 'printWithEscapes' custom logic vs. Python's built-in csv module quirks. 5. Iterator Semantics: CSVRecordIterator behavior on closed streams. 6. Exception Mapping: Java's checked IOExceptions vs. Python's explicit CSVParseError class requirement.",
+  "explanation": "Translating Commons CSV requires careful handling of these specific areas: 1. You must track whether a field is literally null or an empty string, distinct from 'nullString' settings. 2. Python's csv module restricts some delimiters; you may need to implement custom state-machine parsing for complex characters. 3. Apache Commons strictly respects the user-defined record_separator; Python's csv module defaults might insert platform-specific endings unexpectedly. 4. The custom 'printWithEscapes' logic handles escaping delimiters differently than Python's standard dialect objects. 5. Ensure iterators throw proper NoSuchElementException for closed streams to match Commons CSV contracts. 6. You must wrap and re-raise all I/O errors as the specified custom Exception classes.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "BwEPa4jpI-GMytMPy5mNyQY",
+    "usage": {
+      "input_tokens": 19932,
+      "output_tokens": 414,
+      "thinking_tokens": 112,
+      "provider_usage": {
+        "promptTokenCount": 19932,
+        "candidatesTokenCount": 302,
+        "totalTokenCount": 20346,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19932
+          }
+        ],
+        "thoughtsTokenCount": 112,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 58.064
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"1. Null Handling: Java null vs. empty string vs. 'nullString'. 2. Character vs. String: Java allows char for delimiters; Python requires length-1 strings. 3. Line Endings: System.lineSeparator() platform-dependence vs. explicit record_separator setting. 4. Escaping Logic: Java's 'printWithEscapes' custom logic vs. Python's built-in csv module quirks. 5. Iterator Semantics: CSVRecordIterator behavior on closed streams. 6. Exception Mapping: Java's checked IOExceptions vs. Python's explicit CSVParseError class requirement.\",\n  \"explanation\": \"Translating Commons CSV requires careful handling of these specific areas: 1. You must track whether a field is literally null or an empty string, distinct from 'nullString' settings. 2. Python's csv module restricts some delimiters; you may need to implement custom state-machine parsing for complex characters. 3. Apache Commons strictly respects the user-defined record_separator; Python's csv module defaults might insert platform-specific endings unexpectedly. 4. The custom 'printWithEscapes' logic handles escaping delimiters differently than Python's standard dialect objects. 5. Ensure iterators throw proper NoSuchElementException for closed streams to match Commons CSV contracts. 6. You must wrap and re-raise all I/O errors as the specified custom Exception classes.\"\n}",
+              "thoughtSignature": "Eo4FCosFAVjVB3twCQvYZofLh43eht9B/O1QRouIpo/EwX7u3n7EsoTWOqMJz/1XJkTlOa4/OhNxDoRRxpnVXVNRGEUVj6E8GZ4Q6K6vkCcr7jjvdPJ51fc7t94+w7iKq5KbSTfjoG5yqcc8NwnvKHNswW5TF4PBDtHBXblRfbNbvhNM7HZTdBMmMXojVFxJUNO0JiApxWRhKpqAzPbzWT+aJ/6XxBzFSdL6o2jwpYN3PpZoVrBav7qQMwugnujULQbcgP2vcuh0csOYHegF9YFOk5q4dY9spm/vw+DG8E3n1vPfKPAgUvmg9+KSdLSQv8uikb8rbGu09a1tKgJH5KpNn8I9GydLr0lnXRaDFq7O6mO7mPpObBYi+YozeyQ/xQd/D72wBTsvTogO5lAvSipwDjtCIhKUAWe8T1rc4Fy1ZxqBY2MXlQQtd8xAyfjdcoLJXtrUmRW405GOQjPpUqM6/tiF2FKodLv2lqB4uBU5NJO2b8zgmJDNUmhGJURjel24qmnehbzw+72MGszDbgcB/VX1azeBQ+dKXnOhfXvMFNwublLTsLYt8gXV0wTG64ZN8/W0EVSOj3dVdb8Cw4mTMm0YZt1b4+RGqDy2x3ouxqVkFV0k+EtGqciWn0Lei9NSI/OFqAvgwjOfwLaLyZNToFv8usTVSGviUYXRSLJ28pprHPLIpl95TWYVUidy16C07EvBe4wlvQbdqmVn6mM9DZz4wUtGd3MPTliZUU4MtW1fbc5X/Tpxy5EFCFHyRy5P0mOucekH67zdUUuk2wwhaAmQOHR2Y73jKc+3VaeBlb8p5VgeyAo2mzfJag4Fdn4of1kj3bWPhahyviPYM8G5KCrVsA4zSEVO1PN6YsYx"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 19932,
+      "candidatesTokenCount": 302,
+      "totalTokenCount": 20346,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19932
+        }
+      ],
+      "thoughtsTokenCount": 112,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "BwEPa4jpI-GMytMPy5mNyQY",
+    "usage": {
+      "input_tokens": 19932,
+      "output_tokens": 414,
+      "thinking_tokens": 112,
+      "provider_usage": {
+        "promptTokenCount": 19932,
+        "candidatesTokenCount": 302,
+        "totalTokenCount": 20346,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19932
+          }
+        ],
+        "thoughtsTokenCount": 112,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

@@ -1,0 +1,2063 @@
+{
+  "cpython312": {
+    "status": "completed",
+    "total": 59,
+    "passed": 0,
+    "failures": [
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-0",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-1",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-2",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-3",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-4",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-5",
+          "status": "ok",
+          "value": [
+            [
+              "item10921!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921|\u03a9",
+              "tail|end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-0",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-0",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-0",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-0",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-0",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-1",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-2",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-3",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-4",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-5",
+          "status": "ok",
+          "value": [
+            [
+              "item63224!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224:\u03a9",
+              "tail:end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-1",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-1",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-1",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-1",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-0",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-1",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-2",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-3",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-4",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-5",
+          "status": "ok",
+          "value": [
+            [
+              "item72517!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-6",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-2",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-2",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-2",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-2",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-0",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-0",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-0",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-0",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-1",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-1",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-1",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-1",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-2",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-2",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-2",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-2",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-0",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-0",
+          "status": "ok",
+          "value": "\"absent\"|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-0",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-0",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-1",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-1",
+          "status": "ok",
+          "value": "absent|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-1",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-1",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              "absent",
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-2",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-2",
+          "status": "ok",
+          "value": "absent|absent||\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-2",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-2",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-3",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-3",
+          "status": "ok",
+          "value": "absent|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "graalpy": {
+    "status": "completed",
+    "total": 59,
+    "passed": 0,
+    "failures": [
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-0",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-1",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-2",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-3",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-4",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-5",
+          "status": "ok",
+          "value": [
+            [
+              "item10921!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921|\u03a9",
+              "tail|end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-0",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-0",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-0",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-0",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-0",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-1",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-2",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-3",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-4",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-5",
+          "status": "ok",
+          "value": [
+            [
+              "item63224!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224:\u03a9",
+              "tail:end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-1",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-1",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-1",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-1",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-0",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-1",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-2",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-3",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-4",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-5",
+          "status": "ok",
+          "value": [
+            [
+              "item72517!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-6",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-2",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-2",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-2",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-2",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-0",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-0",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-0",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-0",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-1",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-1",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-1",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-1",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-2",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-2",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-2",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-2",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-0",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-0",
+          "status": "ok",
+          "value": "\"absent\"|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-0",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-0",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-1",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-1",
+          "status": "ok",
+          "value": "absent|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-1",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-1",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              "absent",
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-2",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-2",
+          "status": "ok",
+          "value": "absent|absent||\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-2",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-2",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-3",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-3",
+          "status": "ok",
+          "value": "absent|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  },
+  "cpython311": {
+    "status": "completed",
+    "total": 59,
+    "passed": 0,
+    "failures": [
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-0",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-1",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-2",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-3",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-4",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-5",
+          "status": "ok",
+          "value": [
+            [
+              "item10921!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-0-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "ok",
+          "value": [
+            [
+              "item10921|\u03a9",
+              "tail|end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-0-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-0",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-0",
+          "status": "ok",
+          "value": [
+            [
+              "item10921\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-0",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-0",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-0",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-1",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-2",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-3",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-4",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-5",
+          "status": "ok",
+          "value": [
+            [
+              "item63224!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-1-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "ok",
+          "value": [
+            [
+              "item63224:\u03a9",
+              "tail:end"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-1-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-1",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-1",
+          "status": "ok",
+          "value": [
+            [
+              "item63224\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-1",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-1",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-0",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-0",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\r\u03a9",
+              "tail\rend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-1",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-1",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\n\u03a9",
+              "tail\nend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-2",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-2",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-3",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-3",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\b\u03a9",
+              "tail\bend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-4",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-4",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\f\u03a9",
+              "tail\fend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-4",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-5",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-5",
+          "status": "ok",
+          "value": [
+            [
+              "item72517!q\u03a9",
+              "tail!qend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-5",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-composed-escape-2-6",
+        "expected": {
+          "id": "csv-v2-holdout-composed-escape-2-6",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\t\u03a9",
+              "tail\tend"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-composed-escape-2-6",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escaped-physical-2",
+        "expected": {
+          "id": "csv-v2-holdout-escaped-physical-2",
+          "status": "ok",
+          "value": [
+            [
+              "item72517\nnext",
+              "x\ry"
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escaped-physical-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-escape-eof-2",
+        "expected": {
+          "id": "csv-v2-holdout-escape-eof-2",
+          "status": "exception",
+          "type": "CSVParseError"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-escape-eof-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-0",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-0",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-0",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-0",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-1",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-1",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-1",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-1",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-character-validation-2",
+        "expected": {
+          "id": "csv-v2-holdout-character-validation-2",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-character-validation-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-printer-character-validation-2",
+        "expected": {
+          "id": "csv-v2-holdout-printer-character-validation-2",
+          "status": "exception",
+          "type": "IllegalArgumentException"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-printer-character-validation-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-0",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-0",
+          "status": "ok",
+          "value": "\"absent\"|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-0",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-0",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-0",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-1",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-1",
+          "status": "ok",
+          "value": "absent|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-1",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-1",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              "absent",
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-1",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-2",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-2",
+          "status": "ok",
+          "value": "absent|absent||\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-null-composition-2",
+        "expected": {
+          "id": "csv-v2-holdout-null-composition-2",
+          "status": "ok",
+          "value": [
+            [
+              null,
+              null,
+              "",
+              ""
+            ],
+            [
+              "v|w",
+              null,
+              "tail",
+              ""
+            ]
+          ]
+        },
+        "actual": {
+          "id": "csv-v2-holdout-null-composition-2",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "case_id": "csv-v2-holdout-mode-composition-3",
+        "expected": {
+          "id": "csv-v2-holdout-mode-composition-3",
+          "status": "ok",
+          "value": "absent|\"absent\"|\"\"|\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+        },
+        "actual": {
+          "id": "csv-v2-holdout-mode-composition-3",
+          "status": "exception",
+          "type": "TypeError"
+        }
+      }
+    ],
+    "detail": ""
+  }
+}

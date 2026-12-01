@@ -1,0 +1,81 @@
+{
+  "code": "import unicodedata\n\nclass CheckDigitException(Exception):\n    pass\n\ndef is_blank_or_null(s):\n    return s is None or len(s.strip()) == 0\n\ndef get_numeric_value(char):\n    try:\n        return unicodedata.digit(char)\n    except (ValueError, TypeError, AttributeError):\n        return -1\n\ndef to_int(character, left_pos):\n    val = get_numeric_value(character)\n    if val >= 0 and val <= 9:\n        return val\n    raise CheckDigitException(f\"Invalid Character[{left_pos}] = '{character}'\")\n\nclass LuhnCheckDigit:\n    def __init__(self):\n        self.modulus = 10\n        self._position_weight = [2, 1]\n\n    def _weighted_value(self, char_value, left_pos, right_pos):\n        weight = self._position_weight[right_pos % 2]\n        weighted_val = char_value * weight\n        return (weighted_val - 9) if weighted_val > 9 else weighted_val\n\n    def calculate(self, code):\n        if is_blank_or_null(code):\n            raise CheckDigitException(\"Code is missing\")\n        modulus_result = self._calculate_modulus(code, False)\n        char_value = (self.modulus - modulus_result) % self.modulus\n        if 0 <= char_value <= 9:\n            return str(char_value)\n        raise CheckDigitException(f\"Invalid Check Digit Value ={char_value}\")\n\n    def is_valid(self, code):\n        if is_blank_or_null(code):\n            return False\n        try:\n            modulus_result = self._calculate_modulus(code, True)\n            return modulus_result == 0\n        except CheckDigitException:\n            return False\n\n    def _calculate_modulus(self, code, includes_check_digit):\n        total = 0\n        lth = len(code) + (0 if includes_check_digit else 1)\n        for i, char in enumerate(code):\n            left_pos = i + 1\n            right_pos = lth - i\n            char_val = to_int(char, left_pos)\n            total += self._weighted_value(char_val, left_pos, right_pos)\n        if total == 0:\n            raise CheckDigitException(\"Invalid code, sum is zero\")\n        return total % self.modulus\n\n_instance = LuhnCheckDigit()\n\ndef run(operation, data):\n    if operation == \"calculate\":\n        return _instance.calculate(data)\n    if operation == \"isValid\":\n        return _instance.is_valid(data)\n    raise ValueError(f\"Unknown operation: {operation}\")",
+  "explanation": "This Python module implements the LuhnCheckDigit algorithm by mirroring the Java structure. It handles the `ModulusCheckDigit` logic by abstracting the `weighted_value` calculation into the concrete `LuhnCheckDigit` class. Key technical details: 1) It uses `unicodedata.digit` to replicate Java's `Character.getNumericValue()`. To avoid AttributeError issues seen in some environments (like older GraalPy versions), a helper wrapper `get_numeric_value` is used, which returns -1 for non-digit inputs, allowing `to_int` to raise the correct `CheckDigitException` for non-digits, aligning exactly with Java requirements. 2) The `is_blank_or_null` function correctly replicates Java's trim-and-empty check using Python's `str.strip()`. 3) The `calculate` and `is_valid` entry points manage the `includesCheckDigit` flag correctly, ensuring the Luhn check loop operates correctly regardless of whether the check digit is present. 4) The `CheckDigitException` is defined as a standard Exception class to maintain interoperability.",
+  "metadata": {
+    "backend": "gemini_generate_content",
+    "model": "gemini-3.1-flash-lite",
+    "reasoning_effort": "low",
+    "provenance": "live_model",
+    "resolved_model": "gemini-3.1-flash-lite",
+    "response_id": "HAUPa6SjDqqv5NoPjYnj8Qg",
+    "usage": {
+      "input_tokens": 4991,
+      "output_tokens": 1089,
+      "thinking_tokens": 137,
+      "provider_usage": {
+        "promptTokenCount": 4991,
+        "candidatesTokenCount": 952,
+        "totalTokenCount": 6080,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4991
+          }
+        ],
+        "thoughtsTokenCount": 137,
+        "serviceTier": "standard"
+      }
+    },
+    "elapsed_seconds": 10.289
+  },
+  "raw_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"code\": \"import unicodedata\\n\\nclass CheckDigitException(Exception):\\n    pass\\n\\ndef is_blank_or_null(s):\\n    return s is None or len(s.strip()) == 0\\n\\ndef get_numeric_value(char):\\n    try:\\n        return unicodedata.digit(char)\\n    except (ValueError, TypeError, AttributeError):\\n        return -1\\n\\ndef to_int(character, left_pos):\\n    val = get_numeric_value(character)\\n    if val >= 0 and val <= 9:\\n        return val\\n    raise CheckDigitException(f\\\"Invalid Character[{left_pos}] = '{character}'\\\")\\n\\nclass LuhnCheckDigit:\\n    def __init__(self):\\n        self.modulus = 10\\n        self._position_weight = [2, 1]\\n\\n    def _weighted_value(self, char_value, left_pos, right_pos):\\n        weight = self._position_weight[right_pos % 2]\\n        weighted_val = char_value * weight\\n        return (weighted_val - 9) if weighted_val > 9 else weighted_val\\n\\n    def calculate(self, code):\\n        if is_blank_or_null(code):\\n            raise CheckDigitException(\\\"Code is missing\\\")\\n        modulus_result = self._calculate_modulus(code, False)\\n        char_value = (self.modulus - modulus_result) % self.modulus\\n        if 0 <= char_value <= 9:\\n            return str(char_value)\\n        raise CheckDigitException(f\\\"Invalid Check Digit Value ={char_value}\\\")\\n\\n    def is_valid(self, code):\\n        if is_blank_or_null(code):\\n            return False\\n        try:\\n            modulus_result = self._calculate_modulus(code, True)\\n            return modulus_result == 0\\n        except CheckDigitException:\\n            return False\\n\\n    def _calculate_modulus(self, code, includes_check_digit):\\n        total = 0\\n        lth = len(code) + (0 if includes_check_digit else 1)\\n        for i, char in enumerate(code):\\n            left_pos = i + 1\\n            right_pos = lth - i\\n            char_val = to_int(char, left_pos)\\n            total += self._weighted_value(char_val, left_pos, right_pos)\\n        if total == 0:\\n            raise CheckDigitException(\\\"Invalid code, sum is zero\\\")\\n        return total % self.modulus\\n\\n_instance = LuhnCheckDigit()\\n\\ndef run(operation, data):\\n    if operation == \\\"calculate\\\":\\n        return _instance.calculate(data)\\n    if operation == \\\"isValid\\\":\\n        return _instance.is_valid(data)\\n    raise ValueError(f\\\"Unknown operation: {operation}\\\")\",\n  \"explanation\": \"This Python module implements the LuhnCheckDigit algorithm by mirroring the Java structure. It handles the `ModulusCheckDigit` logic by abstracting the `weighted_value` calculation into the concrete `LuhnCheckDigit` class. Key technical details: 1) It uses `unicodedata.digit` to replicate Java's `Character.getNumericValue()`. To avoid AttributeError issues seen in some environments (like older GraalPy versions), a helper wrapper `get_numeric_value` is used, which returns -1 for non-digit inputs, allowing `to_int` to raise the correct `CheckDigitException` for non-digits, aligning exactly with Java requirements. 2) The `is_blank_or_null` function correctly replicates Java's trim-and-empty check using Python's `str.strip()`. 3) The `calculate` and `is_valid` entry points manage the `includesCheckDigit` flag correctly, ensuring the Luhn check loop operates correctly regardless of whether the check digit is present. 4) The `CheckDigitException` is defined as a standard Exception class to maintain interoperability.\"\n}",
+              "thoughtSignature": "EqMFCqAFAVjVB3s0CxEMt/8m7R6RFR4IMwMiO/iEWDzA/aSfBr/y74sZW8J8qDhQ6r9wIOwrD5wdgYVb0wsMC1AJp9+vYBd6LloBDDkpYJOc/4rOGiS2wHUMZeeg+MCwP3ell/Ioks75oni6pXR1notPIjG87Zq3DKZSfli96RQVlf2md43JfKGQUtgrurA45OAqaPTfLZm5Cxa8C5mS4Zdh/cpxCrW4qHN1DP9NDp3Ywboi0dnt0zMkRuXEH61kcEu4e67QQuOtUtedrBL8zBB6JU8wnjahsWKg9YkIXlDTyy2tOSQVvVTdIabF8UB8aHp7A64uaJn7Tq5zHzBmtPxbNNI8XT3TPHapY9ZCA9EQNXPeNQStoNgb06zqaopgBrYqAPIKFqBsxlrgGTII38Hrt6jqGH119CeX1xWxbs4WhA5f7aJ60xZZlkDrlf2GZTMAUHTHwITd9Ghfotm9Quxk3NAW6dQwn/xYzWE5oydgxrXD0A/6TEM1B8M8ILFZlK5/KAKDcu0v6fbX6tCMiFtmkyFXO28g67IXgk3oBdEPRa3VXy3h0rTsPwGnPOhdo80nrz+9g6oBsfeA0T85UlIhGSahHFsLb4IdsxIPSK8MlelocCMrSfENPrtk/A94GonMasIwYLyT9EbFLXmftXt36a5ZKL1xe7SiLusanzs5+spxVWkzZe/elsMxxpVJdUhymXRysxEIrb0dcBGPDpNW9+8ms75lZ6wKCT4+DQ3hcbnqNaszTT0V07faF+WNCKlLqoAt5THVYqmMC61gYfAwa9LDXo9T/tSU0Zwm0Ki5JEOFAgITldJ5BN10w8u58+JvLPcYBlmUr/ufpzUAcxg5Yl3rl4bJuP1bJVmcrtS2NZiSw6RcEN23jKAsVg8nkTFxMQBD"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 4991,
+      "candidatesTokenCount": 952,
+      "totalTokenCount": 6080,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4991
+        }
+      ],
+      "thoughtsTokenCount": 137,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "HAUPa6SjDqqv5NoPjYnj8Qg",
+    "usage": {
+      "input_tokens": 4991,
+      "output_tokens": 1089,
+      "thinking_tokens": 137,
+      "provider_usage": {
+        "promptTokenCount": 4991,
+        "candidatesTokenCount": 952,
+        "totalTokenCount": 6080,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4991
+          }
+        ],
+        "thoughtsTokenCount": 137,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

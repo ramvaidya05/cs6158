@@ -1,0 +1,59 @@
+[
+  {
+    "attempt": 0,
+    "accepted": true,
+    "model_summary": "This Python implementation translates the core behavior of Apache Commons CSV 1.10.0 by utilizing the standard `csv` module as an engine, wrapped to adhere to the requested interface and behavior. \n\n1. `parse_csv`: This function configures a standard `csv.reader` based on the provided configuration dictionary. It manually handles post-processing logic such as `trim` (cleaning whitespace), `null_string` conversion (mapping specific strings to `None`), and `ignore_empty_lines` (filtering rows that",
+    "runtimes": {
+      "cpython": {
+        "passed": 12,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [],
+              []
+            ]
+          }
+        }
+      },
+      "graal": {
+        "passed": 12,
+        "first_failure": {
+          "case": {
+            "id": "csv-v2-visible-promoted-001",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\n\r\n",
+            "config": {}
+          },
+          "expected": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": []
+          },
+          "actual": {
+            "id": "csv-v2-visible-promoted-001",
+            "status": "ok",
+            "value": [
+              [],
+              []
+            ]
+          }
+        }
+      }
+    }
+  }
+]
