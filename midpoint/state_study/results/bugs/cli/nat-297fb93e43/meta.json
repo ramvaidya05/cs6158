@@ -1,0 +1,24 @@
+{
+ "kind": "natural",
+ "subject": "cli",
+ "source_path": "evidence/20261118T003004Z-cli-v3-memory-8ca90532/trial-001/commons_cli/memory_off/attempts/00/candidate.py",
+ "sha256": "297fb93e4354f0a7328ce38549e4b011f4fb93f94ab3653029b8a43e7b6e4e66",
+ "visible_pass": 59,
+ "visible_total": 75,
+ "holdout_pass": 8,
+ "holdout_total": 12,
+ "full_pass": false,
+ "visible_all": false,
+ "statuses": {
+  "ok": 87
+ },
+ "repair_reference": "evidence/20261118T003004Z-cli-v3-memory-8ca90532/trial-001/commons_cli/memory_off/attempts/01/candidate.py",
+ "fault_functions": [
+  "CommandLine.hasOption",
+  "CommandLine.resolveOption",
+  "Option.__init__",
+  "Options.addOption",
+  "ParseException.__init__",
+  "ParseException.wrap"
+ ]
+}

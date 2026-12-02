@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-016-AOR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-016-AOR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "e0bb0e3066399aa4",
+  "prompt_chars": 13678,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4368,
+   "output_tokens": 1289,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4368,
+    "candidatesTokenCount": 1289,
+    "totalTokenCount": 5657,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4368
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.016,
+  "explanation": "Fixed the weight array indexing by changing right_pos % 2 to (right_pos - 1) % 2, aligning with Java's `POSITION_WEIGHT[rightPos % 2]` where rightPos starts counting from 1 downwards."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 30,
+  "holdout_pass": 74,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

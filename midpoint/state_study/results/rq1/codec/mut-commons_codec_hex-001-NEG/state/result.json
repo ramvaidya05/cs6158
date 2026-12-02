@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-001-NEG",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-001-NEG/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "a944b1847fb491fd",
+  "prompt_chars": 10223,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3413,
+   "output_tokens": 1092,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3413,
+    "candidatesTokenCount": 1092,
+    "totalTokenCount": 4505,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3413
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.044,
+  "explanation": "Fixed the logic in run method where the operation check condition was reversed, causing encode requests to fall through or fail. Implemented all required Java Hex helper methods separately."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

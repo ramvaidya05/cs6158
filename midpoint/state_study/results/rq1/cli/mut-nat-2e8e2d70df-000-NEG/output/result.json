@@ -1,0 +1,50 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-000-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-000-NEG/output",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "1331472513c52304",
+  "prompt_chars": 88820,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 24535,
+   "output_tokens": 6397,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 24535,
+    "candidatesTokenCount": 6397,
+    "totalTokenCount": 30932,
+    "cachedContentTokenCount": 20309,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 24535
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 20309
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 18.941,
+  "explanation": "The faithful translation of the Commons CLI 1.9.0 library to Python is provided, ensuring all method signatures, internal logic, and exception handling match the provided Java source. The repairs address the `MissingArgumentException` behavior by ensuring that `_checkRequiredArgs` is called at the beginning of `_handleOption` (to catch cases where the previous option expected an argument but didn't get one) and at the end of the `parse` method (to catch cases where the final option expected an argument). Reference identity is preserved through option cloning in the parser, and the `CommandLine` results remain ordered as required."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

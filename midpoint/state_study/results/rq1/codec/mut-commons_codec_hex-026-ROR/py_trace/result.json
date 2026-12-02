@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-026-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-026-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "6867b4a0522587d6",
+  "prompt_chars": 9821,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3336,
+   "output_tokens": 1372,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3336,
+    "candidatesTokenCount": 1372,
+    "totalTokenCount": 4708,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3336
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.084,
+  "explanation": "Translates Apache Commons Codec Hex class methods faithfully into Python, providing decodeHex, encodeHex, encodeHexString, and run with proper handling of case, odd lengths, and Unicode digits."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 19,
+  "visible_total": 21,
+  "holdout_pass": 107,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 116,
+   "exception": 15
+  }
+ }
+}

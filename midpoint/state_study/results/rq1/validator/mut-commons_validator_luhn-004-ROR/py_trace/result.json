@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-004-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-004-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "001fede72eeb4bd1",
+  "prompt_chars": 10611,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3208,
+   "output_tokens": 1265,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3208,
+    "candidatesTokenCount": 1265,
+    "totalTokenCount": 4473,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3208
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.88,
+  "explanation": "Corrected the operation dispatch in `run` where 'calculate' and 'isValid' branches were swapped, causing isValid calls to fall through or invoke calculate."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-016-AOR",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-016-AOR/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "248e27c06e93720c",
+  "prompt_chars": 13656,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4119,
+   "output_tokens": 1281,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4119,
+    "candidatesTokenCount": 1281,
+    "totalTokenCount": 5400,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4119
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.256,
+  "explanation": "Fixed the POSITION_WEIGHT array indexing in LuhnCheckDigit.weighted_value from right_pos // 2 to (right_pos - 1) % 2 to correctly map the Java array lookups."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 30,
+  "holdout_pass": 74,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

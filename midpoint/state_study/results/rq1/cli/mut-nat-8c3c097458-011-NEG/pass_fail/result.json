@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-011-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-011-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "cef0751203d9c044",
+  "prompt_chars": 91150,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 25227,
+   "output_tokens": 7139,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 25227,
+    "candidatesTokenCount": 7139,
+    "totalTokenCount": 32366,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 25227
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.829,
+  "explanation": "Fixed stripLeadingHyphens behavior where it incorrectly stripped 2 chars even when starting with a single hyphen, corrected Option.getKey() return value logic to favor short option if present, fixed Options.addOption to return self correctly (and support method chaining in tests), and implemented correct getValue behavior on Option."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

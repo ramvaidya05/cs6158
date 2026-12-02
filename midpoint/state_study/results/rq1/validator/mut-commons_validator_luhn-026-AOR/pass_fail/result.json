@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-026-AOR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-026-AOR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "b0d87c3a4aaec3a1",
+  "prompt_chars": 8784,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2652,
+   "output_tokens": 1264,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2652,
+    "candidatesTokenCount": 1264,
+    "totalTokenCount": 3916,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2652
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.079,
+  "explanation": "Corrected the calculate_modulus check for total == 0, aligning with Apache Commons Validator's ModulusCheckDigit where valid codes can naturally result in a total sum whose modulus is zero without throwing a sum-is-zero exception during calculation."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 26,
+  "visible_total": 30,
+  "holdout_pass": 126,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 14,
+   "ok": 146
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-297fb93e43",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/nat-297fb93e43/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "902ccf232ed49451",
+  "prompt_chars": 97486,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27677,
+   "output_tokens": 6576,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27677,
+    "candidatesTokenCount": 6576,
+    "totalTokenCount": 34253,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27677
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.905,
+  "explanation": "Fixed recursion error in CommandLine.hasOption when checking options without infinite loops, correctly handled string conversions for option checking, and ensured robust handling of Option and OptionGroup objects."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

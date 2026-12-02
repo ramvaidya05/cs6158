@@ -1,0 +1,29 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-015-NULL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "56ea2135b641d23c",
+ "prompt_chars": 86575,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 23563,
+  "output_tokens": 7305,
+  "thinking_tokens": 188,
+  "provider_usage": {
+   "promptTokenCount": 23563,
+   "candidatesTokenCount": 7117,
+   "totalTokenCount": 30868,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 23563
+    }
+   ],
+   "thoughtsTokenCount": 188,
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.971,
+ "explanation": "Corrected DefaultParser._handleToken to check for token is not None instead of truthiness, allowing empty strings to be properly parsed as option arguments."
+}

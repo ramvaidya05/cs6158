@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-019-ROR/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "d817e41ccc1e05ea",
+ "prompt_chars": 102389,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28998,
+  "output_tokens": 7113,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28998,
+   "candidatesTokenCount": 7113,
+   "totalTokenCount": 36111,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28998
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.286,
+ "explanation": "Corrected DefaultParser._handleLongOptionWithEqual where len(matchingOpts) != 0 was incorrectly checking for non-empty instead of empty options list."
+}

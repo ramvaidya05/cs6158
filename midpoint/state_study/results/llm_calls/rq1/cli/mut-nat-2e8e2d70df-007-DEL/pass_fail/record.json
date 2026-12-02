@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-007-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6c6012fa94ee422a",
+ "prompt_chars": 88357,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24289,
+  "output_tokens": 6123,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24289,
+   "candidatesTokenCount": 6123,
+   "totalTokenCount": 30412,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24289
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.282,
+ "explanation": "Fixed required options updating logic inside DefaultParser._handleOption by invoking self._updateRequiredOptions(copy_opt) so that required options and required option groups are tracked properly during parsing."
+}

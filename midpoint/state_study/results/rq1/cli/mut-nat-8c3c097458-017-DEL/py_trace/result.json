@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-017-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-017-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "3fe2f8722453166c",
+  "prompt_chars": 104289,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29745,
+   "output_tokens": 7144,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29745,
+    "candidatesTokenCount": 7144,
+    "totalTokenCount": 36889,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29745
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.23,
+  "explanation": "Corrected the handling of unknown tokens in DefaultParser._handleUnknownToken to add non-options to cmd args even when stopAtNonOption is false (unless they are unrecognized options starting with -), which correctly passes the failing tests for visible-legacy options and positional arguments."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-009-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-009-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "63ff4feec883ddb8",
+  "prompt_chars": 17123,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 6044,
+   "output_tokens": 1267,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 6044,
+    "candidatesTokenCount": 1267,
+    "totalTokenCount": 7311,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 6044
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.892,
+  "explanation": "Fixed the NameError in calculate by properly defining `char_value` using the Java ModulusCheckDigit formula before calling `to_check_digit`."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

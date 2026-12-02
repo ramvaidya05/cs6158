@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-011-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-011-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "792ab882a00f77b5",
+  "prompt_chars": 12046,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4119,
+   "output_tokens": 1106,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4119,
+    "candidatesTokenCount": 1106,
+    "totalTokenCount": 5225,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4119
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.693,
+  "explanation": "Fixed the `while j <= length:` loop condition in `decode_hex` to `while j < length:` to avoid an IndexError when processing even-length strings."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

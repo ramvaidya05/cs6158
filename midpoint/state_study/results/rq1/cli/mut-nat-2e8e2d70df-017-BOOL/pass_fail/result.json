@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-017-BOOL",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-017-BOOL/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "9005958a8f859311",
+  "prompt_chars": 84787,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 23022,
+   "output_tokens": 6303,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 23022,
+    "candidatesTokenCount": 6303,
+    "totalTokenCount": 29325,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 23022
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.41,
+  "explanation": "Fixed handling of '--' token inside DefaultParser to properly set skipParsing to True instead of False, corrected skipParsing state reset when encountering '--', and ensured OptionGroup required options checking matches Java behavior."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

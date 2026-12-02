@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-003-ROR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-003-ROR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ff3bb7f57847bc2d",
+  "prompt_chars": 9465,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2848,
+   "output_tokens": 1280,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2848,
+    "candidatesTokenCount": 1280,
+    "totalTokenCount": 4128,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2848
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.744,
+  "explanation": "Fixed the `_is_blank_or_null` boundary check loop condition (`start <= end` to `start < end`) which caused an `IndexError` on empty strings when trying to index `chars[start]`."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

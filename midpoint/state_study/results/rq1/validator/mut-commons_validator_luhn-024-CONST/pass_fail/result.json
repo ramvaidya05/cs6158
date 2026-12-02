@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-024-CONST",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-024-CONST/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "fe07a6fd38c929d7",
+  "prompt_chars": 8693,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2621,
+   "output_tokens": 1260,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2621,
+    "candidatesTokenCount": 1260,
+    "totalTokenCount": 3881,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2621
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.743,
+  "explanation": "Fixed is_valid modulus_result check to expect 0 instead of 1, conforming to Apache Commons Validator Luhn algorithm implementation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

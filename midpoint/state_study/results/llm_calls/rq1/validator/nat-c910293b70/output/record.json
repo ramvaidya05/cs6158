@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/nat-c910293b70/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "d9c0177780992ebd",
+ "prompt_chars": 7553,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2113,
+  "output_tokens": 823,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2113,
+   "candidatesTokenCount": 823,
+   "totalTokenCount": 2936,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2113
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 1.986,
+ "explanation": "Updated `java_is_digit` and `java_get_numeric_value` to correctly recognize full-width digits and Arabic-Indic digits using `unicodedata`, matching Java's Character.isDigit and Character.getNumericValue semantics, which fixes the failing tests for unicode digits."
+}

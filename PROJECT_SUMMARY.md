@@ -43,3 +43,7 @@ Execution-guided repair helped failing translations in these small studies. Retr
 **Maintenance:** update this file after meaningful implementation, experiment, or plan changes. Replace outdated status instead of appending a diary; keep it short and link detailed evidence. Updating the summary date does not imply new experiments ran.
 
 [Failure taxonomy and evidence](midpoint/FAILURE_TAXONOMY.md).
+
+## Submission report integration
+
+The updated [five-page report](midpoint/FINAL_REPORT.md) incorporates the CLI v4 results and distinguishes full-task success from case accuracy. [Report comparison](midpoint/REPORT_COMPARISON.md) records agreement and additions. See the [submission checklist](midpoint/SUBMISSION_CHECKLIST.md) for validation scope and remaining format decisions.

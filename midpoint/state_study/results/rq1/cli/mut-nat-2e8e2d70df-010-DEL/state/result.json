@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-010-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-010-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "46a86e0e456ef8bd",
+  "prompt_chars": 100172,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28696,
+   "output_tokens": 6126,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28696,
+    "candidatesTokenCount": 6126,
+    "totalTokenCount": 34822,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28696
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.099,
+  "explanation": "Fixed Option.getValue() and Option.getValues() to return None when there are no values on the template option definition itself (since parsed options are cloned copies, calling getValue() on the unparsed template option object should return None). Also properly cloned values list during Option.clone()."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

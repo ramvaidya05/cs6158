@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-008-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-008-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5945fe1d9ea2c027",
+  "prompt_chars": 99989,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28267,
+   "output_tokens": 7107,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28267,
+    "candidatesTokenCount": 7107,
+    "totalTokenCount": 35374,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28267
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.927,
+  "explanation": "Fixed DefaultParser constructor to properly capture the allowPartialMatching flag passed as an argument instead of hardcoding it, ensuring _getMatchingLongOptions correctly respects this option."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

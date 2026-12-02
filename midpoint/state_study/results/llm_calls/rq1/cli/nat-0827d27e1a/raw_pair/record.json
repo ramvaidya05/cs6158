@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/cli/nat-0827d27e1a/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "bb7b1962fb727bb6",
+ "prompt_chars": 108151,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 30806,
+  "output_tokens": 7979,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 30806,
+   "candidatesTokenCount": 7979,
+   "totalTokenCount": 38785,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 30806
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 14.413,
+ "explanation": "Corrected OptionValidator ADDITIONAL_LONG_CHARS to be a tuple of single-character strings rather than a string containing a hyphen which caused incorrect iteration behavior. Fixed Options return chaining / return value behavior to satisfy the expected call trace."
+}

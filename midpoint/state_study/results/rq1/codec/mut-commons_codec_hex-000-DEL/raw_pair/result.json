@@ -1,0 +1,51 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-000-DEL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-000-DEL/raw_pair",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "788c06957505d28e",
+  "prompt_chars": 12737,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4426,
+   "output_tokens": 1740,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4426,
+    "candidatesTokenCount": 1740,
+    "totalTokenCount": 6166,
+    "cachedContentTokenCount": 1956,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4426
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1956
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 18.753,
+  "explanation": "The Python module faithfully translates the Java Hex class. \n\nKey features:\n1. **Structure**: Follows the `Hex` class structure with method-by-method translation.\n2. **Decoding**: `decode_hex` takes a string, converts it into UTF-16 code units (simulating Java's char array behavior), and handles the 2-character to 1-byte logic. It correctly raises `ValueError` for odd lengths.\n3. **Encoding**: `encode_hex_string` converts a byte list to a hex string, allowing for case selection via the `lower` parameter.\n4. **Character.digit**: The `to_digit` method mimics Java's `Character.digit(ch, 16)`. It supports standard ASCII hex digits, full-width hex digits, and various Unicode decimal digit blocks as per the provided `_DECIMAL_BASES` and requirements.\n5. **Portability**: It uses only standard library functionality and handles UTF-16 surrogate pairs manually to ensure behavior parity between Python's variable-width characters and Java's fixed-width UTF-16 characters (important for the index tracking in error messages)."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

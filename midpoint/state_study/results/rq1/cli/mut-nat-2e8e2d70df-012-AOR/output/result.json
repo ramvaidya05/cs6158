@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-012-AOR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-012-AOR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "67fb35cdf5ce8abc",
+  "prompt_chars": 95095,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26857,
+   "output_tokens": 6105,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26857,
+    "candidatesTokenCount": 6105,
+    "totalTokenCount": 32962,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26857
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.187,
+  "explanation": "Fixed string concatenation type error inside MissingOptionException where '-' was attempted between strings."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-016-ROR/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "39ea1ebd282167ab",
+ "prompt_chars": 96745,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 27175,
+  "output_tokens": 6246,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 27175,
+   "candidatesTokenCount": 6246,
+   "totalTokenCount": 33421,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 27175
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.423,
+ "explanation": "Corrected long option handling in DefaultParser to strip leading hyphens before calling matching and lookup methods, exactly matching Java's DefaultParser behavior."
+}

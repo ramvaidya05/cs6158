@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-026-AOR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-026-AOR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "068bf7960b6b3ba8",
+  "prompt_chars": 15127,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 5471,
+   "output_tokens": 1278,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 5471,
+    "candidatesTokenCount": 1278,
+    "totalTokenCount": 6749,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5471
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.866,
+  "explanation": "Corrected POSITION_WEIGHT array to match Java's {2, 1} pattern matching rightPos % 2 indexing, and corrected check digit calculation to (modulus - modulusResult) % modulus."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 30,
+  "holdout_pass": 74,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

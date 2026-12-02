@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-015-CONST/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "9e2ed929be07c250",
+ "prompt_chars": 14082,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4408,
+  "output_tokens": 1287,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4408,
+   "candidatesTokenCount": 1287,
+   "totalTokenCount": 5695,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4408
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.928,
+ "explanation": "Fixed the `_to_utf16_chars` index range error by ensuring proper loop bounds for parsing UTF-16-BE bytes into characters."
+}

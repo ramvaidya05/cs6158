@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-000-DEL/output",
+ "model": "gemini-3-flash-preview",
+ "prompt_sha256_16": "ed15d536f8c63c93",
+ "prompt_chars": 12170,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3716,
+  "output_tokens": 1457,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3716,
+   "candidatesTokenCount": 1457,
+   "totalTokenCount": 5173,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3716
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3-flash-preview",
+ "elapsed": 13.265,
+ "explanation": "The translation fixes several issues found in the provided module: \n1.  **Corrected Variable Name**: In `weighted_value`, the variable `weighted` was renamed to `weighted_val` to avoid the `NameError` identified in tests.\n2.  **Faithful Inheritance**: Restructured the classes to match Java's `LuhnCheckDigit` extending `ModulusCheckDigit`. All logic from the abstract Java class (sumDigits, calculate, isValid, toInt, toCheckDigit) is implemented in the Python equivalent.\n3.  **UTF-16 Character Handling**: Re-implemented `_to_utf16_chars` to ensure that string indexing behaves like Java's UTF-16 char indexing for surrogate pairs.\n4.  **Java Numeric Conversion**: Implemented `_java_get_numeric_value` to match Java's `Character.getNumericValue()`, ensuring Unicode digits are handled correctly.\n5.  **Blank/Null logic**: Updated `_is_blank_or_null` to match `GenericValidator.isBlankOrNull` by checking if the input is None or if the trimmed length is 0.\n6.  **Exception Handling**: The `run` function correctly routes 'calculate' and 'isValid' requests, translating Java `CheckDigitException` (represented as `ValueError` here) into the appropriate return behavior (raising for `calculate`, returning `False` for `isValid`)."
+}

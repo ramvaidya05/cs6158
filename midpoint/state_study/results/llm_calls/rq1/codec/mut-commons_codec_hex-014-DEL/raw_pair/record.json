@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-014-DEL/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "de30c547552b7254",
+ "prompt_chars": 12990,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4502,
+  "output_tokens": 1097,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4502,
+   "candidatesTokenCount": 1097,
+   "totalTokenCount": 5599,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4502
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.458,
+ "explanation": "Fixed NameError in _to_digit by properly computing the digit using _character_digit_radix_16."
+}

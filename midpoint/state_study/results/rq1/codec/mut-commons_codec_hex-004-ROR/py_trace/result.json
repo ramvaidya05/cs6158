@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-004-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-004-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "56ca188081887d6b",
+  "prompt_chars": 9837,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3347,
+   "output_tokens": 1105,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3347,
+    "candidatesTokenCount": 1105,
+    "totalTokenCount": 4452,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3347
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.539,
+  "explanation": "Corrected the operation check condition in the run method so that 'encode' correctly invokes encode_hex_string instead of falling through to decode."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

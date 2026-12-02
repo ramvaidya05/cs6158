@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-004-CONST/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "bcdddd0fa6f9d356",
+ "prompt_chars": 104198,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 29633,
+  "output_tokens": 7134,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 29633,
+   "candidatesTokenCount": 7134,
+   "totalTokenCount": 36767,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29633
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.787,
+ "explanation": "Corrected Option constructor default argCount from -2 to -1 (UNINITIALIZED) so that non-argument options correctly initialize with UNINITIALIZED instead of UNLIMITED_VALUES."
+}

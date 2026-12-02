@@ -1,0 +1,1598 @@
+[
+  {
+    "id": "cli-trace-held-00",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "first-071158210",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "tail"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "hasOption",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-01",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "first-182219668",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "tail"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValue",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-02",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "first-654417452",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "tail"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValues",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-03",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "first-136318191",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-136318191-new"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "hasOption",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-04",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "first-116715098",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-116715098-new"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValue",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-05",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "first-860104673",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-860104673-new"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValues",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-06",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-549020117",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "tail"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "hasOption",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-07",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-083502071",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "tail"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValue",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-08",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-111705878",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "tail"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValues",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-09",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-318120599",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-318120599-new"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "hasOption",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-10",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-342994699",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-342994699-new"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValue",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-trace-held-11",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-182670184",
+            "--",
+            "first-tail"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first-182670184-new"
+          ],
+          false
+        ],
+        "save": "second"
+      },
+      {
+        "op": "call",
+        "on": "second",
+        "method": "getOptionValues",
+        "args": [
+          "--output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "never-registered"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-009-NEG/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "e8eb68131a586546",
+ "prompt_chars": 90143,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24884,
+  "output_tokens": 6923,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24884,
+   "candidatesTokenCount": 6923,
+   "totalTokenCount": 31807,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24884
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.428,
+ "explanation": "Fixed DefaultParser._handleUnknownToken behavior regarding stopAtNonOption and skipParsing to correctly mirror Java Commons CLI 1.9.0 behavior."
+}

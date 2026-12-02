@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-021-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-021-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "cc436a7e528fbfed",
+  "prompt_chars": 13786,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4314,
+   "output_tokens": 1269,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4314,
+    "candidatesTokenCount": 1269,
+    "totalTokenCount": 5583,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4314
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.858,
+  "explanation": "Fixed the `_java_decimal_portable` helper function by properly defining `value = ord(character)` before checking it against the base values, resolving the NameError."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

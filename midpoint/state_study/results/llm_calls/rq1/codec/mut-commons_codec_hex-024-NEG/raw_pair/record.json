@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-024-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "1dd41e05d017d9aa",
+ "prompt_chars": 10383,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3578,
+  "output_tokens": 1597,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3578,
+   "candidatesTokenCount": 1597,
+   "totalTokenCount": 5175,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3578
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.979,
+ "explanation": "Corrected the run function operation conditional check from 'not operation == 'decode'' to 'operation == 'decode'', and properly implemented Hex methods matching the Java Hex class including explicit DecoderException and correct argument dispatching."
+}

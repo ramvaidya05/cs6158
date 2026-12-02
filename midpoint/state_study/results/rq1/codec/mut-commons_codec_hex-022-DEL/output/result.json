@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-022-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-022-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "f1b2fb5aaaaaf1e2",
+  "prompt_chars": 11456,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3893,
+   "output_tokens": 1100,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3893,
+    "candidatesTokenCount": 1100,
+    "totalTokenCount": 4993,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3893
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.446,
+  "explanation": "Fixed the missing 'out' list initialization in encode_hex_string so that encoding runs correctly for empty and non-empty byte arrays."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

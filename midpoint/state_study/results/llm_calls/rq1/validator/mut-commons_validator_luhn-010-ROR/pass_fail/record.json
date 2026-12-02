@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-010-ROR/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "721b2ea8fa5ff728",
+ "prompt_chars": 8867,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2685,
+  "output_tokens": 1268,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2685,
+   "candidatesTokenCount": 1268,
+   "totalTokenCount": 3953,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2685
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.966,
+ "explanation": "Fixed `to_int` digit validation logic where the previous implementation incorrectly raised an error for valid digits due to inverted conditional logic on `unicodedata.category` / `_java_decimal_portable` checks."
+}

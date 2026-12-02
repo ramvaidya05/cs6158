@@ -1,0 +1,43 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-017-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-017-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5b810c8c2bbf7f1e",
+  "prompt_chars": 10381,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3625,
+   "output_tokens": 1281,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3625,
+    "candidatesTokenCount": 1281,
+    "totalTokenCount": 4906,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3625
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.154,
+  "explanation": "Corrected string to code-unit conversion issue by iterating directly over standard characters instead of surrogate-splitting standard ASCII characters improperly, aligning decoding and encoding behavior with Java's Hex methods."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 0,
+  "visible_total": 21,
+  "holdout_pass": 0,
+  "holdout_total": 110,
+  "statuses": {
+   "load_error": 131
+  }
+ }
+}

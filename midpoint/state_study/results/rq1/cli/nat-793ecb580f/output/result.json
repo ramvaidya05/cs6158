@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-793ecb580f",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/nat-793ecb580f/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "a8a7990363fe747a",
+  "prompt_chars": 100417,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28437,
+   "output_tokens": 7343,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28437,
+    "candidatesTokenCount": 7343,
+    "totalTokenCount": 35780,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28437
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.249,
+  "explanation": "Fixed recursion in CommandLine.hasOption when checking options not contained in the processed options list, and corrected Options.getRequiredOptions and CommandLine options resolution to strictly follow the Java reference implementation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

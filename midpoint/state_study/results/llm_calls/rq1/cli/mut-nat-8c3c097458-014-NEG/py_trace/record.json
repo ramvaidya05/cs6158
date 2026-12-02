@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-014-NEG/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "1b343acb7e186ef7",
+ "prompt_chars": 95038,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 26272,
+  "output_tokens": 7124,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 26272,
+   "candidatesTokenCount": 7124,
+   "totalTokenCount": 33396,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 26272
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.938,
+ "explanation": "Fixed the logic in DefaultParser._getLongPrefix where it checked `not self.options.hasLongOption(prefix)` instead of `self.options.hasLongOption(prefix)`. This caused the parser to fail when matching long prefix options correctly."
+}

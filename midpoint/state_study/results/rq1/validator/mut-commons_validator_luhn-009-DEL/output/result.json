@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-009-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-009-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "4ffc00bbc413db5e",
+  "prompt_chars": 11337,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3465,
+   "output_tokens": 1262,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3465,
+    "candidatesTokenCount": 1262,
+    "totalTokenCount": 4727,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3465
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.778,
+  "explanation": "Fixed the calculate method where char_value was not bound before being referenced, mirroring the Java formula (modulus - modulusResult) % modulus."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

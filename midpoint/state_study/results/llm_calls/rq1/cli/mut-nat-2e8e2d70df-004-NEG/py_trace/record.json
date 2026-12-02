@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-004-NEG/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "eedb43d77711d170",
+ "prompt_chars": 94777,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 26619,
+  "output_tokens": 6131,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 26619,
+   "candidatesTokenCount": 6131,
+   "totalTokenCount": 32750,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 26619
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.073,
+ "explanation": "Fixed the OptionValidator validation logic to correctly check option length (len(option) == 0 rather than len(option) != 0) so that single-character options like 'v' are validated successfully."
+}

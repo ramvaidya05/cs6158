@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-006-ROR/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "8be2a6ee7148e691",
+ "prompt_chars": 9537,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3254,
+  "output_tokens": 1044,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3254,
+   "candidatesTokenCount": 1044,
+   "totalTokenCount": 4298,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3254
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.797,
+ "explanation": "Corrected the logic in toDigit to properly validate hexadecimal digits, raise ValueError on invalid characters like 'z', and properly parse standard and full-width hex characters matching Java's Character.digit behavior."
+}

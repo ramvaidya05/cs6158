@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-012-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-012-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "e617e8945e98da86",
+  "prompt_chars": 12371,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3683,
+   "output_tokens": 1258,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3683,
+    "candidatesTokenCount": 1258,
+    "totalTokenCount": 4941,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3683
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.822,
+  "explanation": "Fixed UnboundLocalError in calculate_modulus by properly initializing total = 0 before the loop."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

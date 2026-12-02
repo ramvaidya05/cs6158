@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-009-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-009-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "09eb76f206f71eee",
+  "prompt_chars": 98144,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27986,
+   "output_tokens": 7087,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27986,
+    "candidatesTokenCount": 7087,
+    "totalTokenCount": 35073,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27986
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.88,
+  "explanation": "Translated and fixed DefaultParser stopAtNonOption handling to match the Java Commons CLI implementation precisely."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

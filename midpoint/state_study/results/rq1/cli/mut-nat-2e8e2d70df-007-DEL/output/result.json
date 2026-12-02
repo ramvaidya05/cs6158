@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-007-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-007-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "10e664a7cb72e3a6",
+  "prompt_chars": 96754,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27548,
+   "output_tokens": 6128,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27548,
+    "candidatesTokenCount": 6128,
+    "totalTokenCount": 33676,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27548
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.067,
+  "explanation": "Fixed missing call to _updateRequiredOptions in DefaultParser._handleOption, which caused required options and option groups to not be tracked or checked properly during parsing."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

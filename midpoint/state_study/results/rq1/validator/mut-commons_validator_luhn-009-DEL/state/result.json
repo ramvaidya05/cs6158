@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-009-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-009-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ab6516dbd8bae379",
+  "prompt_chars": 13069,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3942,
+   "output_tokens": 1280,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3942,
+    "candidatesTokenCount": 1280,
+    "totalTokenCount": 5222,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3942
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.88,
+  "explanation": "Fixed the undefined `char_value` variable inside `calculate` by computing it correctly as `(self.MODULUS - modulus_result) % self.MODULUS` matching the Java logic."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

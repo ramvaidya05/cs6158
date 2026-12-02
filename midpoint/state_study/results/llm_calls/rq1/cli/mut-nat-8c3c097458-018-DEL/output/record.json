@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-018-DEL/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "d5523ba9ce7b2c03",
+ "prompt_chars": 98946,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28235,
+  "output_tokens": 7110,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28235,
+   "candidatesTokenCount": 7110,
+   "totalTokenCount": 35345,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28235
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.039,
+ "explanation": "Fixed the NameError in CommandLine._resolveOption where 'actual' was referenced before assignment by calling _Util.stripLeadingHyphens(opt)."
+}

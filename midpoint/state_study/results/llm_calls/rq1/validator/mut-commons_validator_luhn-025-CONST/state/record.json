@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-025-CONST/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "cff3a8db9c3d3536",
+ "prompt_chars": 10908,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3288,
+  "output_tokens": 1274,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3288,
+   "candidatesTokenCount": 1274,
+   "totalTokenCount": 4562,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3288
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.776,
+ "explanation": "Fixed weighted_value calculation in LuhnCheckDigit where weightedValue > 9 should subtract 9 instead of 10."
+}

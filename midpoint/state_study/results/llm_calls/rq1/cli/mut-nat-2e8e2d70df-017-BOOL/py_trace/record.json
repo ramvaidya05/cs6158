@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-017-BOOL/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "e13b4791240bbd1f",
+ "prompt_chars": 94282,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 26172,
+  "output_tokens": 6292,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 26172,
+   "candidatesTokenCount": 6292,
+   "totalTokenCount": 32464,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 26172
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.386,
+ "explanation": "Fixed handling of '--' token in DefaultParser where skipParsing was incorrectly set to False instead of True, corrected stopAtNonOption argument parameter sequence in parse method calls, and ensured proper option group selection validation."
+}

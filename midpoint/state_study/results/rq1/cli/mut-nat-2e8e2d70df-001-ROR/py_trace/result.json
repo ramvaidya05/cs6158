@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-001-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-001-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0de475fd3742bbe2",
+  "prompt_chars": 87287,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 23626,
+   "output_tokens": 6371,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 23626,
+    "candidatesTokenCount": 6371,
+    "totalTokenCount": 29997,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 23626
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.545,
+  "explanation": "Fixed `Options.getMatchingOptions` so that exact matches (even via short option or single prefix match size checking) do not trigger AmbiguousOptionException erroneously when partial matching resolves cleanly to a single option."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

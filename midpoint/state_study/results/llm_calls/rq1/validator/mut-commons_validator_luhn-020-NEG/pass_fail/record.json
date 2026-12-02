@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-020-NEG/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "1b15a2919e2769e0",
+ "prompt_chars": 8863,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2674,
+  "output_tokens": 1285,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2674,
+   "candidatesTokenCount": 1285,
+   "totalTokenCount": 3959,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2674
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.784,
+ "explanation": "Corrected the calculate method condition for checking blank or null inputs from `not _is_blank_or_null(code)` to `_is_blank_or_null(code)`, ensuring it properly throws an exception when the code is missing."
+}

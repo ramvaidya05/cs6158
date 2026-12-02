@@ -1,0 +1,51 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-000-DEL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-000-DEL/raw_pair",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "7c6a2ccba9d795a3",
+  "prompt_chars": 15053,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4753,
+   "output_tokens": 1674,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4753,
+    "candidatesTokenCount": 1674,
+    "totalTokenCount": 6427,
+    "cachedContentTokenCount": 1962,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4753
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1962
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 6.769,
+  "explanation": "The corrected Python code faithfully translates the logic of LuhnCheckDigit and its parent class ModulusCheckDigit from Apache Commons Validator 1.9.0. \n\nKey fixes and implementations include:\n1.  **Corrected Variable Name**: Fixed a `NameError` in `weighted_value` where `weighted` was used instead of `weighted_val`.\n2.  **Exception Handling**: The Java `CheckDigitException` is mirrored via a custom exception class. The `calculate` method maps this internal exception to a `ValueError` to satisfy the requirement of raising `ValueError` on calculation failure, while `isValid` catches it to return `False` as in the original Java code.\n3.  **GenericValidator.isBlankOrNull**: Implemented to simulate Java's `String.trim().length() == 0`, which removes all ASCII control characters and space (characters <= 0x20).\n4.  **UTF-16 and Numeric Conversion**: Python strings are handled normally as they correctly represent characters. `_java_get_numeric_value` is used to mimic `Character.getNumericValue` specifically for digit characters.\n5.  **Calculate Modulus Logic**: The positional weighting logic (using `leftPos` and `rightPos`) is maintained exactly as in the Java source, ensuring that the digit doubling for Luhn happens at the correct positions (even positions from the right, starting with the check digit index).\n6.  **Sum is Zero Check**: The logic specifically checks if the total sum is zero and raises an exception, which is a specific requirement in the Java source for modulus-based check digits."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 28,
+  "visible_total": 30,
+  "holdout_pass": 129,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 15,
+   "ok": 145
+  }
+ }
+}

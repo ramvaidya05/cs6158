@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-009-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-009-NEG/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ec5ea7e06cb7f74c",
+  "prompt_chars": 104499,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29845,
+   "output_tokens": 7113,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29845,
+    "candidatesTokenCount": 7113,
+    "totalTokenCount": 36958,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29845
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.925,
+  "explanation": "Fixed DefaultParser._handleUnknownToken stopAtNonOption logic to match Java correctly, making sure that when stopAtNonOption is false, unknown tokens are treated as non-options and parsing continues."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

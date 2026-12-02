@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-006-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-006-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "2abac0eff1e5fde1",
+  "prompt_chars": 8858,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2681,
+   "output_tokens": 1281,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2681,
+    "candidatesTokenCount": 1281,
+    "totalTokenCount": 3962,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2681
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.88,
+  "explanation": "Fixed the modulusResult check in is_valid to expect 0 instead of != 0, matching the Java implementation where valid means the total modulo modulus is 0."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

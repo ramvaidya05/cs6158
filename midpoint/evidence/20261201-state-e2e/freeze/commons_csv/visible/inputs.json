@@ -1,0 +1,156 @@
+[
+  {
+    "id": "csv-v2-visible-promoted-013",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": " a ,\" b \"",
+    "config": {
+      "trim": true
+    }
+  },
+  {
+    "id": "csv-v2-visible-promoted-022",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "a",
+    "config": {
+      "quote_mode": "UNKNOWN"
+    }
+  },
+  {
+    "id": "csv-v2-visible-promoted-026",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a,b",
+        "say \"hi\"",
+        ""
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "csv-v2-visible-promoted-027",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a\nb",
+        "c\rd"
+      ]
+    ],
+    "config": {}
+  },
+  {
+    "id": "csv-v2-visible-promoted-030",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "config": {
+      "quote_mode": "ALL"
+    }
+  },
+  {
+    "id": "csv-v2-visible-promoted-031",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        null,
+        "",
+        "x"
+      ]
+    ],
+    "config": {
+      "quote_mode": "ALL_NON_NULL",
+      "null_string": "N"
+    }
+  },
+  {
+    "id": "csv-v2-visible-promoted-032",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "12",
+        "x"
+      ]
+    ],
+    "config": {
+      "quote_mode": "NON_NUMERIC"
+    }
+  },
+  {
+    "id": "csv-v2-visible-promoted-057",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        null,
+        "x\ny",
+        ""
+      ]
+    ],
+    "config": {
+      "quote_mode": "ALL",
+      "null_string": "N",
+      "record_separator": "\r"
+    }
+  },
+  {
+    "id": "csv-v2-visible-escape-110",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "left\\nright,end",
+    "config": {
+      "escape": "\\"
+    }
+  },
+  {
+    "id": "csv-v2-visible-escape-102",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "left\\fright,end",
+    "config": {
+      "escape": "\\"
+    }
+  },
+  {
+    "id": "csv-v2-visible-escape-44",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "left\\,right,end",
+    "config": {
+      "escape": "\\"
+    }
+  },
+  {
+    "id": "csv-v2-visible-escape-utf16-output",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        "data",
+        "tail"
+      ]
+    ],
+    "config": {
+      "escape": "\ud83d\ude00"
+    }
+  },
+  {
+    "id": "csv-v2-visible-quoted-terminal-escape",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"payload\\",
+    "config": {
+      "escape": "\\"
+    }
+  }
+]

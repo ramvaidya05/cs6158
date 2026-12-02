@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-016-AOR/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6437108ba35c4b11",
+ "prompt_chars": 11985,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3673,
+  "output_tokens": 1271,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3673,
+   "candidatesTokenCount": 1271,
+   "totalTokenCount": 4944,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3673
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.936,
+ "explanation": "Fixed the weight index calculation from right_pos // 2 to right_pos % 2 to properly align with Apache Commons Validator POSITION_WEIGHT array size of 2."
+}

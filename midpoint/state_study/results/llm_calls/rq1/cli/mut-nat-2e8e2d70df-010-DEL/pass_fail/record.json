@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-010-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "9dcaf34503c301bf",
+ "prompt_chars": 89044,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24506,
+  "output_tokens": 6313,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24506,
+   "candidatesTokenCount": 6313,
+   "totalTokenCount": 30819,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24506
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.369,
+ "explanation": "Fixed Option.clone to perform a deep copy of the option's values list so that cloned options do not share the reference to the original Option's value collection, ensuring that multiple parses or references update independently as expected by the Apache Commons CLI design."
+}

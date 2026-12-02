@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-022-DEL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6c1839a854a8df19",
+ "prompt_chars": 12807,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4247,
+  "output_tokens": 1097,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4247,
+   "candidatesTokenCount": 1097,
+   "totalTokenCount": 5344,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4247
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.489,
+ "explanation": "Added the missing initialization of the `out` list variable inside `encode_hex_string` to fix the NameError."
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-018-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-018-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "a5e2c41c0cb27d6d",
+  "prompt_chars": 100832,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28684,
+   "output_tokens": 7095,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28684,
+    "candidatesTokenCount": 7095,
+    "totalTokenCount": 35779,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28684
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.979,
+  "explanation": "Fixed missing 'actual' variable reference in CommandLine._resolveOption by correctly utilizing _Util.stripLeadingHyphens(opt)."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

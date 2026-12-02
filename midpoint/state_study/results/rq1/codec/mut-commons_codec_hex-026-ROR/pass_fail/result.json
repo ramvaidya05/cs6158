@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-026-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-026-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "74bb5d3ea54ff64c",
+  "prompt_chars": 8806,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3015,
+   "output_tokens": 1146,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3015,
+    "candidatesTokenCount": 1146,
+    "totalTokenCount": 4161,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3015
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.826,
+  "explanation": "Corrected the run method logic where the decode branch was bypassed due to incorrect string comparison, and aligned methods to accurately mirror Apache Commons Codec 1.22.1 Hex behavior."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "injected",
+ "subject": "codec",
+ "base": "translations/commons_codec_hex.py",
+ "op": "AOR",
+ "fault_function": "_character_digit_radix_16",
+ "fault_line": 25,
+ "score": {
+  "visible_pass": 17,
+  "visible_total": 21,
+  "holdout_pass": 85,
+  "holdout_total": 110,
+  "full_pass": false,
+  "visible_all": false,
+  "failing_visible_ids": [
+   "codec-visible-008",
+   "codec-visible-009",
+   "codec-visible-010",
+   "codec-v2-visible-17"
+  ],
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

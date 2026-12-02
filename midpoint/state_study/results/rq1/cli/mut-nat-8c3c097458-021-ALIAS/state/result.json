@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-021-ALIAS",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-021-ALIAS/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5402e7d59e2f83d2",
+  "prompt_chars": 102900,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29560,
+   "output_tokens": 7107,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29560,
+    "candidatesTokenCount": 7107,
+    "totalTokenCount": 36667,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29560
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.723,
+  "explanation": "Fixed Option.clone to do a shallow copy of the object but a deep copy of the values list, avoiding shared list references between cloned option instances."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

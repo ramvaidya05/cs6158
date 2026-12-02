@@ -1,0 +1,547 @@
+{
+ "subject": "codec",
+ "base": "translations/commons_codec_hex.py",
+ "pool": 99,
+ "screened": 45,
+ "kept": 20,
+ "log": [
+  {
+   "op": "DEL",
+   "function": "decode_hex",
+   "line": 53,
+   "status": "killed_visible",
+   "visible_pass": 13,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "run",
+   "line": 73,
+   "status": "killed_visible",
+   "visible_pass": 0,
+   "holdout_pass": 0,
+   "statuses": {
+    "exception": 131
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_to_code_units",
+   "line": 15,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "_to_code_units",
+   "line": 9,
+   "status": "killed_visible",
+   "visible_pass": 6,
+   "holdout_pass": 50,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "run",
+   "line": 73,
+   "status": "killed_visible",
+   "visible_pass": 0,
+   "holdout_pass": 0,
+   "statuses": {
+    "exception": 131
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "encode_hex_string",
+   "line": 69,
+   "status": "killed_visible",
+   "visible_pass": 18,
+   "holdout_pass": 60,
+   "statuses": {
+    "ok": 66,
+    "exception": 65
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "_to_digit",
+   "line": 43,
+   "status": "killed_visible",
+   "visible_pass": 14,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 58,
+    "exception": 73
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "_character_digit_radix_16",
+   "line": 25,
+   "status": "killed_visible",
+   "visible_pass": 17,
+   "holdout_pass": 85,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "_to_digit",
+   "line": 43,
+   "status": "killed_visible",
+   "visible_pass": 14,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 58,
+    "exception": 73
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "decode_hex",
+   "line": 57,
+   "status": "killed_visible",
+   "visible_pass": 15,
+   "holdout_pass": 54,
+   "statuses": {
+    "ok": 70,
+    "exception": 61
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "_character_digit_radix_16",
+   "line": 29,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "decode_hex",
+   "line": 55,
+   "status": "killed_visible",
+   "visible_pass": 14,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "decode_hex",
+   "line": 50,
+   "status": "killed_visible",
+   "visible_pass": 12,
+   "holdout_pass": 55,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_to_digit",
+   "line": 43,
+   "status": "killed_visible",
+   "visible_pass": 17,
+   "holdout_pass": 106,
+   "statuses": {
+    "ok": 125,
+    "exception": 6
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "_to_digit",
+   "line": 42,
+   "status": "killed_visible",
+   "visible_pass": 11,
+   "holdout_pass": 52,
+   "statuses": {
+    "ok": 57,
+    "exception": 74
+   }
+  },
+  {
+   "op": "BOOL",
+   "function": "encode_hex_string",
+   "line": 63,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "_to_code_units",
+   "line": 17,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "_to_code_units",
+   "line": 12,
+   "status": "killed_visible",
+   "visible_pass": 15,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 57,
+    "exception": 74
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_character_digit_radix_16",
+   "line": 24,
+   "status": "killed_visible",
+   "visible_pass": 20,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 118,
+    "exception": 13
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "_character_digit_radix_16",
+   "line": 24,
+   "status": "killed_visible",
+   "visible_pass": 14,
+   "holdout_pass": 57,
+   "statuses": {
+    "ok": 90,
+    "exception": 41
+   }
+  },
+  {
+   "op": "BOOL",
+   "function": "run",
+   "line": 72,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "_to_code_units",
+   "line": 12,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "encode_hex_string",
+   "line": 65,
+   "status": "killed_visible",
+   "visible_pass": 15,
+   "holdout_pass": 60,
+   "statuses": {
+    "exception": 70,
+    "ok": 61
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "decode_hex",
+   "line": 49,
+   "status": "killed_visible",
+   "visible_pass": 6,
+   "holdout_pass": 50,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "run",
+   "line": 75,
+   "status": "killed_visible",
+   "visible_pass": 14,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_to_code_units",
+   "line": 16,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "run",
+   "line": 75,
+   "status": "killed_visible",
+   "visible_pass": 14,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "encode_hex_string",
+   "line": 68,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "_character_digit_radix_16",
+   "line": 23,
+   "status": "killed_visible",
+   "visible_pass": 19,
+   "holdout_pass": 63,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "decode_hex",
+   "line": 50,
+   "status": "killed_visible",
+   "visible_pass": 12,
+   "holdout_pass": 55,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "_character_digit_radix_16",
+   "line": 31,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "decode_hex",
+   "line": 50,
+   "status": "killed_visible",
+   "visible_pass": 12,
+   "holdout_pass": 55,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "decode_hex",
+   "line": 55,
+   "status": "killed_visible",
+   "visible_pass": 10,
+   "holdout_pass": 52,
+   "statuses": {
+    "ok": 124,
+    "exception": 7
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "_to_code_units",
+   "line": 16,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_character_digit_radix_16",
+   "line": 25,
+   "status": "killed_visible",
+   "visible_pass": 17,
+   "holdout_pass": 85,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "_character_digit_radix_16",
+   "line": 31,
+   "status": "killed_visible",
+   "visible_pass": 16,
+   "holdout_pass": 103,
+   "statuses": {
+    "ok": 124,
+    "exception": 7
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "encode_hex_string",
+   "line": 64,
+   "status": "killed_visible",
+   "visible_pass": 17,
+   "holdout_pass": 60,
+   "statuses": {
+    "ok": 63,
+    "exception": 68
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "decode_hex",
+   "line": 54,
+   "status": "killed_visible",
+   "visible_pass": 10,
+   "holdout_pass": 52,
+   "statuses": {
+    "ok": 56,
+    "exception": 75
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_to_code_units",
+   "line": 16,
+   "status": "survived",
+   "visible_pass": 21,
+   "holdout_pass": 110,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "encode_hex_string",
+   "line": 67,
+   "status": "killed_visible",
+   "visible_pass": 18,
+   "holdout_pass": 60,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "_character_digit_radix_16",
+   "line": 27,
+   "status": "killed_visible",
+   "visible_pass": 19,
+   "holdout_pass": 84,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "decode_hex",
+   "line": 56,
+   "status": "killed_visible",
+   "visible_pass": 16,
+   "holdout_pass": 56,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "_character_digit_radix_16",
+   "line": 24,
+   "status": "killed_visible",
+   "visible_pass": 18,
+   "holdout_pass": 89,
+   "statuses": {
+    "ok": 93,
+    "exception": 38
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "_character_digit_radix_16",
+   "line": 27,
+   "status": "killed_visible",
+   "visible_pass": 19,
+   "holdout_pass": 84,
+   "statuses": {
+    "ok": 117,
+    "exception": 14
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "_character_digit_radix_16",
+   "line": 22,
+   "status": "killed_visible",
+   "visible_pass": 12,
+   "holdout_pass": 53,
+   "statuses": {
+    "ok": 125,
+    "exception": 6
+   }
+  }
+ ]
+}

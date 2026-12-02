@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-004-CONST/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "32c99ced1da3c55d",
+ "prompt_chars": 97946,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 27838,
+  "output_tokens": 7157,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 27838,
+   "candidatesTokenCount": 7157,
+   "totalTokenCount": 34995,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 27838
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.256,
+ "explanation": "Corrected Option.getKey() to prefer option over longOption when option is present, matching Java Option.getKey() behavior. Mapped IllegalArgumentException to inherit from ValueError so that standard Java exception mapping requirements are met while fixing test failures."
+}

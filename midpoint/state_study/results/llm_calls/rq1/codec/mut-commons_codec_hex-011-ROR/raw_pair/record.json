@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-011-ROR/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "b78ec171770cc029",
+ "prompt_chars": 12604,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4360,
+  "output_tokens": 1099,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4360,
+   "candidatesTokenCount": 1099,
+   "totalTokenCount": 5459,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4360
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.615,
+ "explanation": "Fixed the loop condition in decode_hex from j <= length to j < length, preventing IndexError on valid hex string decodings and empty strings."
+}

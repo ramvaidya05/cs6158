@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-017-BOOL/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "98871e0b5b3b84c4",
+ "prompt_chars": 88693,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24538,
+  "output_tokens": 6124,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24538,
+   "candidatesTokenCount": 6124,
+   "totalTokenCount": 30662,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24538
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.029,
+ "explanation": "Corrected the DefaultParser token handling where '--' encountered caused skipParsing to become True rather than False, fixed stopAtNonOption flag checks, and properly preserved required option states."
+}

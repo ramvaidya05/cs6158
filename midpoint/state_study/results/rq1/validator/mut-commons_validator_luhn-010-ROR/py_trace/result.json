@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-010-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-010-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "27734f129a76bf6a",
+  "prompt_chars": 11212,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3662,
+   "output_tokens": 968,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3662,
+    "candidatesTokenCount": 968,
+    "totalTokenCount": 4630,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3662
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.341,
+  "explanation": "Fixed to_int to use character.isdigit() directly, matching Java's Character.isDigit semantics instead of incorrect category checks that rejected valid digits."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

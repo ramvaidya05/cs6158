@@ -1,0 +1,28 @@
+{
+ "kind": "injected",
+ "subject": "codec",
+ "base": "translations/commons_codec_hex.py",
+ "op": "NEG",
+ "fault_function": "_to_code_units",
+ "fault_line": 12,
+ "score": {
+  "visible_pass": 15,
+  "visible_total": 21,
+  "holdout_pass": 56,
+  "holdout_total": 110,
+  "full_pass": false,
+  "visible_all": false,
+  "failing_visible_ids": [
+   "codec-visible-007",
+   "codec-visible-008",
+   "codec-visible-009",
+   "codec-visible-010",
+   "codec-v2-visible-16",
+   "codec-v2-visible-17"
+  ],
+  "statuses": {
+   "ok": 57,
+   "exception": 74
+  }
+ }
+}

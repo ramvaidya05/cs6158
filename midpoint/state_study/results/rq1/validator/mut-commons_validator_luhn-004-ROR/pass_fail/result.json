@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-004-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-004-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7e831e7adc85b572",
+  "prompt_chars": 8836,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2659,
+   "output_tokens": 1255,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2659,
+    "candidatesTokenCount": 1255,
+    "totalTokenCount": 3914,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2659
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.786,
+  "explanation": "Fixed the run function operation conditional check bug where calculate was routed incorrectly, and removed the strict zero sum exception in calculate_modulus to properly allow zero sums for valid Luhn calculations as per Apache Commons Validator specification."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 26,
+  "visible_total": 30,
+  "holdout_pass": 126,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 14,
+   "ok": 146
+  }
+ }
+}

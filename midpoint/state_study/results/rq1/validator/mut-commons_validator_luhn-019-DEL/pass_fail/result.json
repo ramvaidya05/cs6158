@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-019-DEL",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-019-DEL/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "17f8c79216b4e61c",
+  "prompt_chars": 8802,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2635,
+   "output_tokens": 1265,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2635,
+    "candidatesTokenCount": 1265,
+    "totalTokenCount": 3900,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2635
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.144,
+  "explanation": "Fixed the `_is_blank_or_null` function by defining the `end` variable properly and removed the check throwing an error on zero-sum in `calculate_modulus` which is not present in the original ModulusCheckDigit Java implementation."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 26,
+  "visible_total": 30,
+  "holdout_pass": 126,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 14,
+   "ok": 146
+  }
+ }
+}

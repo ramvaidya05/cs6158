@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-007-DEL/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "f2368bba93164449",
+ "prompt_chars": 101754,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 29027,
+  "output_tokens": 6117,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 29027,
+   "candidatesTokenCount": 6117,
+   "totalTokenCount": 35144,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29027
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.239,
+ "explanation": "Fixed DefaultParser._handleOption to correctly call _updateRequiredOptions when options are handled, resolving failures related to required options tracking and option groups selection state."
+}

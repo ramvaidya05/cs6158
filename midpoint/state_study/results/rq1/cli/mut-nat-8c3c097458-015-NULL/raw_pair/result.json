@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-015-NULL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-015-NULL/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "d164ed9908b851b9",
+  "prompt_chars": 90765,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 24794,
+   "output_tokens": 6924,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 24794,
+    "candidatesTokenCount": 6924,
+    "totalTokenCount": 31718,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 24794
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.608,
+  "explanation": "Corrected DefaultParser._handleToken to accept empty string tokens (like '') instead of rejecting them with truthiness check so that options with empty string arguments are correctly processed instead of triggering a MissingArgumentException."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

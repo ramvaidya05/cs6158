@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-003-DEL/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "ca0cb2004a01c004",
+ "prompt_chars": 11607,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3933,
+  "output_tokens": 1100,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3933,
+   "candidatesTokenCount": 1100,
+   "totalTokenCount": 5033,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3933
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.548,
+ "explanation": "Fixed the missing units list initialization in _to_code_units to resolve the NameError and ensure correct decoding behavior across all test cases."
+}

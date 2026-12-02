@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-012-DEL/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "72c57ac9c1e6c878",
+ "prompt_chars": 15140,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4672,
+  "output_tokens": 1255,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4672,
+   "candidatesTokenCount": 1255,
+   "totalTokenCount": 5927,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4672
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.774,
+ "explanation": "Fixed UnboundLocalError by properly initializing total = 0 at the start of calculate_modulus."
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "nat-c910293b70",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/nat-c910293b70/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "b9ab4051ba2cbcc3",
+  "prompt_chars": 8553,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2376,
+   "output_tokens": 740,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2376,
+    "candidatesTokenCount": 740,
+    "totalTokenCount": 3116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2376
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.08,
+  "explanation": "Fixed `java_get_numeric_value` to use `unicodedata.digit(ch)` to accurately reflect Java's `Character.getNumericValue()` for full-width and Arabic-Indic digits."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 28,
+  "visible_total": 30,
+  "holdout_pass": 129,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 15,
+   "ok": 145
+  }
+ }
+}

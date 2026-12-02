@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-008-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "dde45030534ed016",
+ "prompt_chars": 10946,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3840,
+  "output_tokens": 1222,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3840,
+   "candidatesTokenCount": 1222,
+   "totalTokenCount": 5062,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3840
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.002,
+ "explanation": "Corrected the logical negation in `_to_digit` (now `to_digit`), fixing the check `if digit == -1:` instead of `if not digit == -1:`, which previously caused all valid hex characters to raise exceptions while invalid ones passed."
+}

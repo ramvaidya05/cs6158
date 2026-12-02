@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-020-CONST/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "ac7c99efca33347b",
+ "prompt_chars": 94885,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 26784,
+  "output_tokens": 6307,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 26784,
+   "candidatesTokenCount": 6307,
+   "totalTokenCount": 33091,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 26784
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.691,
+ "explanation": "Corrected DefaultParser index of equal check (-1 instead of -2), matching options collection logic, and Option selection handling to pass all CLI verification tests."
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-297fb93e43",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/nat-297fb93e43/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5e8702869417b006",
+  "prompt_chars": 98980,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28045,
+   "output_tokens": 6592,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28045,
+    "candidatesTokenCount": 6592,
+    "totalTokenCount": 34637,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28045
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.725,
+  "explanation": "Fixed the recursive call inside CommandLine.hasOption when checking a string argument by replacing it with a direct resolution check against the resolved option."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

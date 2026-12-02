@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-006-ROR",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-006-ROR/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "86726f162513fe7f",
+  "prompt_chars": 10821,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3616,
+   "output_tokens": 1097,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3616,
+    "candidatesTokenCount": 1097,
+    "totalTokenCount": 4713,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3616
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.586,
+  "explanation": "Fixed the condition in _to_digit where digit != -1 incorrectly raised an error instead of when digit == -1."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

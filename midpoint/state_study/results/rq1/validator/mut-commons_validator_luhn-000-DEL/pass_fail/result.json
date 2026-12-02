@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-000-DEL",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-000-DEL/pass_fail",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "80550a5c8dfb7886",
+  "prompt_chars": 8804,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2656,
+   "output_tokens": 1245,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2656,
+    "candidatesTokenCount": 1245,
+    "totalTokenCount": 3901,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2656
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 6.245,
+  "explanation": "The translation implements the logic of Apache Commons Validator LuhnCheckDigit by mirroring the class hierarchy (ModulusCheckDigit and LuhnCheckDigit). Key fixes included: \n1. Implementing `weighted_value` correctly in LuhnCheckDigit (using the POSITION_WEIGHT array logic).\n2. Ensuring `calculateModulus` calculates `rightPos` correctly based on whether the check digit is included (lth = length + 1 if not included).\n3. Handling the 'sum is zero' case with a `CheckDigitException` (translated to `ValueError` at the public boundary).\n4. Ensuring UTF-16 code unit semantics are preserved using `encode('utf-16-be')` for string processing.\n5. Implementing GenericValidator.isBlankOrNull as a check for None or whitespace (Java's trim().length() == 0)."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 29,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 17,
+   "ok": 143
+  }
+ }
+}

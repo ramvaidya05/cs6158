@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-013-CONST/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6ffe8362451dcde4",
+ "prompt_chars": 11331,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4033,
+  "output_tokens": 780,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4033,
+   "candidatesTokenCount": 780,
+   "totalTokenCount": 4813,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4033
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.111,
+ "explanation": "Corrected the radix 16 digit extraction function to strictly support basic ASCII hexadecimal characters ('0'-'9', 'a'-'f', 'A'-'F'), matching Java's Character.digit behavior for base 16. Also fixed the error message format for illegal digits to properly raise exceptions instead of returning values."
+}

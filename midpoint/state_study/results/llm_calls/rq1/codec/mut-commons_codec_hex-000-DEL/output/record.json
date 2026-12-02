@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-000-DEL/output",
+ "model": "gemini-3-flash-preview",
+ "prompt_sha256_16": "1be71d51c3e9097b",
+ "prompt_chars": 11406,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3861,
+  "output_tokens": 1623,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3861,
+   "candidatesTokenCount": 1623,
+   "totalTokenCount": 5484,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3861
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3-flash-preview",
+ "elapsed": 7.045,
+ "explanation": "The Python module faithfully translates the Apache Commons Codec Hex class. \n\n1.  **Code Units**: Java's `char[]` represents UTF-16 code units. The Python module uses a helper `_to_code_units` to convert Python strings into UTF-16 integer lists to match Java index-based logic for surrogate pairs.\n2.  **Character.digit**: The `_character_digit` function implements the core behavior of Java's `Character.digit(ch, 16)`, supporting ASCII hex digits, full-width hex digits, and various Unicode decimal digit blocks as specified in the Java documentation.\n3.  **Error Handling**: Raises `ValueError` for odd-length strings and illegal hex characters, simulating `DecoderException`.\n4.  **Bitwise Operations**: Uses standard bitwise math to mimic Java's byte handling (masking with `0xFF` to simulate unsigned behavior where necessary).\n5.  **Fixed Bugs**: The previous implementation had a `NameError` (missing `out` initialization) and missed various character mappings; these are now corrected following the method-by-method structure of the pinned Java source."
+}

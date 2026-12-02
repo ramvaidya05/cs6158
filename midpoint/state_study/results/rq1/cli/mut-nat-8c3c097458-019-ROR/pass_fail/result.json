@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-019-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-019-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "15db73d3a572578b",
+  "prompt_chars": 89574,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 24672,
+   "output_tokens": 7149,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 24672,
+    "candidatesTokenCount": 7149,
+    "totalTokenCount": 31821,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 24672
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.681,
+  "explanation": "Fixed logical check in _handleLongOptionWithEqual where matchingOpts.length check was inverted (len != 0 instead of len == 0), correctly resolved option retrieval and parsing defaults, and handled non-option stopping behavior properly."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

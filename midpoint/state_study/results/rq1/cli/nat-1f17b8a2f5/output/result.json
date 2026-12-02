@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-1f17b8a2f5",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/nat-1f17b8a2f5/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5728e38c2012690d",
+  "prompt_chars": 102495,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29614,
+   "output_tokens": 7107,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29614,
+    "candidatesTokenCount": 7107,
+    "totalTokenCount": 36721,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29614
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.888,
+  "explanation": "Fixed missing Option getters/setters, restored OptionGroup names sorting, updated OptionGroup required option tracking, and corrected Option description and arg name fields."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

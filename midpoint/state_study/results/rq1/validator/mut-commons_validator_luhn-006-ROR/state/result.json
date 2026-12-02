@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-006-ROR",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-006-ROR/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7bb5f78cbeffdfc7",
+  "prompt_chars": 11148,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3365,
+   "output_tokens": 1261,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3365,
+    "candidatesTokenCount": 1261,
+    "totalTokenCount": 4626,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3365
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.706,
+  "explanation": "Corrected the ModulusCheckDigit.isValid check condition where modulusResult == 0 determines validity instead of modulusResult != 0."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

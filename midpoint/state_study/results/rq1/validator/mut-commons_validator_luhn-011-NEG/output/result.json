@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-011-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-011-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "bf71989be642e212",
+  "prompt_chars": 12135,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3707,
+   "output_tokens": 1279,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3707,
+    "candidatesTokenCount": 1279,
+    "totalTokenCount": 4986,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3707
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.891,
+  "explanation": "Fixed the infinite loop in _is_blank_or_null by correcting the right-side decrement condition (end -= 1 instead of invalid while condition), which caused timeouts on empty or zero-padded strings."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

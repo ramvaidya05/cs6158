@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-005-CONST/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "ce8f9a1e4946eb33",
+ "prompt_chars": 10913,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3672,
+  "output_tokens": 1110,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3672,
+   "candidatesTokenCount": 1110,
+   "totalTokenCount": 4782,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3672
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.688,
+ "explanation": "Fixed the bitmask inside encode_hex_string from 16 to 0x0F and shifted by the correct amounts matching the Java source code."
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-005-CONST",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-005-CONST/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0e46da9a98f2d2dd",
+  "prompt_chars": 9512,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3263,
+   "output_tokens": 852,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3263,
+    "candidatesTokenCount": 852,
+    "totalTokenCount": 4115,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3263
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.15,
+  "explanation": "Fixed the bitmask indexing bug in encode_hex_string where 16 was used instead of 0x0F (15) to mask the lower nibble, and removed incorrect fallback list lookups."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

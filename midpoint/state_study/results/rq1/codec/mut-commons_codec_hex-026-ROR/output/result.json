@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-026-ROR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-026-ROR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ffe2e51b4389526b",
+  "prompt_chars": 9532,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3249,
+   "output_tokens": 1049,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3249,
+    "candidatesTokenCount": 1049,
+    "totalTokenCount": 4298,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3249
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.635,
+  "explanation": "Corrected the run function dispatch logic and exception handling to properly invoke decodeHex and encodeHexString matching Java Apache Commons Codec behavior."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

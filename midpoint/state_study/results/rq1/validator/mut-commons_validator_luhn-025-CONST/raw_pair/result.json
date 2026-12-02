@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-025-CONST",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-025-CONST/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "4403b5e9fd3e94f9",
+  "prompt_chars": 15694,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 5743,
+   "output_tokens": 1293,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 5743,
+    "candidatesTokenCount": 1293,
+    "totalTokenCount": 7036,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5743
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.837,
+  "explanation": "Fixed the POSITION_WEIGHT indexing to use `(right_pos - 1) % 2` to match Java's 1-based indexing for rightPos, and corrected the weight overflow subtraction from `- 10` to `- 9`."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 30,
+  "holdout_pass": 74,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

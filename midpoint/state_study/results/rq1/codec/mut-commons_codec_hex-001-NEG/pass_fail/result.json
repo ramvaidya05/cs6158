@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-001-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-001-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "8bd8413309b3559a",
+  "prompt_chars": 8827,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3036,
+   "output_tokens": 949,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3036,
+    "candidatesTokenCount": 949,
+    "totalTokenCount": 3985,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3036
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.883,
+  "explanation": "Corrected the run function operation conditional branch checks so that encode correctly dispatches to encode_hex_string instead of falling through to decode."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

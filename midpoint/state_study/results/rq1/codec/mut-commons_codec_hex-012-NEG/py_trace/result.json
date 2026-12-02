@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-012-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-012-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "37346fdb80a25674",
+  "prompt_chars": 10334,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3503,
+   "output_tokens": 979,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3503,
+    "candidatesTokenCount": 979,
+    "totalTokenCount": 4482,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3503
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.54,
+  "explanation": "Fixed the decode odd-length check condition where `not length & 1 != 0` incorrectly rejected even lengths. Also closely aligned the structure and helper methods with the Java Hex class specifications."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 19,
+  "visible_total": 21,
+  "holdout_pass": 106,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 111,
+   "exception": 20
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-017-BOOL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-017-BOOL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7a1c473f8c10082e",
+  "prompt_chars": 90379,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 24960,
+   "output_tokens": 6112,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 24960,
+    "candidatesTokenCount": 6112,
+    "totalTokenCount": 31072,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 24960
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.089,
+  "explanation": "Corrected the handling of '--' token in DefaultParser._handleToken to set skipParsing to True instead of False."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

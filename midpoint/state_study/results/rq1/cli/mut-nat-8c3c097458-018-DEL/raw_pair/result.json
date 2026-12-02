@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-018-DEL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-018-DEL/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "cc5b95aa9205bd1c",
+  "prompt_chars": 105301,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 30094,
+   "output_tokens": 6933,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 30094,
+    "candidatesTokenCount": 6933,
+    "totalTokenCount": 37027,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 30094
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.625,
+  "explanation": "Fixed missing `actual = _Util.stripLeadingHyphens(opt)` definition inside `CommandLine._resolveOption` which was causing a NameError on option resolution."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

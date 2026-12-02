@@ -1,0 +1,51 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-000-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-000-DEL/py_trace",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "1ac299961195dfc6",
+  "prompt_chars": 13618,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4259,
+   "output_tokens": 1522,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4259,
+    "candidatesTokenCount": 1522,
+    "totalTokenCount": 5781,
+    "cachedContentTokenCount": 1953,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4259
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1953
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 6.124,
+  "explanation": "The translation follows the Java class hierarchy: `LuhnCheckDigit` inherits from `ModulusCheckDigit`, which inherits from `AbstractCheckDigit`. \n\nKey fixes and implementations include:\n1.  **Corrected Variable Reference**: Fixed the `NameError` by renaming `weighted` to `weighted_val` in the `weighted_value` method.\n2.  **UTF-16 Character Semantics**: Implemented `_to_utf16_chars` to ensure the logic processes strings as 16-bit code units, matching Java's `char` behavior (crucial for positional weights).\n3.  **GenericValidator logic**: Implemented `_is_blank_or_null` using `strip()` to mimic Java's `trim().length() == 0` check.\n4.  **Exception Handling**: Introduced `CheckDigitException` to match Java's checked exception type. The `run` function maps this to `ValueError` as requested.\n5.  **Weighted Logic**: The `weighted_value` method in `LuhnCheckDigit` correctly uses the modulo 2 logic for right-to-left positioning weight (2, 1) and the 'subtract 9' logic for values over 9.\n6.  **Sum Zero Check**: Preserved the Java requirement that a total sum of zero in `calculate_modulus` results in an exception (which affects '0' or '0000' inputs)."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 29,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 17,
+   "ok": 143
+  }
+ }
+}

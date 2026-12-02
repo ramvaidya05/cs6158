@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-023-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "7101c867009dc671",
+ "prompt_chars": 8765,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2998,
+  "output_tokens": 959,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2998,
+   "candidatesTokenCount": 959,
+   "totalTokenCount": 3957,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2998
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.301,
+ "explanation": "Fixed the decode_hex implementation to properly calculate the length of code units, corrected the exception formatting to match Java's Hex exception string for illegal characters (0xXX format), and supported both string and character array inputs for decoding."
+}

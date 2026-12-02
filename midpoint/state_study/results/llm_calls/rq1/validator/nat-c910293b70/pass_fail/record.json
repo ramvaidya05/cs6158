@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/nat-c910293b70/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "17a027f7b2ab0df5",
+ "prompt_chars": 7320,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2040,
+  "output_tokens": 794,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2040,
+   "candidatesTokenCount": 794,
+   "totalTokenCount": 2834,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2040
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.098,
+ "explanation": "Updated digit and numeric value checks to fully conform to Java's Character.isDigit and Character.getNumericValue semantics, which properly support full Unicode decimal digits (such as fullwidth digits and Arabic-Indic digits) matching Apache Commons Validator behavior."
+}

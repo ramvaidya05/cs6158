@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-020-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-020-NEG/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "daa0e3c91ee30c5b",
+  "prompt_chars": 13181,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4354,
+   "output_tokens": 1288,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4354,
+    "candidatesTokenCount": 1288,
+    "totalTokenCount": 5642,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4354
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.773,
+  "explanation": "Fixed the condition in calculate where it incorrectly checked `not _is_blank_or_null(code)` instead of `_is_blank_or_null(code)` when raising the missing code error, preventing null checks from failing with an AttributeError."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

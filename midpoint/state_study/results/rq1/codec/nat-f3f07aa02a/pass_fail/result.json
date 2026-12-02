@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "nat-f3f07aa02a",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/nat-f3f07aa02a/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "aaa507a57786d481",
+  "prompt_chars": 7876,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2513,
+   "output_tokens": 706,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2513,
+    "candidatesTokenCount": 706,
+    "totalTokenCount": 3219,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2513
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.132,
+  "explanation": "Translated Java Hex methods properly to Python, adding fullwidth hexadecimal and numeric code point handlers matching Java's Character.digit behavior without using unicodedata."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

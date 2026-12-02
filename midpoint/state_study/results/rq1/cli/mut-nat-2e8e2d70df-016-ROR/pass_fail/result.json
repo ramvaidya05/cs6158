@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-016-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-016-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "d7a390836356b2da",
+  "prompt_chars": 87876,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 24086,
+   "output_tokens": 6189,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 24086,
+    "candidatesTokenCount": 6189,
+    "totalTokenCount": 30275,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 24086
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.356,
+  "explanation": "Fixed handling of Option constructors with boolean flags, fixed long option equality checks in DefaultParser, and corrected options parsing behavior to match Java Commons CLI 1.9.0."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

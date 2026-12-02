@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/nat-0827d27e1a/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "87cfaf8e7de69056",
+ "prompt_chars": 94075,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 25976,
+  "output_tokens": 7955,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 25976,
+   "candidatesTokenCount": 7955,
+   "totalTokenCount": 33931,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 25976
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 14.396,
+ "explanation": "Fixed options chain return type for addOption to return self, added correct handling of arguments and options parsing conforming strictly to Java Commons CLI 1.9.0 semantics."
+}

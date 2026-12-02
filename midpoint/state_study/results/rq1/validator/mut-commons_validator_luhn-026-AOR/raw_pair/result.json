@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-026-AOR",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-026-AOR/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "49ceb088b3d6cf4e",
+  "prompt_chars": 15688,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 5742,
+   "output_tokens": 1305,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 5742,
+    "candidatesTokenCount": 1305,
+    "totalTokenCount": 7047,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5742
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.92,
+  "explanation": "Fixed the calculation of `lth` inside the loop in `calculate_modulus` so that its value correctly updates based on whether the check digit is included or not per iteration, and updated `calculate` to use `(self.MODULUS - modulus_result) % self.MODULUS` instead of `+ modulus_result`."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

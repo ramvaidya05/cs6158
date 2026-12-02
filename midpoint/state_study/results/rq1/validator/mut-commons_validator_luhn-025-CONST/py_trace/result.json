@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-025-CONST",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-025-CONST/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "419c05411780553c",
+  "prompt_chars": 15093,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 5457,
+   "output_tokens": 1293,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 5457,
+    "candidatesTokenCount": 1293,
+    "totalTokenCount": 6750,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5457
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.946,
+  "explanation": "Corrected the position weighting logic (POSITION_WEIGHT mapping for rightPos % 2) and the weightedValue calculation (subtracting 9 instead of 10 for values over 9) to precisely match the Apache Commons LuhnCheckDigit specification."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 30,
+  "holdout_pass": 74,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

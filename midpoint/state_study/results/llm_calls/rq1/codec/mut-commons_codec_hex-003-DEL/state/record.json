@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-003-DEL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6bd4e70047cea7f7",
+ "prompt_chars": 12862,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4266,
+  "output_tokens": 1135,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4266,
+   "candidatesTokenCount": 1135,
+   "totalTokenCount": 5401,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4266
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.698,
+ "explanation": "Fixed the NameError by correctly initializing the `units` list in `_to_code_units`. Also handled signed byte representation for decoded values matching Java's byte[] sign conventions."
+}

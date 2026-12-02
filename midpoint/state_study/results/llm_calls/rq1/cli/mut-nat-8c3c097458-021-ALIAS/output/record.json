@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-021-ALIAS/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "d23c30a8b8ca402e",
+ "prompt_chars": 100978,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 29106,
+  "output_tokens": 7114,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 29106,
+   "candidatesTokenCount": 7114,
+   "totalTokenCount": 36220,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29106
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.945,
+ "explanation": "Corrected the Option.clone() method to start with an empty values list, so cloned options do not share the exact list reference with original options, ensuring repeated options get populated properly during parsing."
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-013-CONST",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-013-CONST/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "15da63ee5c56323c",
+  "prompt_chars": 10162,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3644,
+   "output_tokens": 865,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3644,
+    "candidatesTokenCount": 865,
+    "totalTokenCount": 4509,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3644
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.357,
+  "explanation": "Fixed the _character_digit_radix_16 implementation by removing incorrect decimal bases and ensuring that characters like 'z' or '\u00b2' correctly return -1, triggering the DecoderException (ValueError) as expected by Java's Character.digit."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

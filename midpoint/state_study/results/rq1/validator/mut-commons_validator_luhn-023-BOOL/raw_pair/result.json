@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-023-BOOL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-023-BOOL/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "14a630b6a64b5b29",
+  "prompt_chars": 12994,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4245,
+   "output_tokens": 1275,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4245,
+    "candidatesTokenCount": 1275,
+    "totalTokenCount": 5520,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4245
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.861,
+  "explanation": "Fixed the except clause in is_valid to return False instead of True when ValueError is raised, and improved digit validation handling in to_int."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-016-ROR/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "5e4ae966c2c73d70",
+ "prompt_chars": 100873,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28477,
+  "output_tokens": 6119,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28477,
+   "candidatesTokenCount": 6119,
+   "totalTokenCount": 34596,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28477
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.219,
+ "explanation": "Corrected `_handleLongOption` in `DefaultParser` which incorrectly inverted the check for the presence of an equal sign, causing long options to fail parsing."
+}

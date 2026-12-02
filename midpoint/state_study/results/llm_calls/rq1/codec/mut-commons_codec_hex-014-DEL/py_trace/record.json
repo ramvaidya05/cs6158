@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-014-DEL/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "7d3f4451dd6685b1",
+ "prompt_chars": 12345,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4210,
+  "output_tokens": 1101,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4210,
+   "candidatesTokenCount": 1101,
+   "totalTokenCount": 5311,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4210
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.461,
+ "explanation": "Fixed NameError in _to_digit by properly calling _character_digit_radix_16 to assign the 'digit' variable."
+}

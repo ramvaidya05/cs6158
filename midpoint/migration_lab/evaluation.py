@@ -10,6 +10,9 @@ def equivalent(expected, actual, task=None):
             return False
         key = "type" if expected["status"] == "exception" else "value"
         return key in actual and strict_equal(expected[key], actual[key])
+    if task in ("commons_validator_luhn", "commons_codec_hex"):
+        # Exact observable contract (status, exception type, value); diagnostics are advisory only.
+        return expected == {k: v for k, v in actual.items() if k != "diagnostic"}
     if isinstance(expected.get("trace"), list):
         from .scenarios import strict_equal
         return actual.get("status") == "ok" and strict_equal(expected["trace"], actual.get("trace"))

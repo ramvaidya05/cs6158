@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-1f17b8a2f5",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/nat-1f17b8a2f5/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "713ae33af3c9b4ee",
+  "prompt_chars": 91659,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 25354,
+   "output_tokens": 7221,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 25354,
+    "candidatesTokenCount": 7221,
+    "totalTokenCount": 32575,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 25354
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.27,
+  "explanation": "Corrected the Python implementation of the Commons CLI 1.9.0 API by adding missing methods on Option (such as setDescription, getArgName, setArgName, setArgs, etc.), updating OptionGroup.getNames to return a sorted collection as required by the specification, and fixing Options.getRequiredOptions and parsing edge cases to align precisely with Java Commons CLI behavior."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 73,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

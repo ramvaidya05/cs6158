@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-017-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-017-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "2dffae6403666c49",
+  "prompt_chars": 98037,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27950,
+   "output_tokens": 7126,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27950,
+    "candidatesTokenCount": 7126,
+    "totalTokenCount": 35076,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27950
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.383,
+  "explanation": "Fixed DefaultParser._handleUnknownToken to correctly add unknown tokens as command arguments and respect the stopAtNonOption flag matching Java's behavior."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

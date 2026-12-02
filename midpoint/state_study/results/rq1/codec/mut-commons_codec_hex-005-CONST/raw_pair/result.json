@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-005-CONST",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-005-CONST/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "373776b0c36583ba",
+  "prompt_chars": 11630,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4344,
+   "output_tokens": 1113,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4344,
+    "candidatesTokenCount": 1113,
+    "totalTokenCount": 5457,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4344
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.621,
+  "explanation": "Corrected the bitwise shifts in encode_hex_string to properly extract high and low nibbles (b_val >> 4 and b_val & 15) which resolves the IndexError and incorrect hex encoding."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

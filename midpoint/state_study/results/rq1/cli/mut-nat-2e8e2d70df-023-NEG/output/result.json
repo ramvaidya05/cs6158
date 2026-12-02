@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-023-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-023-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "e88d28fad89c5eb4",
+  "prompt_chars": 95326,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26920,
+   "output_tokens": 6315,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26920,
+    "candidatesTokenCount": 6315,
+    "totalTokenCount": 33235,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26920
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.94,
+  "explanation": "Fixed options long options mapping logic in Options.addOption so longOpts correctly stores long option strings. Corrected matching options implementation and other edge cases regarding DefaultParser option recognition."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

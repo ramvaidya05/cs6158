@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-011-NEG",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-011-NEG/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "43109dac122b721d",
+  "prompt_chars": 100639,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28636,
+   "output_tokens": 7142,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28636,
+    "candidatesTokenCount": 7142,
+    "totalTokenCount": 35778,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28636
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.784,
+  "explanation": "Corrected the logical error in `_Util.stripLeadingHyphens` where the `if not s.startswith('--'):` check skipped stripping properly and returned wrong substrings for `--` prefixed strings. Fixing this method enables proper parsing and handling across all core CLI options."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

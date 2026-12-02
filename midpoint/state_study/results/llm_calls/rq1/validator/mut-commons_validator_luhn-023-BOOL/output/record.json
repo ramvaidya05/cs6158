@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-023-BOOL/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "a17959212a8bc602",
+ "prompt_chars": 9443,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2865,
+  "output_tokens": 1258,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2865,
+   "candidatesTokenCount": 1258,
+   "totalTokenCount": 4123,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2865
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.85,
+ "explanation": "Fixed is_valid method to return False on ValueError instead of True, matching Java exception handling behavior."
+}
