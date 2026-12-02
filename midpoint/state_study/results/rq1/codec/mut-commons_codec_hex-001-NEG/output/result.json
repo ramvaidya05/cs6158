@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-001-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-001-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "e6ac89d96b32f93e",
+  "prompt_chars": 9554,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3264,
+   "output_tokens": 1155,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3264,
+    "candidatesTokenCount": 1155,
+    "totalTokenCount": 4419,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3264
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.741,
+  "explanation": "Corrected the run function condition logic and method names to conform precisely with the Java Hex behavior and expected test dispatcher inputs."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

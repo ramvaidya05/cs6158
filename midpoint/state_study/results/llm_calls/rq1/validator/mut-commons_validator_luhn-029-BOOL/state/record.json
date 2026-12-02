@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-029-BOOL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "7169ac178c3a53ce",
+ "prompt_chars": 10600,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3147,
+  "output_tokens": 1262,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3147,
+   "candidatesTokenCount": 1262,
+   "totalTokenCount": 4409,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3147
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.823,
+ "explanation": "Fixed _is_blank_or_null to correctly return True when code is None, matching Java's GenericValidator.isBlankOrNull behavior."
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-014-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-014-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7881545c343d14f6",
+  "prompt_chars": 13001,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4333,
+   "output_tokens": 1118,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4333,
+    "candidatesTokenCount": 1118,
+    "totalTokenCount": 5451,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4333
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.685,
+  "explanation": "Fixed the NameError in _to_digit where 'digit' was used before assignment, renamed it to to_digit, and properly evaluated it using _character_digit_radix_16."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-004-CONST",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-004-CONST/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ec48fa8a5e11951f",
+  "prompt_chars": 104301,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29697,
+   "output_tokens": 7105,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29697,
+    "candidatesTokenCount": 7105,
+    "totalTokenCount": 36802,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29697
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.947,
+  "explanation": "Corrected the default argCount for Option constructor when hasArg is false to UNINITIALIZED (-1) instead of UNLIMITED_VALUES (-2). This fixes option expectations regarding arguments during parsing."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

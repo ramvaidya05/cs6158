@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-004-ROR/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6243ccd60a8932b5",
+ "prompt_chars": 9770,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2932,
+  "output_tokens": 1266,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2932,
+   "candidatesTokenCount": 1266,
+   "totalTokenCount": 4198,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2932
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.91,
+ "explanation": "Corrected the operation dispatch condition in run() so 'calculate' matches properly and 'isValid' is evaluated correctly. Also removed the strict sum-is-zero exception in calculate_modulus to match ModulusCheckDigit behavior where total % modulus is computed."
+}

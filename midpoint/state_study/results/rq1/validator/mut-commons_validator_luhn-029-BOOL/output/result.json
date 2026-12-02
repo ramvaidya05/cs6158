@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-029-BOOL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-029-BOOL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "1d3e955e0cc42d76",
+  "prompt_chars": 9561,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2868,
+   "output_tokens": 1262,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2868,
+    "candidatesTokenCount": 1262,
+    "totalTokenCount": 4130,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2868
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.88,
+  "explanation": "Fixed _is_blank_or_null to correctly return True when code is None, avoiding AttributeError when trying to encode a NoneType."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

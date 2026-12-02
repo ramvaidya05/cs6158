@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-018-DEL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-018-DEL/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "1e66c3393f96386f",
+  "prompt_chars": 13454,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4132,
+   "output_tokens": 1253,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4132,
+    "candidatesTokenCount": 1253,
+    "totalTokenCount": 5385,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4132
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.878,
+  "explanation": "Fixed NameError in _to_utf16_chars where raw_bytes was not defined."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

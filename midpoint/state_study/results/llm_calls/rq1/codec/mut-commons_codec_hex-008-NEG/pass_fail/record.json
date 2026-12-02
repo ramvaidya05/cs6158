@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-008-NEG/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "060839e03f4f0388",
+ "prompt_chars": 8812,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3018,
+  "output_tokens": 1235,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3018,
+   "candidatesTokenCount": 1235,
+   "totalTokenCount": 4253,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3018
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.828,
+ "explanation": "Corrected the _to_digit logic error where digit == -1 check was negated, causing valid hexadecimal digits to raise ValueError and invalid ones to pass."
+}

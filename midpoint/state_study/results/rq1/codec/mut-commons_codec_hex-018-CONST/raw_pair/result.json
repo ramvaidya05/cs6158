@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-018-CONST",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-018-CONST/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5dfac4dd8fed4fd4",
+  "prompt_chars": 9195,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3170,
+   "output_tokens": 873,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3170,
+    "candidatesTokenCount": 873,
+    "totalTokenCount": 4043,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3170
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.308,
+  "explanation": "Corrected the ASCII range for lowercase hexadecimal characters in _character_digit_radix_16 from 97-103 to 97-102 ('a'-'f'), preventing 'g' from incorrectly being recognized as a valid hex digit with value 16."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

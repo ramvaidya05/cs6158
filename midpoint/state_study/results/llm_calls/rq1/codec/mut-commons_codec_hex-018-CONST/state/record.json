@@ -1,0 +1,39 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-018-CONST/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "4bc08dc9286a75b0",
+ "prompt_chars": 9088,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3056,
+  "output_tokens": 869,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3056,
+   "candidatesTokenCount": 869,
+   "totalTokenCount": 3925,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3056
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.119,
+ "explanation": "Fixed the ASCII range check for lowercase hexadecimal characters in _character_digit_radix_16 from 97..103 to 97..102 ('a'-'f') so that 'g' is correctly rejected."
+}

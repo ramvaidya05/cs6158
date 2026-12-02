@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-024-CONST",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-024-CONST/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0b8ecad3aacbf731",
+  "prompt_chars": 13417,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4682,
+   "output_tokens": 1263,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4682,
+    "candidatesTokenCount": 1263,
+    "totalTokenCount": 5945,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4682
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.797,
+  "explanation": "Fixed is_valid modulus result check to compare against 0 instead of 1, perfectly aligning with Java ModulusCheckDigit implementation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

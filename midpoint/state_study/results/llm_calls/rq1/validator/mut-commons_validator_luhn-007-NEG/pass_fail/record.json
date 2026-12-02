@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-007-NEG/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "a2811c8fbee1f469",
+ "prompt_chars": 8872,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2687,
+  "output_tokens": 1535,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2687,
+   "candidatesTokenCount": 1535,
+   "totalTokenCount": 4222,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2687
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.214,
+ "explanation": "Corrected the calculateModulus implementation to match Java ModulusCheckDigit where total==0 check is not present or rather total % modulus == 0 is used correctly, and mapped CheckDigitException to ValueError for external api compliance."
+}

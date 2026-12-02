@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-0827d27e1a",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/nat-0827d27e1a/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "d2a5aeb3a4f2d4d9",
+  "prompt_chars": 101796,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28947,
+   "output_tokens": 7719,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28947,
+    "candidatesTokenCount": 7719,
+    "totalTokenCount": 36666,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28947
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 14.316,
+  "explanation": "Fixed recursion bug in CommandLine.hasOption when checking Option objects by ensuring we check membership in self.options instead of recursive calls. Also updated Options.addOption signature and validator characters to precisely match the Java implementation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-000-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-000-NEG/py_trace",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "9e5f91935c6e600d",
+  "prompt_chars": 95007,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26321,
+   "output_tokens": 5726,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26321,
+    "candidatesTokenCount": 5726,
+    "totalTokenCount": 32047,
+    "cachedContentTokenCount": 20320,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26321
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 20320
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 17.216,
+  "explanation": "Faithful translation of Commons CLI 1.9.0 with specific fixes for MissingArgumentException during parsing. The `_handleOption` and `_checkRequiredArgs` logic in `DefaultParser` was corrected to ensure that if an option requires an argument but none is provided in the input stream (e.g., end of tokens), a `MissingArgumentException` is raised as per Java behavior. The Python module uses standard library only and follows the structural requirement of matching the Java class/method names."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

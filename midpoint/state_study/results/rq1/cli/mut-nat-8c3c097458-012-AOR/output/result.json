@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-012-AOR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-012-AOR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "02b6bdd33032be8f",
+  "prompt_chars": 97301,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27614,
+   "output_tokens": 7095,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27614,
+    "candidatesTokenCount": 7095,
+    "totalTokenCount": 34709,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27614
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.42,
+  "explanation": "Fixed string formatting bug in MissingOptionException constructor where a subtraction operator was incorrectly used instead of string concatenation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

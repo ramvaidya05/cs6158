@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-011-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-011-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "2f66856dddec084c",
+  "prompt_chars": 12814,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3909,
+   "output_tokens": 1294,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3909,
+    "candidatesTokenCount": 1294,
+    "totalTokenCount": 5203,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3909
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.835,
+  "explanation": "Fixed an infinite loop bug in the blank or null checking helper function where the decrement condition was improperly formatted, causing timeouts on strings. Also ensured robust handling for numeric category parsing."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-297fb93e43",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/nat-297fb93e43/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "8c19592dca974bb2",
+  "prompt_chars": 103729,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29448,
+   "output_tokens": 6610,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29448,
+    "candidatesTokenCount": 6610,
+    "totalTokenCount": 36058,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29448
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.019,
+  "explanation": "Fixed recursion loop in CommandLine.hasOption when checking options that weren't added or matched properly by ensuring options are actually present in the command line's processed list."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

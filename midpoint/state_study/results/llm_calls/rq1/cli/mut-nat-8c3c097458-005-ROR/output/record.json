@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-005-ROR/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "9b21dbb1dfa53325",
+ "prompt_chars": 86344,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 23581,
+  "output_tokens": 7128,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 23581,
+   "candidatesTokenCount": 7128,
+   "totalTokenCount": 30709,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 23581
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.804,
+ "explanation": "Fixed the short option parsing check in DefaultParser where _isShortOption incorrectly sliced optName with a non-minus offset index, causing option '-o' followed by '-v' to be improperly identified as a short option instead of a non-option argument, correctly triggering MissingArgumentException in Java parity."
+}

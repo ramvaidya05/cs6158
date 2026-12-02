@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-009-DEL",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-009-DEL/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "3c672f52af62666c",
+  "prompt_chars": 8802,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2658,
+   "output_tokens": 1261,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2658,
+    "candidatesTokenCount": 1261,
+    "totalTokenCount": 3919,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2658
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.948,
+  "explanation": "Fixed the calculation of char_value in `calculate` method which was referencing an unassigned variable, and matched the modulus arithmetic properly."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-002-NEG/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "2cfc70af888b45ac",
+ "prompt_chars": 98965,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 27999,
+  "output_tokens": 6287,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 27999,
+   "candidatesTokenCount": 6287,
+   "totalTokenCount": 34286,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 27999
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.397,
+ "explanation": "Fixed Options.getOption logic to correctly check shortOpts and fallback to longOpts instead of raising KeyError or returning None incorrectly."
+}

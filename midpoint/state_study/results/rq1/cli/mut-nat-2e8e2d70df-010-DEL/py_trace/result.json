@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-010-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-010-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "25d0eacfa58b7b9c",
+  "prompt_chars": 104936,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 30123,
+   "output_tokens": 6121,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 30123,
+    "candidatesTokenCount": 6121,
+    "totalTokenCount": 36244,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 30123
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.334,
+  "explanation": "Fixed Option.clone() to correctly deepcopy the internal values list, ensuring cloned Options used in Options/CommandLine do not share mutated state references with original Option definitions."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

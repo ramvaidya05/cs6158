@@ -1,0 +1,35 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-000-DEL/state",
+ "model": "gemini-3-flash-preview",
+ "prompt_sha256_16": "90e988983e7c51e5",
+ "prompt_chars": 13837,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4164,
+  "output_tokens": 1617,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4164,
+   "candidatesTokenCount": 1617,
+   "totalTokenCount": 5781,
+   "cachedContentTokenCount": 1951,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4164
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1951
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3-flash-preview",
+ "elapsed": 6.467,
+ "explanation": "The translation faithfully replicates the Apache Commons Validator LuhnCheckDigit and its parent class ModulusCheckDigit. \n\nKey fixes and details:\n1.  **Corrected Variable Name**: Fixed `weighted` to `weighted_val` (or `weighted_value`) in `LuhnCheckDigit.weighted_value` to resolve the NameError found in tests.\n2.  **Exception Mapping**: The Java `CheckDigitException` is mapped to a custom Python exception. In the `run` function, if a `CheckDigitException` occurs during `calculate`, it raises a `ValueError` with the message 'CheckDigitException' to align with the expected test output pattern (where `calculate` raises on invalid input while `isValid` returns `False`).\n3.  **GenericValidator.isBlankOrNull**: Implemented to match Java's logic, where `null` or a string that is empty after `trim()` (removing chars <= space) returns true.\n4.  **Java Char Semantics**: Python 3 strings are Unicode. Using `unicodedata` ensures that digit character identification and numeric value extraction match Java's `Character.isDigit` and `Character.getNumericValue` behavior.\n5.  **Inheritance Structure**: Maintained the class hierarchy: `LuhnCheckDigit` inherits from `ModulusCheckDigit`, which inherits from `AbstractCheckDigit`."
+}

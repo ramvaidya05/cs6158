@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "nat-c910293b70",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/nat-c910293b70/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "66ef83f14361ebf0",
+  "prompt_chars": 9104,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2662,
+   "output_tokens": 772,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2662,
+    "candidatesTokenCount": 772,
+    "totalTokenCount": 3434,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2662
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.059,
+  "explanation": "Fixed `java_is_digit` and `java_get_numeric_value` to properly handle Unicode digits (such as full-width and Arabic-Indic digits) using `unicodedata` to match Java's `Character.isDigit` and `Character.getNumericValue` behavior."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 29,
+  "visible_total": 30,
+  "holdout_pass": 129,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 16,
+   "ok": 144
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-005-CONST/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "84c070a5cc614b2d",
+ "prompt_chars": 8571,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2951,
+  "output_tokens": 1204,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2951,
+   "candidatesTokenCount": 1204,
+   "totalTokenCount": 4155,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2951
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.907,
+ "explanation": "Corrected the bitmask in encodeHex_full from 16 to 15 (0x0F) for the lower nibble, implemented separate structural translation mirroring the Java Hex methods including helper signatures and exact exception behavior."
+}

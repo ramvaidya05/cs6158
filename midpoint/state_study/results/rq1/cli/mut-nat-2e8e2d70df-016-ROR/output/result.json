@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-016-ROR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-016-ROR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0f2885e84caf4f38",
+  "prompt_chars": 94678,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26694,
+   "output_tokens": 6336,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26694,
+    "candidatesTokenCount": 6336,
+    "totalTokenCount": 33030,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26694
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.356,
+  "explanation": "Corrected DefaultParser._handleLongOption logic to match Java's check for equal sign in long options, fixing option parsing and matching for visible options."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

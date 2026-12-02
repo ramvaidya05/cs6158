@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-007-NEG",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-007-NEG/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7144bf88f63bc7e9",
+  "prompt_chars": 11063,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3352,
+   "output_tokens": 1276,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3352,
+    "candidatesTokenCount": 1276,
+    "totalTokenCount": 4628,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3352
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.983,
+  "explanation": "Corrected the _java_decimal_portable check logic to correctly identify base ranges for Java numeric characters."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

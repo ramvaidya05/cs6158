@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-012-DEL",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-012-DEL/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "d0d70d1fcc3f4f93",
+  "prompt_chars": 8825,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2659,
+   "output_tokens": 1262,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2659,
+    "candidatesTokenCount": 1262,
+    "totalTokenCount": 3921,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2659
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.912,
+  "explanation": "Fixed total = 0 initialization bug in calculate_modulus which caused calculation and validation to fail on tests with sum zero or other correct strings."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

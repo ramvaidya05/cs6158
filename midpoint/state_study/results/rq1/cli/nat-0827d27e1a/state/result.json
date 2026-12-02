@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-0827d27e1a",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/nat-0827d27e1a/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "4e30514d2f6dd236",
+  "prompt_chars": 103290,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29315,
+   "output_tokens": 7983,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29315,
+    "candidatesTokenCount": 7983,
+    "totalTokenCount": 37298,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29315
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 14.195,
+  "explanation": "Fixed recursion in CommandLine.hasOption by correctly resolving option strings without recursively calling hasOption with the resolved option itself. Instead, check if the resolved option exists and is in self.options."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

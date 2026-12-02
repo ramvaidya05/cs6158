@@ -1,0 +1,51 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-002-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-002-NEG/raw_pair",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "25f23f7c226473de",
+  "prompt_chars": 15956,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 5742,
+   "output_tokens": 1481,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 5742,
+    "candidatesTokenCount": 1481,
+    "totalTokenCount": 7223,
+    "cachedContentTokenCount": 1977,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5742
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1977
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 11.358,
+  "explanation": "The translation correctly implements the Luhn algorithm by inheriting from a ModulusCheckDigit structure. Key fixes include: 1. `to_check_digit` logic: The previous code incorrectly raised an exception for valid digit values; now it returns the string representation for 0-9. 2. `_is_blank_or_null`: Implemented to match Java's `GenericValidator.isBlankOrNull`, which checks for null or empty strings after trimming whitespace (chars <= 32). 3. `to_int`: Uses `_java_decimal_portable` which mimics Java's `Character.getNumericValue` for Unicode digits (Nd category). 4. `weighted_value`: Faithful translation of the Luhn logic where values > 9 have 9 subtracted. 5. `calculate_modulus`: correctly calculates positions and applies weights based on the digit's position relative to the end of the string (1-indexed `rightPos`)."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 26,
+  "visible_total": 30,
+  "holdout_pass": 128,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

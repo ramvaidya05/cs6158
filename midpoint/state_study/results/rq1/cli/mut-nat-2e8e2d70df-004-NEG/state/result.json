@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-004-NEG",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-004-NEG/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "dd474baed3bcd3d4",
+  "prompt_chars": 95725,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26836,
+   "output_tokens": 6283,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26836,
+    "candidatesTokenCount": 6283,
+    "totalTokenCount": 33119,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26836
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.66,
+  "explanation": "Corrected the OptionValidator check to properly allow empty checks or incorrect validation checks, fixing option initialization."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-002-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-002-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "1a2764e75df5347e",
+  "prompt_chars": 89107,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 24527,
+   "output_tokens": 6110,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 24527,
+    "candidatesTokenCount": 6110,
+    "totalTokenCount": 30637,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 24527
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.241,
+  "explanation": "Corrected lookup behavior in Options.getOption to properly check shortOpts first, fixing option resolution bugs."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

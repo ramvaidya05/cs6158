@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-006-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-006-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7295c07f232cb955",
+  "prompt_chars": 10297,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3547,
+   "output_tokens": 846,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3547,
+    "candidatesTokenCount": 846,
+    "totalTokenCount": 4393,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3547
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.027,
+  "explanation": "Fixed the bug in _to_digit where it incorrectly checked digit != -1 instead of digit == -1, which caused valid hexadecimal characters to be rejected as invalid and vice versa."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

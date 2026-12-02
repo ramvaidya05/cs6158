@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-029-BOOL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-029-BOOL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7169ac178c3a53ce",
+  "prompt_chars": 10600,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3147,
+   "output_tokens": 1262,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3147,
+    "candidatesTokenCount": 1262,
+    "totalTokenCount": 4409,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3147
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.823,
+  "explanation": "Fixed _is_blank_or_null to correctly return True when code is None, matching Java's GenericValidator.isBlankOrNull behavior."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-014-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "353d436976377517",
+ "prompt_chars": 93466,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 25867,
+  "output_tokens": 7132,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 25867,
+   "candidatesTokenCount": 7132,
+   "totalTokenCount": 32999,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 25867
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.627,
+ "explanation": "Corrected _getLongPrefix logic to check options.hasLongOption(prefix) rather than its negation, resolving the AttributeError encountered during partial matching and short option clustering in DefaultParser."
+}

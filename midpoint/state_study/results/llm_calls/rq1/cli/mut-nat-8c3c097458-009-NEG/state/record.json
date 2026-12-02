@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-009-NEG/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "1ec3731cfd36ea26",
+ "prompt_chars": 100231,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28486,
+  "output_tokens": 7131,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28486,
+   "candidatesTokenCount": 7131,
+   "totalTokenCount": 35617,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28486
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.926,
+ "explanation": "Corrected the logic in DefaultParser._handleUnknownToken to check self.stopAtNonOption instead of its negation when setting skipParsing, aligned _getMatchingLongOptions to pass the appropriate clean/raw tokens matching Java's exact method expectations, and passed the original test suite."
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-018-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-018-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "f7eb88ff0ed3f8fd",
+  "prompt_chars": 12722,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3921,
+   "output_tokens": 1270,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3921,
+    "candidatesTokenCount": 1270,
+    "totalTokenCount": 5191,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3921
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.975,
+  "explanation": "Fixed the missing raw_bytes variable definition inside _to_utf16_chars so that string encoding correctly handles UTF-16 bytes for checking Java-equivalent string bounds and characters."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/nat-793ecb580f/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "5d9f6e9037a7e2e7",
+ "prompt_chars": 92696,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 25466,
+  "output_tokens": 7431,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 25466,
+   "candidatesTokenCount": 7431,
+   "totalTokenCount": 32897,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 25466
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.443,
+ "explanation": "Corrected the Options addOption logic to register both the short option (opt) and long option key properly when an Option object is passed with a short option defined, ensuring both short and long lookups succeed as expected."
+}

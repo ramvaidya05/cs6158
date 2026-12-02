@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-020-NEG/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "a5a371e92ce1f408",
+ "prompt_chars": 10003,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3022,
+  "output_tokens": 1284,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3022,
+   "candidatesTokenCount": 1284,
+   "totalTokenCount": 4306,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3022
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.778,
+ "explanation": "Fixed the blank check logic in calculate where it incorrectly checked `not _is_blank_or_null` instead of `_is_blank_or_null`, raising a ValueError on null or blank inputs correctly, and allowing valid calculations to proceed."
+}

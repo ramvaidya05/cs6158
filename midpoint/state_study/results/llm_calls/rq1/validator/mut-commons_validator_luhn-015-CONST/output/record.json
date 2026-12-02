@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-015-CONST/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "5e725ecada90d67b",
+ "prompt_chars": 11933,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3695,
+  "output_tokens": 1315,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3695,
+   "candidatesTokenCount": 1315,
+   "totalTokenCount": 5010,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3695
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.875,
+ "explanation": "Fixed index out of range bug in UTF-16 conversion helper by safely checking list boundaries when indexing bytes."
+}

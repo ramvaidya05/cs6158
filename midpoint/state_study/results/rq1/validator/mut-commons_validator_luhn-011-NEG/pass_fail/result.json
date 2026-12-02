@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-011-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-011-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "a7276653b0cfa1e8",
+  "prompt_chars": 8829,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2645,
+   "output_tokens": 1265,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2645,
+    "candidatesTokenCount": 1265,
+    "totalTokenCount": 3910,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2645
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.277,
+  "explanation": "Fixed the blank strip condition bug in _is_blank_or_null where end was incorrectly evaluated, and removed the zero-sum exception check from calculate_modulus to properly allow zero-sum strings like '0' and '0000'."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 26,
+  "visible_total": 30,
+  "holdout_pass": 126,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 14,
+   "ok": 146
+  }
+ }
+}

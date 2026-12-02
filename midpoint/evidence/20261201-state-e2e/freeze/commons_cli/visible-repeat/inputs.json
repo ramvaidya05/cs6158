@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "cli-v4-visible-legacy-05",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "flag",
+        "args": [
+          "v",
+          "visible-verbose",
+          false,
+          "flag"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "value",
+        "args": [
+          "o",
+          "visible-output",
+          true,
+          "value"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "flag"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "value"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          false
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--visible-output="
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "v"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "visible-verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "visible-output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "value",
+        "method": "getValue",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "value",
+        "method": "getValues",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-07",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "flag",
+        "args": [
+          "v",
+          "visible-verbose",
+          false,
+          "flag"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "value",
+        "args": [
+          "o",
+          "visible-output",
+          true,
+          "value"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "flag"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "value"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          false
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "--",
+            "-v",
+            "visible-value-\ud83d\ude80"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "v"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "visible-verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "visible-output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "value",
+        "method": "getValue",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "value",
+        "method": "getValues",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-16",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "flag",
+        "args": [
+          "v",
+          "visible-verbose",
+          false,
+          "flag"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "value",
+        "args": [
+          "o",
+          "visible-output",
+          true,
+          "value"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "options",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "options",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "flag"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "value"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          false
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "options"
+          },
+          [
+            "-vovisible-value-\ud83d\ude80"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "v"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "visible-verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "visible-output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "value",
+        "method": "getValue",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "value",
+        "method": "getValues",
+        "args": []
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-28",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "replacement",
+        "args": [
+          "o",
+          "replacement",
+          false,
+          "new"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "replacement"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "replacement"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "output"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-29",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "replacement",
+        "args": [
+          "p",
+          "output",
+          false,
+          "new"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "replacement"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "p"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "o"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-34",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "third",
+            "-o",
+            "first",
+            "-o",
+            "second"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-36",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "getDescription",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "setDescription",
+        "args": [
+          "changed"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "getDescription",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "getArgName",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "setArgName",
+        "args": [
+          "FILE"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "getArgName",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "hasLongOpt",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "hasOptionalArg",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "setOptionalArg",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "hasOptionalArg",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "setArgs",
+        "args": [
+          2
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "getMatchingOptions",
+        "args": [
+          "out"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-o",
+            "first",
+            "second"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-40",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "json",
+        "args": [
+          "j",
+          "json",
+          false,
+          "JSON"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "xml",
+        "args": [
+          "x",
+          "xml",
+          false,
+          "XML"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "OptionGroup",
+        "save": "group",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "json"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "xml"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "setRequired",
+        "args": [
+          false
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOptionGroup",
+        "args": [
+          {
+            "ref": "group"
+          }
+        ],
+        "save": "optsAlias"
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "-j",
+            "-x"
+          ],
+          false
+        ],
+        "save": "cmd"
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-51",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--verbose=yes",
+            "-o",
+            "ignored"
+          ],
+          true
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getArgs",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "v"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-52",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "replacement",
+        "args": [
+          "o",
+          "new-output",
+          false,
+          "new"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "replacement"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "hasOption",
+        "args": [
+          "output"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output",
+            "old",
+            "--new-output"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValues",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "hasOption",
+        "args": [
+          "new-output"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-59",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "invalid",
+        "args": [
+          "two words",
+          "long-name",
+          true,
+          "invalid"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-68",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "json",
+        "args": [
+          "j",
+          "json",
+          false,
+          "JSON"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "xml",
+        "args": [
+          "x",
+          "xml",
+          false,
+          "XML"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "OptionGroup",
+        "save": "group",
+        "args": []
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "json"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "xml"
+          }
+        ]
+      },
+      {
+        "op": "call",
+        "on": "group",
+        "method": "setRequired",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOptionGroup",
+        "args": [
+          {
+            "ref": "group"
+          }
+        ],
+        "save": "optsAlias"
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--",
+            "--json"
+          ],
+          false
+        ],
+        "save": "cmd"
+      }
+    ]
+  },
+  {
+    "id": "cli-v4-visible-legacy-69",
+    "task": "commons_cli",
+    "operations": [
+      {
+        "op": "new",
+        "class": "Options",
+        "save": "opts",
+        "args": []
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "out",
+        "args": [
+          "o",
+          "output",
+          true,
+          "output"
+        ]
+      },
+      {
+        "op": "new",
+        "class": "Option",
+        "save": "verbose",
+        "args": [
+          "v",
+          "verbose",
+          false,
+          "verbose"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "opts",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "out"
+          }
+        ],
+        "save": "alias"
+      },
+      {
+        "op": "call",
+        "on": "alias",
+        "method": "addOption",
+        "args": [
+          {
+            "ref": "verbose"
+          }
+        ]
+      },
+      {
+        "op": "new",
+        "class": "DefaultParser",
+        "save": "parser",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "setOptionalArg",
+        "args": [
+          true
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output"
+          ],
+          false
+        ],
+        "save": "cmd"
+      },
+      {
+        "op": "call",
+        "on": "cmd",
+        "method": "getOptionValue",
+        "args": [
+          "o"
+        ]
+      },
+      {
+        "op": "call",
+        "on": "out",
+        "method": "setOptionalArg",
+        "args": [
+          false
+        ]
+      },
+      {
+        "op": "call",
+        "on": "parser",
+        "method": "parse",
+        "args": [
+          {
+            "ref": "opts"
+          },
+          [
+            "--output"
+          ],
+          false
+        ],
+        "save": "second"
+      }
+    ]
+  }
+]

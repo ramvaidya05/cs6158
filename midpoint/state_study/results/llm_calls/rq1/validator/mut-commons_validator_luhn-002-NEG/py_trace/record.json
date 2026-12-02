@@ -1,0 +1,35 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-002-NEG/py_trace",
+ "model": "gemini-3-flash-preview",
+ "prompt_sha256_16": "a69cff8c22ea5e3d",
+ "prompt_chars": 15560,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 5531,
+  "output_tokens": 1518,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 5531,
+   "candidatesTokenCount": 1518,
+   "totalTokenCount": 7049,
+   "cachedContentTokenCount": 1974,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5531
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1974
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3-flash-preview",
+ "elapsed": 8.167,
+ "explanation": "The translation faithfully implements the Apache Commons Validator logic. \n1. **ModulusCheckDigit**: Serves as the base class. The `calculate` method computes the check digit by subtracting the modulus result from the modulus value. `calculateModulus` iterates through the characters, applying the `toInt` and `weightedValue` methods.\n2. **LuhnCheckDigit**: Specifically overrides `weightedValue` to implement the Luhn algorithm (doubling digits in even positions from the right and subtracting 9 if the result is greater than 9).\n3. **toInt**: Uses a portable Python approach to simulate Java's `Character.getNumericValue` and `Character.isDigit` for 'Nd' (Number, Decimal Digit) category characters.\n4. **isBlankOrNull**: Replicates Java's `GenericValidator.isBlankOrNull` which checks for null or a string that, after trimming characters <= space (U+0020), is empty.\n5. **Error Handling**: Java's `CheckDigitException` is mapped to Python's `ValueError` as requested. The logic in `to_check_digit` was corrected to return the string representation for valid 0-9 digits instead of raising an error."
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-021-NEG",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-021-NEG/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ff4ac1ad2f081b58",
+  "prompt_chars": 98965,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28201,
+   "output_tokens": 6314,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28201,
+    "candidatesTokenCount": 6314,
+    "totalTokenCount": 34515,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28201
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.336,
+  "explanation": "Corrected the implementation of CommandLine.hasOption to properly check if the resolved Option instance is present in self.options, rather than checking membership using the option name/string directly. This aligns with Java behavior where CommandLine tracks specific Option instances."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

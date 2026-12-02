@@ -1,0 +1,31 @@
+{
+ "kind": "injected",
+ "subject": "validator",
+ "base": "translations/commons_validator_luhn.py",
+ "op": "ROR",
+ "fault_function": "LuhnCheckDigit.to_int",
+ "fault_line": 38,
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 30,
+  "holdout_pass": 68,
+  "holdout_total": 130,
+  "full_pass": false,
+  "visible_all": false,
+  "failing_visible_ids": [
+   "validator-visible-8",
+   "validator-visible-10",
+   "validator-visible-11",
+   "validator-visible-12",
+   "validator-visible-14",
+   "validator-visible-16",
+   "validator-visible-17",
+   "validator-visible-22",
+   "validator-visible-24"
+  ],
+  "statuses": {
+   "exception": 80,
+   "ok": 80
+  }
+ }
+}

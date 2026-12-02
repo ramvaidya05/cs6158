@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-029-BOOL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-029-BOOL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0245a148997efc04",
+  "prompt_chars": 10066,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3011,
+   "output_tokens": 1258,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3011,
+    "candidatesTokenCount": 1258,
+    "totalTokenCount": 4269,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3011
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.852,
+  "explanation": "Fixed _is_blank_or_null to correctly return True when code is None, preventing AttributeError when handling null inputs."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

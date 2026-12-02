@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-012-AOR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-012-AOR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "287af9aa2ad24c33",
+  "prompt_chars": 87548,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 23984,
+   "output_tokens": 6318,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 23984,
+    "candidatesTokenCount": 6318,
+    "totalTokenCount": 30302,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 23984
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.295,
+  "explanation": "Corrected expectedOpts updates and requirement checks in DefaultParser to properly handle both key strings and Option/OptionGroup objects during option cloning and registration."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

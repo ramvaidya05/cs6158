@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-012-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "6c4ef210ee54e141",
+ "prompt_chars": 10892,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3744,
+  "output_tokens": 911,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3744,
+   "candidatesTokenCount": 911,
+   "totalTokenCount": 4655,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3744
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.233,
+ "explanation": "Corrected the length check condition for decode_hex to properly verify odd numbers of characters using (length & 1) != 0 instead of not (length & 1 != 0), ensuring empty and even length inputs are decoded correctly. Also adjusted signed byte casting for Java compatibility."
+}

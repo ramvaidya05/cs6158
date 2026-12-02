@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-024-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-024-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "9c74faf3bfc9d397",
+  "prompt_chars": 8810,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3016,
+   "output_tokens": 920,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3016,
+    "candidatesTokenCount": 920,
+    "totalTokenCount": 3936,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3016
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.48,
+  "explanation": "Fixed the run function operation conditional branch bug where decode was skipped, aligned toDigit exception messages and signature with Java Hex.java expectations."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

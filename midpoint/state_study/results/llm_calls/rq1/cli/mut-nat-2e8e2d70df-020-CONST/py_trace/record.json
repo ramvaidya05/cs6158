@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-020-CONST/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "1a9c18c5199bb774",
+ "prompt_chars": 101064,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28573,
+  "output_tokens": 6311,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28573,
+   "candidatesTokenCount": 6311,
+   "totalTokenCount": 34884,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28573
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.471,
+ "explanation": "Fixed index check in long option handling (`_indexOfEqual(token) == -1` instead of `== -2`) matching the Java source implementation."
+}

@@ -1,0 +1,35 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-006-ROR/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "c92b36664b7c8fd3",
+ "prompt_chars": 15860,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 5771,
+  "output_tokens": 1300,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 5771,
+   "candidatesTokenCount": 1300,
+   "totalTokenCount": 7071,
+   "cachedContentTokenCount": 1977,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5771
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1977
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.949,
+ "explanation": "Corrected the position weight mapping for right_pos % 2 to match Java's LuhnCheckDigit weight table (2 for even, 1 for odd positions from the right, indexed by rightPos % 2). Also fixed isValid return condition to check if modulus_result == 0."
+}

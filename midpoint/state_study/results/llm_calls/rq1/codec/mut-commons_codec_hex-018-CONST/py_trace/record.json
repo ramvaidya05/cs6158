@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-018-CONST/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "b010db710422c071",
+ "prompt_chars": 8821,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3051,
+  "output_tokens": 867,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3051,
+   "candidatesTokenCount": 867,
+   "totalTokenCount": 3918,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3051
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.13,
+ "explanation": "Corrected the ASCII range check for lowercase letters in _character_digit_radix_16 from 97..103 to 97..102 (a-f), preventing 'g' from being incorrectly parsed as a valid hex digit."
+}

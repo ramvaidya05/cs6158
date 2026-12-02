@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-023-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-023-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "1ceb57c4fd0b03f9",
+  "prompt_chars": 100556,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28450,
+   "output_tokens": 6324,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28450,
+    "candidatesTokenCount": 6324,
+    "totalTokenCount": 34774,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28450
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.303,
+  "explanation": "Corrected Options.addOption to correctly populate longOpts when opt has a long option, and fixed other parser checks to ensure exact parity with Commons CLI 1.9.0."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-013-CONST/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "903d4067cd45fc73",
+ "prompt_chars": 9115,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3115,
+  "output_tokens": 955,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3115,
+   "candidatesTokenCount": 955,
+   "totalTokenCount": 4070,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3115
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.48,
+ "explanation": "Corrected the radix-16 digit parsing function to strictly accept standard ASCII hex digits (0-9, a-f, A-F) matching Java Character.digit behavior, which fixed unexpected acceptances of letters like 'z', 'g', or unicode characters."
+}

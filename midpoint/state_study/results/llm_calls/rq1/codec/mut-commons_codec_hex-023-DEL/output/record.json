@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-023-DEL/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "2ab2a983aa7b705d",
+ "prompt_chars": 11292,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3807,
+  "output_tokens": 1100,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3807,
+   "candidatesTokenCount": 1100,
+   "totalTokenCount": 4907,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3807
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.476,
+ "explanation": "Fixed the missing length variable definition in decode_hex so that decoding works correctly for empty and non-empty string inputs."
+}

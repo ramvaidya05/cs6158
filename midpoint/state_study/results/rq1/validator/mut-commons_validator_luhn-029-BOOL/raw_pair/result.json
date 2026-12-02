@@ -1,0 +1,43 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-029-BOOL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-029-BOOL/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "206a5cbea3be681f",
+  "prompt_chars": 10421,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3110,
+   "output_tokens": 1261,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3110,
+    "candidatesTokenCount": 1261,
+    "totalTokenCount": 4371,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3110
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.785,
+  "explanation": "Fixed `_is_blank_or_null` to correctly return True when code is None, avoiding AttributeError when handling null inputs."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 0,
+  "visible_total": 30,
+  "holdout_pass": 0,
+  "holdout_total": 130,
+  "statuses": {
+   "load_error": 160
+  }
+ }
+}

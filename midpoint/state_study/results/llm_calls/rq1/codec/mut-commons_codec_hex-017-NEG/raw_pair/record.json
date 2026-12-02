@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-017-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "84655d02972024db",
+ "prompt_chars": 11026,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3917,
+  "output_tokens": 764,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3917,
+   "candidatesTokenCount": 764,
+   "totalTokenCount": 4681,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3917
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.083,
+ "explanation": "Corrected string to code-units conversion by treating each character in Python strings directly as a single UTF-16 code unit (ord(ch)), avoiding incorrect surrogate-pair re-encoding of basic BMP characters."
+}

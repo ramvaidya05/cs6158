@@ -26,8 +26,9 @@ def assert_unchanged(original):
 def run_task(task, backend, *, max_repairs=5, modes=("cpython", "graal"), seed=6158,
              timeout=60, model_timeout=120, max_seconds=900, max_output_tokens=8192, output_token_budget=49152,
              directory=None, environment=None, suite=None, environment_repairs=False,
-             defer_holdout=False, feedback_mode="full", retry_memory=False, compact_cli=False):
-    if feedback_mode not in ("full", "basic", "operation", "pruned"):
+             defer_holdout=False, feedback_mode="full", retry_memory=False, compact_cli=False,
+             semantic_guidance=False):
+    if feedback_mode not in ("full", "basic", "operation", "pruned", "final", "trace", "state"):
         raise ValueError("Unknown feedback mode")
     if not 0 <= max_repairs <= 5:
         raise ValueError("Allowed repair count is 0 through 5")
@@ -43,7 +44,7 @@ def run_task(task, backend, *, max_repairs=5, modes=("cpython", "graal"), seed=6
         raise RuntimeError("Live generated code requires container isolation; local execution refused")
     case_source = suite.cases if suite else cases
     tester = TestsuiteAgent(environment)
-    migration = MigrationAgent(backend, compact_cli=compact_cli) if compact_cli else MigrationAgent(backend)
+    migration = MigrationAgent(backend, compact_cli=compact_cli, semantic_guidance=semantic_guidance)
     from .retry_memory import RetryMemory
     memory = RetryMemory(directory) if retry_memory else None
     guard = protected_hashes()
@@ -55,7 +56,8 @@ def run_task(task, backend, *, max_repairs=5, modes=("cpython", "graal"), seed=6
                 "environment": environment.doctor(),
                 "evaluation_suite": suite.identity() if suite else {"kind": "public_demo"},
                 "environment_repairs": environment_repairs, "feedback_mode": feedback_mode,
-                "retry_memory": retry_memory, "compact_cli": compact_cli, "dependency_policy": "stdlib-only-v1",
+                "retry_memory": retry_memory, "compact_cli": compact_cli, "semantic_guidance": semantic_guidance,
+                "dependency_policy": "stdlib-only-v1",
                 "child_locale": {"LANG": "C.UTF-8", "LC_ALL": "C.UTF-8", "TZ": "UTC"},
                 "holdout_policy": ("Frozen evaluator-only suite; excluded from model context; scored after selection"
                                    if suite else "Public demo cases; excluded from model context; scored after selection only"),
@@ -181,7 +183,15 @@ def run_task(task, backend, *, max_repairs=5, modes=("cpython", "graal"), seed=6
             save_json(directory / "result.json", state)
             # Repair from the best checkpoint, never from a rejected regression.
             previous = best_path.read_text(encoding="utf-8")
-            feedback = migration.feedback(best) if feedback_mode == "full" else migration.feedback(best, feedback_mode)
+            if feedback_mode == "state":
+                # Ordinary expected/actual feedback plus the first cross-language state divergence.
+                from .state_feedback import build as state_feedback
+                event("state_trace", attempt=attempt)
+                feedback = state_feedback(best, best_path, migration.feedback(best))
+                if isinstance(feedback, dict) and "state_divergence" in feedback:
+                    (folder / "state_feedback.txt").write_text(feedback["state_divergence"], encoding="utf-8")
+            else:
+                feedback = migration.feedback(best) if feedback_mode == "full" else migration.feedback(best, feedback_mode)
             if summary["all_pass"]:
                 state["stop_reason"] = "visible_pass"
                 break
@@ -200,6 +210,11 @@ def run_task(task, backend, *, max_repairs=5, modes=("cpython", "graal"), seed=6
         save_json(directory / "selection.json", {"attempt": state["best_attempt"],
                   "sha256": sha256(final), "selection_inputs": "visible results only"})
         event("selection_frozen")
+        if feedback_mode == "state":
+            # Gate-study integration: advisory warnings only; selection is already frozen.
+            from .state_feedback import warnings as state_warnings
+            state["state_warnings"] = state_warnings(final, visible)
+            save_json(directory / "state_warnings.json", state["state_warnings"])
         state["status"] = "selected"
         if defer_holdout:
             return directory, state

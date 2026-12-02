@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-006-ROR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-006-ROR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "db29bf0d8948ae69",
+  "prompt_chars": 9461,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2882,
+   "output_tokens": 1262,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2882,
+    "candidatesTokenCount": 1262,
+    "totalTokenCount": 4144,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2882
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.796,
+  "explanation": "Corrected the ModulusCheckDigit.isValid check where modulusResult == 0 was erroneously inverted to != 0 in the previous translation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

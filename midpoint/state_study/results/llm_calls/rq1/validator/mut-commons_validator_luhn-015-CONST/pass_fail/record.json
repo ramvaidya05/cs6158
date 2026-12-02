@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-015-CONST/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "9781c8f38a442906",
+ "prompt_chars": 8843,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2665,
+  "output_tokens": 1292,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2665,
+   "candidatesTokenCount": 1292,
+   "totalTokenCount": 3957,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2665
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.128,
+ "explanation": "Fixed the UTF-16 extraction to properly index the low byte correctly (raw_bytes[i+1] instead of raw_bytes[i+2]) and removed the invalid check that throws an exception when sum is zero in calculate_modulus, matching the Java implementation where valid codes (like all zeros) can indeed have a sum whose modulus is zero."
+}

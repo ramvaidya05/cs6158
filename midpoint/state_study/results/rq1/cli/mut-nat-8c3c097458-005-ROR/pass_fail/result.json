@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-005-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-005-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "d3651e66918d8721",
+  "prompt_chars": 85141,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 23121,
+   "output_tokens": 6924,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 23121,
+    "candidatesTokenCount": 6924,
+    "totalTokenCount": 30045,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 23121
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.553,
+  "explanation": "Fixed the slice bounds bug in DefaultParser._isShortOption where optName was extracted incorrectly when pos != -1, which caused short options followed by other options to fail parsing correctly."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-017-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-017-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "87d9a0839172aeea",
+  "prompt_chars": 9547,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3261,
+   "output_tokens": 1066,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3261,
+    "candidatesTokenCount": 1066,
+    "totalTokenCount": 4327,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3261
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.843,
+  "explanation": "Translated the Hex methods faithfully from Java to Python following the class structure, handling uppercase and lowercase hex decoding/encoding, supporting Unicode and ASCII digits properly, and raising ValueError on failure."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 0,
+  "visible_total": 21,
+  "holdout_pass": 0,
+  "holdout_total": 110,
+  "statuses": {
+   "load_error": 131
+  }
+ }
+}

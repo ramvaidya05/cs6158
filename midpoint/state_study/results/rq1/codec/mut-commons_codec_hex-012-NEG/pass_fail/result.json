@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-012-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-012-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "a5f195485fd40676",
+  "prompt_chars": 8797,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3008,
+   "output_tokens": 1123,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3008,
+    "candidatesTokenCount": 1123,
+    "totalTokenCount": 4131,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3008
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.621,
+  "explanation": "Corrected the decode condition for odd-length strings and ensured robust hexadecimal character parsing and conversion matching Java's Hex and Character.digit behavior."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 109,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 119,
+   "exception": 12
+  }
+ }
+}

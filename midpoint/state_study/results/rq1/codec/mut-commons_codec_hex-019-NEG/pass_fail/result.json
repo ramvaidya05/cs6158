@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-019-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-019-NEG/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "822b372de9b89b62",
+  "prompt_chars": 8819,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3024,
+   "output_tokens": 1093,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3024,
+    "candidatesTokenCount": 1093,
+    "totalTokenCount": 4117,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3024
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.831,
+  "explanation": "Corrected the hexadecimal parsing logic in toDigit to correctly evaluate lowercase a-f (ASCII 97-102) instead of skipping them, aligning fully with Java's Character.digit behavior."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

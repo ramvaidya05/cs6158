@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-014-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "8f4adc1568b51ce5",
+ "prompt_chars": 8757,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2995,
+  "output_tokens": 875,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2995,
+   "candidatesTokenCount": 875,
+   "totalTokenCount": 3870,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2995
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.31,
+ "explanation": "Fixed the _to_digit / toDigit helper function to correctly assign the return value of _character_digit_radix_16 to a variable and check it against -1, resolving the NameError causing decode failures."
+}

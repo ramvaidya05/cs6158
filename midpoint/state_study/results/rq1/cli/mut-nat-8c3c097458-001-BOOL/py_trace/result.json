@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-001-BOOL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-001-BOOL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "e83ca5c114b74edf",
+  "prompt_chars": 94148,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 25931,
+   "output_tokens": 7101,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 25931,
+    "candidatesTokenCount": 7101,
+    "totalTokenCount": 33032,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 25931
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.512,
+  "explanation": "Fixed requiresArg() logic in Option class to return false when optionalArg is true, aligning with Java behavior where optional arguments do not trigger MissingArgumentException."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

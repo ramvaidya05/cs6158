@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-012-NEG",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-012-NEG/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "27d126da7eff651b",
+  "prompt_chars": 11089,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3663,
+   "output_tokens": 1203,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3663,
+    "candidatesTokenCount": 1203,
+    "totalTokenCount": 4866,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3663
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.231,
+  "explanation": "Fixed decodeHex condition for odd lengths, properly structured method names to mirror the Java code structure, and ensured correct exception throwing using DecoderException."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 16,
+  "visible_total": 21,
+  "holdout_pass": 58,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 60,
+   "exception": 71
+  }
+ }
+}

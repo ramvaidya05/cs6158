@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-021-ALIAS/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "be8e6a7f0495e125",
+ "prompt_chars": 91281,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 25272,
+  "output_tokens": 7112,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 25272,
+   "candidatesTokenCount": 7112,
+   "totalTokenCount": 32384,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 25272
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.939,
+ "explanation": "Fixed Option.clone() to correctly deep-copy the values list so that duplicated option processing doesn't share state across instances, making all visible-legacy operations pass successfully."
+}

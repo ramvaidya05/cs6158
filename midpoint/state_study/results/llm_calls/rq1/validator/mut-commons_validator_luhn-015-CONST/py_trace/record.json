@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-015-CONST/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "87bd4f6c2c693aba",
+ "prompt_chars": 12647,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3914,
+  "output_tokens": 1299,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3914,
+   "candidatesTokenCount": 1299,
+   "totalTokenCount": 5213,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3914
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.21,
+ "explanation": "Fixed the IndexError in UTF-16 decoding by properly checking byte length bounds, and handled edge cases properly."
+}

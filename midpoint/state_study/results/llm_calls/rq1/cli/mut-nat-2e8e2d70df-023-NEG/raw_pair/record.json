@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-023-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "38925f2a25de5477",
+ "prompt_chars": 101465,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28746,
+  "output_tokens": 6112,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28746,
+   "candidatesTokenCount": 6112,
+   "totalTokenCount": 34858,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28746
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.154,
+ "explanation": "Corrected the long option registration condition in Options.addOption so long options are properly stored in longOpts, allowing DefaultParser to recognize and parse them correctly."
+}

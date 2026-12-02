@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-007-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-007-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ac2f9e950f253bae",
+  "prompt_chars": 12997,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4508,
+   "output_tokens": 991,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4508,
+    "candidatesTokenCount": 991,
+    "totalTokenCount": 5499,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4508
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.419,
+  "explanation": "Fixed the `to_int` decimal conversion implementation to correctly extract digit values instead of using an incorrect portable mapper, aligning with Java's `Character.getNumericValue()` for standard decimal characters."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 27,
+  "visible_total": 30,
+  "holdout_pass": 126,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

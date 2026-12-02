@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-014-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-014-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "965208fc4cbae568",
+  "prompt_chars": 11044,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3327,
+   "output_tokens": 1265,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3327,
+    "candidatesTokenCount": 1265,
+    "totalTokenCount": 4592,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3327
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.959,
+  "explanation": "Fixed the NameError by instantiating `luhn = LuhnCheckDigit()` before the `run` function, preserving all method structures and Java compatibility."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-009-CONST",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-009-CONST/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "4e4a7a268944c611",
+  "prompt_chars": 10971,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3723,
+   "output_tokens": 1480,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3723,
+    "candidatesTokenCount": 1480,
+    "totalTokenCount": 5203,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3723
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.622,
+  "explanation": "Corrected the index increment logic in decode_hex_impl to properly process adjacent character pairs rather than skipping every other character, aligning it with Java's decodeHex implementation."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

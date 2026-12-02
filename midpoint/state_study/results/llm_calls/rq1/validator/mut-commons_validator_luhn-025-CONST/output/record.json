@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-025-CONST/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "2694ee0cc70e24f8",
+ "prompt_chars": 9281,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2838,
+  "output_tokens": 1299,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2838,
+   "candidatesTokenCount": 1299,
+   "totalTokenCount": 4137,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2838
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.101,
+ "explanation": "Corrected the position weight index calculation to use `(right_pos - 1) % 2` to match the Java `rightPos % 2` index mapping when `rightPos` starts at 1, and fixed the weighted value overflow deduction from `-10` to `-9`."
+}

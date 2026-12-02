@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-007-NEG/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "55a3a7eeee4b37cb",
+ "prompt_chars": 14138,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4887,
+  "output_tokens": 1008,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4887,
+   "candidatesTokenCount": 1008,
+   "totalTokenCount": 5895,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4887
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.439,
+ "explanation": "Corrected to_int to properly compute the numeric value of standard digits instead of using a faulty subtraction base, matching Java Character.getNumericValue behavior."
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-003-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-003-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "383bc05be39e9a42",
+  "prompt_chars": 8525,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2548,
+   "output_tokens": 1269,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2548,
+    "candidatesTokenCount": 1269,
+    "totalTokenCount": 3817,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2548
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.812,
+  "explanation": "Fixed the blank check bounds condition where start <= end allowed index out of bounds on empty strings, causing an error when evaluating empty string inputs."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 29,
+  "visible_total": 30,
+  "holdout_pass": 129,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 20,
+   "ok": 140
+  }
+ }
+}

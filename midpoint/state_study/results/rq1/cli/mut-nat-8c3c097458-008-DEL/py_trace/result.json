@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-008-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-008-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "6724e4d159c4e662",
+  "prompt_chars": 104160,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29577,
+   "output_tokens": 7105,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29577,
+    "candidatesTokenCount": 7105,
+    "totalTokenCount": 36682,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29577
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.304,
+  "explanation": "Corrected the missing allowPartialMatching argument assignment in DefaultParser.__init__ and ensured all features fully match the Java Commons CLI 1.9.0 behaviors."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

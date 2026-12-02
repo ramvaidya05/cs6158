@@ -1,0 +1,142 @@
+[
+  {
+    "id": "csv-v2-holdout-composed-escape-0-1",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"item10921!n\u03a9\"|tail!nend\r\n",
+    "config": {
+      "delimiter": "|",
+      "escape": "!"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-composed-escape-0-4",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"item10921!f\u03a9\"|tail!fend\r\n",
+    "config": {
+      "delimiter": "|",
+      "escape": "!"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-composed-escape-0-5",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"item10921!q\u03a9\"|tail!qend\r\n",
+    "config": {
+      "delimiter": "|",
+      "escape": "!"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-escaped-physical-0",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "item10921!\nnext|x!\ry",
+    "config": {
+      "delimiter": "|",
+      "escape": "!"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-composed-escape-1-3",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"item63224!b\u03a9\":tail!bend\r\n",
+    "config": {
+      "delimiter": ":",
+      "escape": "!"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-composed-escape-2-2",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\"item72517!t\u03a9\"\ttail!tend\r\n",
+    "config": {
+      "delimiter": "\t",
+      "escape": "!"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-character-validation-0",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "fresh;record",
+    "config": {
+      "delimiter": "\ud83e\uddea"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-character-validation-2",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "fresh;record",
+    "config": {
+      "delimiter": ";",
+      "escape": "\ud83e\uddea"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-mode-composition-2",
+    "task": "commons_csv",
+    "operation": "print",
+    "records": [
+      [
+        null,
+        "absent",
+        "",
+        "x|y"
+      ],
+      [
+        "a!b",
+        "c\"d",
+        "line\r\nnext",
+        "  edge  "
+      ]
+    ],
+    "config": {
+      "quote_mode": "MINIMAL",
+      "null_string": "absent",
+      "delimiter": "|",
+      "escape": "!",
+      "record_separator": "\n"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-null-composition-4",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "absent|\"absent\"|\"\"|\n\"v|w\"|absent|tail|",
+    "config": {
+      "quote_mode": "NONE",
+      "null_string": "absent",
+      "delimiter": "|",
+      "escape": "!",
+      "record_separator": "\n"
+    }
+  },
+  {
+    "id": "csv-v2-holdout-space-composition-0",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\u00a0one\u00a0;\"\u00a0two\u00a0\";\r\n",
+    "config": {
+      "delimiter": ";",
+      "trim": true,
+      "ignore_surrounding_spaces": true
+    }
+  },
+  {
+    "id": "csv-v2-holdout-space-composition-2",
+    "task": "commons_csv",
+    "operation": "parse",
+    "text": "\u202fone\u202f;\"\u202ftwo\u202f\";\r\n",
+    "config": {
+      "delimiter": ";",
+      "trim": true,
+      "ignore_surrounding_spaces": true
+    }
+  }
+]

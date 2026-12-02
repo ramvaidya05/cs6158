@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-016-ROR/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "b5fb04ec34b9c7b4",
+ "prompt_chars": 101051,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28571,
+  "output_tokens": 6307,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28571,
+   "candidatesTokenCount": 6307,
+   "totalTokenCount": 34878,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28571
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.508,
+ "explanation": "Corrected the long option checking in DefaultParser._handleLongOption to correctly branch based on the presence of an equal sign (comparing to -1 instead of != -1 for without equal), fixing parsing failures on long options."
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-018-DEL/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "9edd84837120fcb2",
+ "prompt_chars": 105198,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 30030,
+  "output_tokens": 7115,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 30030,
+   "candidatesTokenCount": 7115,
+   "totalTokenCount": 37145,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 30030
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.581,
+ "explanation": "Fixed the NameError in CommandLine._resolveOption where 'actual' was not defined by properly assigning it using _Util.stripLeadingHyphens(opt)."
+}

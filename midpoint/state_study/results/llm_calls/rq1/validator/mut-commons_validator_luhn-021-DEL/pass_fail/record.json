@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-021-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "a8b9a49ccb742b2e",
+ "prompt_chars": 8816,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2657,
+  "output_tokens": 1283,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2657,
+   "candidatesTokenCount": 1283,
+   "totalTokenCount": 3940,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2657
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.885,
+ "explanation": "Corrected the calculate_modulus method loop to properly compute lth inside the loop iteration according to the Java source, and fixed the _java_decimal_portable value lookup. Also removed the strict total == 0 check digit exception throwing which was incorrectly blocking valid zero-sum codes."
+}

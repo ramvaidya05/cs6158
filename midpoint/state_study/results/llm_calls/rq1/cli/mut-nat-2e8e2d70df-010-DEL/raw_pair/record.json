@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-010-DEL/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "4e9b2b668dd0e6ac",
+ "prompt_chars": 105114,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 30217,
+  "output_tokens": 6289,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 30217,
+   "candidatesTokenCount": 6289,
+   "totalTokenCount": 36506,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 30217
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.473,
+ "explanation": "Fixed Option.clone() to correctly deepcopy values list instead of referencing the original list, so cloned options maintain independent values lists."
+}

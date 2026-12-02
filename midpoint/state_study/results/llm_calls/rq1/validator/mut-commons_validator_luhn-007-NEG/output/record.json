@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-007-NEG/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "3594c19d52c36414",
+ "prompt_chars": 9508,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2902,
+  "output_tokens": 1273,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2902,
+   "candidatesTokenCount": 1273,
+   "totalTokenCount": 4175,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2902
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.833,
+ "explanation": "Corrected the POSITION_WEIGHT array order to [1, 2] instead of [2, 1] to properly match Luhn's algorithm weights based on right position modulus indexing."
+}

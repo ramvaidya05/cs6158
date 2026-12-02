@@ -1,0 +1,44 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-005-ROR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-005-ROR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "3586ac677d69c4d7",
+  "prompt_chars": 92485,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 25294,
+   "output_tokens": 8726,
+   "thinking_tokens": 1615,
+   "provider_usage": {
+    "promptTokenCount": 25294,
+    "candidatesTokenCount": 7111,
+    "totalTokenCount": 34020,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 25294
+     }
+    ],
+    "thoughtsTokenCount": 1615,
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 16.536,
+  "explanation": "Fixed short option name extraction when parsing tokens without equals signs, ensuring correct classification of options starting with a hyphen."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

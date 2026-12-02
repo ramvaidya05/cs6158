@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-011-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-011-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "d467cce603e334a2",
+  "prompt_chars": 8807,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3015,
+   "output_tokens": 974,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3015,
+    "candidatesTokenCount": 974,
+    "totalTokenCount": 3989,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3015
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.456,
+  "explanation": "Fixed the decode loop termination condition from 'j <= length' to 'j < length' and handled the optional out array properly, mirroring the Java Hex methods structure."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

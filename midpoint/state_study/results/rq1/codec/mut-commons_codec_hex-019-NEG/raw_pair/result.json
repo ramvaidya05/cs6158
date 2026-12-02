@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-019-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-019-NEG/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "4b830fcbfeec1c24",
+  "prompt_chars": 11507,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4167,
+   "output_tokens": 1131,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4167,
+    "candidatesTokenCount": 1131,
+    "totalTokenCount": 5298,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4167
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.638,
+  "explanation": "Corrected the ASCII range checks in _character_digit_radix_16 where lowercase 'a'-'f' was improperly negated and checked, resolving the failures in decoding lowercase, uppercase, and mixed-case hex strings."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-0827d27e1a",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/nat-0827d27e1a/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0dd3c5277a4c947b",
+  "prompt_chars": 108048,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 30742,
+   "output_tokens": 7946,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 30742,
+    "candidatesTokenCount": 7946,
+    "totalTokenCount": 38688,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 30742
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 14.519,
+  "explanation": "Corrected constructor argument ordering and overload checks for Option, handled validation loops without recursion, and properly configured OptionGroup and Options interactions."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 59,
+  "visible_total": 75,
+  "holdout_pass": 8,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

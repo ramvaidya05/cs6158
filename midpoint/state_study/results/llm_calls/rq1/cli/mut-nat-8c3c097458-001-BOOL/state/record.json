@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-001-BOOL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "a451d4ee8a76e123",
+ "prompt_chars": 89215,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24487,
+  "output_tokens": 7119,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24487,
+   "candidatesTokenCount": 7119,
+   "totalTokenCount": 31606,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24487
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.262,
+ "explanation": "Corrected requiresArg method in Option class to return false when optionalArg is true, mirroring Java behavior precisely and fixing the failing tests."
+}

@@ -1,0 +1,6551 @@
+{
+  "seed": 20261201,
+  "per_task": {
+    "visible": 13,
+    "holdout": 12
+  },
+  "tasks": {
+    "commons_validator_luhn": {
+      "visible": {
+        "cases": [
+          {
+            "id": "validator-visible-1",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": null
+          },
+          {
+            "id": "validator-visible-2",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": ""
+          },
+          {
+            "id": "validator-visible-4",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0"
+          },
+          {
+            "id": "validator-visible-5",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "0"
+          },
+          {
+            "id": "validator-visible-6",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "0000"
+          },
+          {
+            "id": "validator-visible-7",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "0000"
+          },
+          {
+            "id": "validator-visible-10",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "79927398713"
+          },
+          {
+            "id": "validator-visible-22",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\uff11\uff12"
+          },
+          {
+            "id": "validator-visible-25",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u0661\u0662"
+          },
+          {
+            "id": "validator-visible-26",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u00b23"
+          },
+          {
+            "id": "validator-visible-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u00b23"
+          },
+          {
+            "id": "validator-visible-28",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\ud835\udfd92"
+          },
+          {
+            "id": "validator-visible-29",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\ud835\udfd92"
+          }
+        ],
+        "reference": [
+          {
+            "id": "validator-visible-1",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-visible-2",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          {
+            "id": "validator-visible-4",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          {
+            "id": "validator-visible-5",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-visible-6",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          {
+            "id": "validator-visible-7",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-visible-10",
+            "status": "ok",
+            "value": "8"
+          },
+          {
+            "id": "validator-visible-22",
+            "status": "ok",
+            "value": "5"
+          },
+          {
+            "id": "validator-visible-25",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-visible-26",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          {
+            "id": "validator-visible-27",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-visible-28",
+            "status": "exception",
+            "type": "CheckDigitException"
+          },
+          {
+            "id": "validator-visible-29",
+            "status": "ok",
+            "value": false
+          }
+        ]
+      },
+      "holdout": {
+        "cases": [
+          {
+            "id": "validator-holdout-24",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "761255848942141545779931587132954"
+          },
+          {
+            "id": "validator-holdout-27",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "70672554099517321"
+          },
+          {
+            "id": "validator-holdout-42",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "6790843818646131463435952468872199325"
+          },
+          {
+            "id": "validator-holdout-44",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "706921539582853106412866135556196031"
+          },
+          {
+            "id": "validator-holdout-64",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "64827816985513293432023680062"
+          },
+          {
+            "id": "validator-holdout-77",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "113363560913303947409250531229216306737"
+          },
+          {
+            "id": "validator-holdout-84",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "6315132230586171689895815297360337387355219455836348015"
+          },
+          {
+            "id": "validator-holdout-93",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "5"
+          },
+          {
+            "id": "validator-holdout-101",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "9"
+          },
+          {
+            "id": "validator-holdout-112",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u096c\u096d"
+          },
+          {
+            "id": "validator-holdout-116",
+            "task": "commons_validator_luhn",
+            "operation": "calculate",
+            "data": "\u0664\u0665\u0666"
+          },
+          {
+            "id": "validator-holdout-119",
+            "task": "commons_validator_luhn",
+            "operation": "isValid",
+            "data": "\u21632"
+          }
+        ],
+        "reference": [
+          {
+            "id": "validator-holdout-24",
+            "status": "ok",
+            "value": "4"
+          },
+          {
+            "id": "validator-holdout-27",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-holdout-42",
+            "status": "ok",
+            "value": "4"
+          },
+          {
+            "id": "validator-holdout-44",
+            "status": "ok",
+            "value": "8"
+          },
+          {
+            "id": "validator-holdout-64",
+            "status": "ok",
+            "value": "3"
+          },
+          {
+            "id": "validator-holdout-77",
+            "status": "ok",
+            "value": true
+          },
+          {
+            "id": "validator-holdout-84",
+            "status": "ok",
+            "value": "8"
+          },
+          {
+            "id": "validator-holdout-93",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-holdout-101",
+            "status": "ok",
+            "value": false
+          },
+          {
+            "id": "validator-holdout-112",
+            "status": "ok",
+            "value": "9"
+          },
+          {
+            "id": "validator-holdout-116",
+            "status": "ok",
+            "value": "4"
+          },
+          {
+            "id": "validator-holdout-119",
+            "status": "ok",
+            "value": false
+          }
+        ]
+      }
+    },
+    "commons_codec_hex": {
+      "visible": {
+        "cases": [
+          {
+            "id": "codec-visible-000",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [],
+            "lower": true
+          },
+          {
+            "id": "codec-visible-001",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [],
+            "lower": false
+          },
+          {
+            "id": "codec-visible-002",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              0
+            ],
+            "lower": true
+          },
+          {
+            "id": "codec-visible-004",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              0,
+              15,
+              16,
+              127,
+              128,
+              255
+            ],
+            "lower": true
+          },
+          {
+            "id": "codec-visible-005",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              1,
+              171,
+              205
+            ],
+            "lower": false
+          },
+          {
+            "id": "codec-visible-006",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "",
+            "lower": true
+          },
+          {
+            "id": "codec-visible-007",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "00",
+            "lower": true
+          },
+          {
+            "id": "codec-visible-008",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "ff",
+            "lower": true
+          },
+          {
+            "id": "codec-visible-009",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "Ff",
+            "lower": true
+          },
+          {
+            "id": "codec-visible-013",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "zz",
+            "lower": true
+          },
+          {
+            "id": "codec-visible-015",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "123",
+            "lower": true
+          },
+          {
+            "id": "codec-v2-visible-17",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "\u0662a",
+            "lower": true
+          },
+          {
+            "id": "codec-v2-visible-18",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "\ud835\udfd1b",
+            "lower": true
+          }
+        ],
+        "reference": [
+          {
+            "id": "codec-visible-000",
+            "status": "ok",
+            "value": ""
+          },
+          {
+            "id": "codec-visible-001",
+            "status": "ok",
+            "value": ""
+          },
+          {
+            "id": "codec-visible-002",
+            "status": "ok",
+            "value": "00"
+          },
+          {
+            "id": "codec-visible-004",
+            "status": "ok",
+            "value": "000f107f80ff"
+          },
+          {
+            "id": "codec-visible-005",
+            "status": "ok",
+            "value": "01ABCD"
+          },
+          {
+            "id": "codec-visible-006",
+            "status": "ok",
+            "value": []
+          },
+          {
+            "id": "codec-visible-007",
+            "status": "ok",
+            "value": [
+              0
+            ]
+          },
+          {
+            "id": "codec-visible-008",
+            "status": "ok",
+            "value": [
+              255
+            ]
+          },
+          {
+            "id": "codec-visible-009",
+            "status": "ok",
+            "value": [
+              255
+            ]
+          },
+          {
+            "id": "codec-visible-013",
+            "status": "exception",
+            "type": "DecoderException"
+          },
+          {
+            "id": "codec-visible-015",
+            "status": "exception",
+            "type": "DecoderException"
+          },
+          {
+            "id": "codec-v2-visible-17",
+            "status": "ok",
+            "value": [
+              42
+            ]
+          },
+          {
+            "id": "codec-v2-visible-18",
+            "status": "exception",
+            "type": "DecoderException"
+          }
+        ]
+      },
+      "holdout": {
+        "cases": [
+          {
+            "id": "codec-v2-holdout-19",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "35D89334A538C8951BB6038595FF7BF4",
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-22",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              148,
+              229,
+              171,
+              1,
+              116,
+              76,
+              60,
+              9,
+              234,
+              175,
+              100,
+              130,
+              147,
+              198
+            ],
+            "lower": false
+          },
+          {
+            "id": "codec-v2-holdout-23",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "94E5AB01744C3C09EAAF648293C6",
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-26",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              51,
+              201,
+              24,
+              160,
+              89,
+              246,
+              172,
+              183,
+              122,
+              102
+            ],
+            "lower": false
+          },
+          {
+            "id": "codec-v2-holdout-41",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "72d0586c10f9b51bce96330aedbd99a4799f04c9",
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-48",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              175,
+              29,
+              110,
+              16,
+              89,
+              19,
+              63,
+              226,
+              164,
+              92,
+              209,
+              135,
+              127,
+              184,
+              239,
+              66,
+              116,
+              48,
+              196,
+              29,
+              137,
+              194,
+              191,
+              159,
+              202,
+              60,
+              128
+            ],
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-50",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              181,
+              183,
+              207,
+              62,
+              169,
+              204,
+              183,
+              111,
+              91,
+              142,
+              106,
+              35,
+              62,
+              29,
+              108,
+              92,
+              112,
+              66,
+              214,
+              239,
+              181,
+              253,
+              136,
+              179,
+              24,
+              147,
+              5,
+              167,
+              246,
+              69,
+              192,
+              90,
+              66,
+              254,
+              123,
+              251
+            ],
+            "lower": false
+          },
+          {
+            "id": "codec-v2-holdout-64",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              170,
+              120,
+              219,
+              128,
+              227,
+              41,
+              207,
+              50,
+              3
+            ],
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-65",
+            "task": "commons_codec_hex",
+            "operation": "decode",
+            "data": "aa78db80e329cf3203",
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-80",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              251,
+              2,
+              66,
+              27,
+              179,
+              20,
+              132,
+              223,
+              253
+            ],
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-84",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              199,
+              219,
+              19,
+              15,
+              101,
+              227,
+              217,
+              51,
+              136,
+              188,
+              196,
+              90,
+              7,
+              122,
+              110,
+              52,
+              77,
+              28,
+              113,
+              25,
+              27,
+              239,
+              253,
+              205,
+              185,
+              47,
+              4,
+              254,
+              107,
+              91,
+              116,
+              150,
+              96,
+              41,
+              251,
+              149
+            ],
+            "lower": true
+          },
+          {
+            "id": "codec-v2-holdout-86",
+            "task": "commons_codec_hex",
+            "operation": "encode",
+            "data": [
+              77,
+              28,
+              87,
+              83,
+              58,
+              165,
+              75,
+              49,
+              45,
+              34,
+              230,
+              80,
+              157,
+              248
+            ],
+            "lower": false
+          }
+        ],
+        "reference": [
+          {
+            "id": "codec-v2-holdout-19",
+            "status": "ok",
+            "value": [
+              53,
+              216,
+              147,
+              52,
+              165,
+              56,
+              200,
+              149,
+              27,
+              182,
+              3,
+              133,
+              149,
+              255,
+              123,
+              244
+            ]
+          },
+          {
+            "id": "codec-v2-holdout-22",
+            "status": "ok",
+            "value": "94E5AB01744C3C09EAAF648293C6"
+          },
+          {
+            "id": "codec-v2-holdout-23",
+            "status": "ok",
+            "value": [
+              148,
+              229,
+              171,
+              1,
+              116,
+              76,
+              60,
+              9,
+              234,
+              175,
+              100,
+              130,
+              147,
+              198
+            ]
+          },
+          {
+            "id": "codec-v2-holdout-26",
+            "status": "ok",
+            "value": "33C918A059F6ACB77A66"
+          },
+          {
+            "id": "codec-v2-holdout-41",
+            "status": "ok",
+            "value": [
+              114,
+              208,
+              88,
+              108,
+              16,
+              249,
+              181,
+              27,
+              206,
+              150,
+              51,
+              10,
+              237,
+              189,
+              153,
+              164,
+              121,
+              159,
+              4,
+              201
+            ]
+          },
+          {
+            "id": "codec-v2-holdout-48",
+            "status": "ok",
+            "value": "af1d6e1059133fe2a45cd1877fb8ef427430c41d89c2bf9fca3c80"
+          },
+          {
+            "id": "codec-v2-holdout-50",
+            "status": "ok",
+            "value": "B5B7CF3EA9CCB76F5B8E6A233E1D6C5C7042D6EFB5FD88B3189305A7F645C05A42FE7BFB"
+          },
+          {
+            "id": "codec-v2-holdout-64",
+            "status": "ok",
+            "value": "aa78db80e329cf3203"
+          },
+          {
+            "id": "codec-v2-holdout-65",
+            "status": "ok",
+            "value": [
+              170,
+              120,
+              219,
+              128,
+              227,
+              41,
+              207,
+              50,
+              3
+            ]
+          },
+          {
+            "id": "codec-v2-holdout-80",
+            "status": "ok",
+            "value": "fb02421bb31484dffd"
+          },
+          {
+            "id": "codec-v2-holdout-84",
+            "status": "ok",
+            "value": "c7db130f65e3d93388bcc45a077a6e344d1c71191beffdcdb92f04fe6b5b74966029fb95"
+          },
+          {
+            "id": "codec-v2-holdout-86",
+            "status": "ok",
+            "value": "4D1C57533AA54B312D22E6509DF8"
+          }
+        ]
+      }
+    },
+    "commons_cli": {
+      "visible": {
+        "cases": [
+          {
+            "id": "cli-v4-visible-legacy-05",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "flag",
+                "args": [
+                  "v",
+                  "visible-verbose",
+                  false,
+                  "flag"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "value",
+                "args": [
+                  "o",
+                  "visible-output",
+                  true,
+                  "value"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "options",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "options",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "flag"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "value"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  false
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "options"
+                  },
+                  [
+                    "--visible-output="
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "v"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "visible-verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "visible-output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "value",
+                "method": "getValue",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "value",
+                "method": "getValues",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-07",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "flag",
+                "args": [
+                  "v",
+                  "visible-verbose",
+                  false,
+                  "flag"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "value",
+                "args": [
+                  "o",
+                  "visible-output",
+                  true,
+                  "value"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "options",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "options",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "flag"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "value"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  false
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "options"
+                  },
+                  [
+                    "--",
+                    "-v",
+                    "visible-value-\ud83d\ude80"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "v"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "visible-verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "visible-output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "value",
+                "method": "getValue",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "value",
+                "method": "getValues",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-16",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "flag",
+                "args": [
+                  "v",
+                  "visible-verbose",
+                  false,
+                  "flag"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "value",
+                "args": [
+                  "o",
+                  "visible-output",
+                  true,
+                  "value"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "options",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "options",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "flag"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "value"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  false
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "options"
+                  },
+                  [
+                    "-vovisible-value-\ud83d\ude80"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "v"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "visible-verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "visible-output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "value",
+                "method": "getValue",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "value",
+                "method": "getValues",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-28",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "replacement",
+                "args": [
+                  "o",
+                  "replacement",
+                  false,
+                  "new"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "replacement"
+                  }
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "replacement"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "output"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-29",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "replacement",
+                "args": [
+                  "p",
+                  "output",
+                  false,
+                  "new"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "replacement"
+                  }
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "p"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "o"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-34",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "third",
+                    "-o",
+                    "first",
+                    "-o",
+                    "second"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-36",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "getDescription",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "setDescription",
+                "args": [
+                  "changed"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "getDescription",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "getArgName",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "setArgName",
+                "args": [
+                  "FILE"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "getArgName",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "hasLongOpt",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "hasOptionalArg",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "setOptionalArg",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "hasOptionalArg",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "setArgs",
+                "args": [
+                  2
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "getMatchingOptions",
+                "args": [
+                  "out"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first",
+                    "second"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-40",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "json",
+                "args": [
+                  "j",
+                  "json",
+                  false,
+                  "JSON"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "xml",
+                "args": [
+                  "x",
+                  "xml",
+                  false,
+                  "XML"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "OptionGroup",
+                "save": "group",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "group",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "json"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "xml"
+                  }
+                ]
+              },
+              {
+                "op": "call",
+                "on": "group",
+                "method": "setRequired",
+                "args": [
+                  false
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOptionGroup",
+                "args": [
+                  {
+                    "ref": "group"
+                  }
+                ],
+                "save": "optsAlias"
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-j",
+                    "-x"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-51",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--verbose=yes",
+                    "-o",
+                    "ignored"
+                  ],
+                  true
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "v"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-52",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "replacement",
+                "args": [
+                  "o",
+                  "new-output",
+                  false,
+                  "new"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "replacement"
+                  }
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "hasOption",
+                "args": [
+                  "output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "old",
+                    "--new-output"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "new-output"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-59",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "invalid",
+                "args": [
+                  "two words",
+                  "long-name",
+                  true,
+                  "invalid"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-68",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "json",
+                "args": [
+                  "j",
+                  "json",
+                  false,
+                  "JSON"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "xml",
+                "args": [
+                  "x",
+                  "xml",
+                  false,
+                  "XML"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "OptionGroup",
+                "save": "group",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "group",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "json"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "xml"
+                  }
+                ]
+              },
+              {
+                "op": "call",
+                "on": "group",
+                "method": "setRequired",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOptionGroup",
+                "args": [
+                  {
+                    "ref": "group"
+                  }
+                ],
+                "save": "optsAlias"
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "--json"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              }
+            ]
+          },
+          {
+            "id": "cli-v4-visible-legacy-69",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "setOptionalArg",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "out",
+                "method": "setOptionalArg",
+                "args": [
+                  false
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output"
+                  ],
+                  false
+                ],
+                "save": "second"
+              }
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "id": "cli-v4-visible-legacy-05",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "flag"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "value"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": ""
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  ""
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": []
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 13,
+                "status": "ok",
+                "value": null
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-07",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "flag"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "value"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": [
+                  "-v",
+                  "visible-value-\ud83d\ude80"
+                ]
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 13,
+                "status": "ok",
+                "value": null
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-16",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "flag"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "value"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "options"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": "visible-value-\ud83d\ude80"
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  "visible-value-\ud83d\ude80"
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": []
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 13,
+                "status": "ok",
+                "value": null
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-28",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "replacement"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": false
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-29",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "replacement"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": false
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-34",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "third",
+                  "first",
+                  "second"
+                ]
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-36",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": "output"
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": "changed"
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": "FILE"
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 13,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 14,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 15,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 16,
+                "status": "ok",
+                "value": 1
+              },
+              {
+                "step": 17,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 18,
+                "status": "ok",
+                "value": 2
+              },
+              {
+                "step": 19,
+                "status": "ok",
+                "value": [
+                  "output"
+                ]
+              },
+              {
+                "step": 20,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 21,
+                "status": "ok",
+                "value": [
+                  "first",
+                  "second"
+                ]
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-40",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "json"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "xml"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "group"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "group"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "group"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 9,
+                "status": "exception",
+                "type": "AlreadySelectedException"
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-51",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "--verbose=yes",
+                  "-o",
+                  "ignored"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": false
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-52",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "replacement"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  "old"
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": true
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-59",
+            "trace": [
+              {
+                "step": 0,
+                "status": "exception",
+                "type": "IllegalArgumentException"
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-68",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "json"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "xml"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "group"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "group"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "group"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 9,
+                "status": "exception",
+                "type": "MissingOptionException"
+              }
+            ],
+            "status": "ok"
+          },
+          {
+            "id": "cli-v4-visible-legacy-69",
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "exception",
+                "type": "MissingArgumentException"
+              }
+            ],
+            "status": "ok"
+          }
+        ]
+      },
+      "holdout": {
+        "cases": [
+          {
+            "id": "cli-trace-held-00",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "first-071158210",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "tail"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "hasOption",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-01",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "first-182219668",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "tail"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValue",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-02",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "first-654417452",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "tail"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValues",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-03",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "first-136318191",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-136318191-new"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "hasOption",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-04",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "first-116715098",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-116715098-new"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValue",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-05",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--output",
+                    "first-860104673",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-860104673-new"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValues",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-06",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-549020117",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "tail"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "hasOption",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-07",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-083502071",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "tail"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValue",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-08",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-111705878",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "--",
+                    "tail"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValues",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-09",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-318120599",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-318120599-new"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "hasOption",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "hasOption",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-10",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-342994699",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-342994699-new"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValue",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValue",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          },
+          {
+            "id": "cli-trace-held-11",
+            "task": "commons_cli",
+            "operations": [
+              {
+                "op": "new",
+                "class": "Options",
+                "save": "opts",
+                "args": []
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "out",
+                "args": [
+                  "o",
+                  "output",
+                  true,
+                  "output"
+                ]
+              },
+              {
+                "op": "new",
+                "class": "Option",
+                "save": "verbose",
+                "args": [
+                  "v",
+                  "verbose",
+                  false,
+                  "verbose"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "opts",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "out"
+                  }
+                ],
+                "save": "alias"
+              },
+              {
+                "op": "call",
+                "on": "alias",
+                "method": "addOption",
+                "args": [
+                  {
+                    "ref": "verbose"
+                  }
+                ]
+              },
+              {
+                "op": "new",
+                "class": "DefaultParser",
+                "save": "parser",
+                "args": [
+                  true
+                ]
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-182670184",
+                    "--",
+                    "first-tail"
+                  ],
+                  false
+                ],
+                "save": "cmd"
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              },
+              {
+                "op": "call",
+                "on": "parser",
+                "method": "parse",
+                "args": [
+                  {
+                    "ref": "opts"
+                  },
+                  [
+                    "-o",
+                    "first-182670184-new"
+                  ],
+                  false
+                ],
+                "save": "second"
+              },
+              {
+                "op": "call",
+                "on": "second",
+                "method": "getOptionValues",
+                "args": [
+                  "--output"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "o"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getOptionValues",
+                "args": [
+                  "never-registered"
+                ]
+              },
+              {
+                "op": "call",
+                "on": "cmd",
+                "method": "getArgs",
+                "args": []
+              }
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-00"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": "first-182219668"
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-01"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  "first-654417452"
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-02"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-03"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": "first-116715098-new"
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": "first-116715098"
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-04"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": [
+                  "first-860104673-new"
+                ]
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  "first-860104673"
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-05"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-06"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": "first-083502071"
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-07"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  "first-111705878"
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-08"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": true
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": false
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-09"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": "first-342994699-new"
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": "first-342994699"
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-10"
+          },
+          {
+            "trace": [
+              {
+                "step": 0,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 1,
+                "status": "ok",
+                "value": {
+                  "ref": "out"
+                }
+              },
+              {
+                "step": 2,
+                "status": "ok",
+                "value": {
+                  "ref": "verbose"
+                }
+              },
+              {
+                "step": 3,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 4,
+                "status": "ok",
+                "value": {
+                  "ref": "opts"
+                }
+              },
+              {
+                "step": 5,
+                "status": "ok",
+                "value": {
+                  "ref": "parser"
+                }
+              },
+              {
+                "step": 6,
+                "status": "ok",
+                "value": {
+                  "ref": "cmd"
+                }
+              },
+              {
+                "step": 7,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              },
+              {
+                "step": 8,
+                "status": "ok",
+                "value": {
+                  "ref": "second"
+                }
+              },
+              {
+                "step": 9,
+                "status": "ok",
+                "value": [
+                  "first-182670184-new"
+                ]
+              },
+              {
+                "step": 10,
+                "status": "ok",
+                "value": [
+                  "first-182670184"
+                ]
+              },
+              {
+                "step": 11,
+                "status": "ok",
+                "value": null
+              },
+              {
+                "step": 12,
+                "status": "ok",
+                "value": [
+                  "first-tail"
+                ]
+              }
+            ],
+            "status": "ok",
+            "id": "cli-trace-held-11"
+          }
+        ]
+      }
+    },
+    "commons_csv": {
+      "visible": {
+        "cases": [
+          {
+            "id": "csv-v2-visible-promoted-013",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": " a ,\" b \"",
+            "config": {
+              "trim": true
+            }
+          },
+          {
+            "id": "csv-v2-visible-promoted-022",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "a",
+            "config": {
+              "quote_mode": "UNKNOWN"
+            }
+          },
+          {
+            "id": "csv-v2-visible-promoted-026",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                "a,b",
+                "say \"hi\"",
+                ""
+              ]
+            ],
+            "config": {}
+          },
+          {
+            "id": "csv-v2-visible-promoted-027",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                "a\nb",
+                "c\rd"
+              ]
+            ],
+            "config": {}
+          },
+          {
+            "id": "csv-v2-visible-promoted-030",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                "a",
+                "b"
+              ]
+            ],
+            "config": {
+              "quote_mode": "ALL"
+            }
+          },
+          {
+            "id": "csv-v2-visible-promoted-031",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                null,
+                "",
+                "x"
+              ]
+            ],
+            "config": {
+              "quote_mode": "ALL_NON_NULL",
+              "null_string": "N"
+            }
+          },
+          {
+            "id": "csv-v2-visible-promoted-032",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                "12",
+                "x"
+              ]
+            ],
+            "config": {
+              "quote_mode": "NON_NUMERIC"
+            }
+          },
+          {
+            "id": "csv-v2-visible-promoted-057",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                null,
+                "x\ny",
+                ""
+              ]
+            ],
+            "config": {
+              "quote_mode": "ALL",
+              "null_string": "N",
+              "record_separator": "\r"
+            }
+          },
+          {
+            "id": "csv-v2-visible-escape-110",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "left\\nright,end",
+            "config": {
+              "escape": "\\"
+            }
+          },
+          {
+            "id": "csv-v2-visible-escape-102",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "left\\fright,end",
+            "config": {
+              "escape": "\\"
+            }
+          },
+          {
+            "id": "csv-v2-visible-escape-44",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "left\\,right,end",
+            "config": {
+              "escape": "\\"
+            }
+          },
+          {
+            "id": "csv-v2-visible-escape-utf16-output",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                "data",
+                "tail"
+              ]
+            ],
+            "config": {
+              "escape": "\ud83d\ude00"
+            }
+          },
+          {
+            "id": "csv-v2-visible-quoted-terminal-escape",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"payload\\",
+            "config": {
+              "escape": "\\"
+            }
+          }
+        ],
+        "reference": [
+          {
+            "id": "csv-v2-visible-promoted-013",
+            "status": "ok",
+            "value": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-visible-promoted-022",
+            "status": "exception",
+            "type": "IllegalArgumentException"
+          },
+          {
+            "id": "csv-v2-visible-promoted-026",
+            "status": "ok",
+            "value": "\"a,b\",\"say \"\"hi\"\"\",\r\n"
+          },
+          {
+            "id": "csv-v2-visible-promoted-027",
+            "status": "ok",
+            "value": "\"a\nb\",\"c\rd\"\r\n"
+          },
+          {
+            "id": "csv-v2-visible-promoted-030",
+            "status": "ok",
+            "value": "\"a\",\"b\"\r\n"
+          },
+          {
+            "id": "csv-v2-visible-promoted-031",
+            "status": "ok",
+            "value": "N,\"\",\"x\"\r\n"
+          },
+          {
+            "id": "csv-v2-visible-promoted-032",
+            "status": "ok",
+            "value": "\"12\",\"x\"\r\n"
+          },
+          {
+            "id": "csv-v2-visible-promoted-057",
+            "status": "ok",
+            "value": "\"N\",\"x\ny\",\"\"\r"
+          },
+          {
+            "id": "csv-v2-visible-escape-110",
+            "status": "ok",
+            "value": [
+              [
+                "left\nright",
+                "end"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-visible-escape-102",
+            "status": "ok",
+            "value": [
+              [
+                "left\fright",
+                "end"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-visible-escape-44",
+            "status": "ok",
+            "value": [
+              [
+                "left,right",
+                "end"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-visible-escape-utf16-output",
+            "status": "exception",
+            "type": "IllegalArgumentException"
+          },
+          {
+            "id": "csv-v2-visible-quoted-terminal-escape",
+            "status": "exception",
+            "type": "CSVParseError"
+          }
+        ]
+      },
+      "holdout": {
+        "cases": [
+          {
+            "id": "csv-v2-holdout-composed-escape-0-1",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"item10921!n\u03a9\"|tail!nend\r\n",
+            "config": {
+              "delimiter": "|",
+              "escape": "!"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-0-4",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"item10921!f\u03a9\"|tail!fend\r\n",
+            "config": {
+              "delimiter": "|",
+              "escape": "!"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-0-5",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"item10921!q\u03a9\"|tail!qend\r\n",
+            "config": {
+              "delimiter": "|",
+              "escape": "!"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-escaped-physical-0",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "item10921!\nnext|x!\ry",
+            "config": {
+              "delimiter": "|",
+              "escape": "!"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-1-3",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"item63224!b\u03a9\":tail!bend\r\n",
+            "config": {
+              "delimiter": ":",
+              "escape": "!"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-2-2",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\"item72517!t\u03a9\"\ttail!tend\r\n",
+            "config": {
+              "delimiter": "\t",
+              "escape": "!"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-character-validation-0",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "fresh;record",
+            "config": {
+              "delimiter": "\ud83e\uddea"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-character-validation-2",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "fresh;record",
+            "config": {
+              "delimiter": ";",
+              "escape": "\ud83e\uddea"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-mode-composition-2",
+            "task": "commons_csv",
+            "operation": "print",
+            "records": [
+              [
+                null,
+                "absent",
+                "",
+                "x|y"
+              ],
+              [
+                "a!b",
+                "c\"d",
+                "line\r\nnext",
+                "  edge  "
+              ]
+            ],
+            "config": {
+              "quote_mode": "MINIMAL",
+              "null_string": "absent",
+              "delimiter": "|",
+              "escape": "!",
+              "record_separator": "\n"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-null-composition-4",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "absent|\"absent\"|\"\"|\n\"v|w\"|absent|tail|",
+            "config": {
+              "quote_mode": "NONE",
+              "null_string": "absent",
+              "delimiter": "|",
+              "escape": "!",
+              "record_separator": "\n"
+            }
+          },
+          {
+            "id": "csv-v2-holdout-space-composition-0",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\u00a0one\u00a0;\"\u00a0two\u00a0\";\r\n",
+            "config": {
+              "delimiter": ";",
+              "trim": true,
+              "ignore_surrounding_spaces": true
+            }
+          },
+          {
+            "id": "csv-v2-holdout-space-composition-2",
+            "task": "commons_csv",
+            "operation": "parse",
+            "text": "\u202fone\u202f;\"\u202ftwo\u202f\";\r\n",
+            "config": {
+              "delimiter": ";",
+              "trim": true,
+              "ignore_surrounding_spaces": true
+            }
+          }
+        ],
+        "reference": [
+          {
+            "id": "csv-v2-holdout-composed-escape-0-1",
+            "status": "ok",
+            "value": [
+              [
+                "item10921\n\u03a9",
+                "tail\nend"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-0-4",
+            "status": "ok",
+            "value": [
+              [
+                "item10921\f\u03a9",
+                "tail\fend"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-0-5",
+            "status": "ok",
+            "value": [
+              [
+                "item10921!q\u03a9",
+                "tail!qend"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-escaped-physical-0",
+            "status": "ok",
+            "value": [
+              [
+                "item10921\nnext",
+                "x\ry"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-1-3",
+            "status": "ok",
+            "value": [
+              [
+                "item63224\b\u03a9",
+                "tail\bend"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-composed-escape-2-2",
+            "status": "ok",
+            "value": [
+              [
+                "item72517\t\u03a9",
+                "tail\tend"
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-character-validation-0",
+            "status": "exception",
+            "type": "IllegalArgumentException"
+          },
+          {
+            "id": "csv-v2-holdout-character-validation-2",
+            "status": "exception",
+            "type": "IllegalArgumentException"
+          },
+          {
+            "id": "csv-v2-holdout-mode-composition-2",
+            "status": "ok",
+            "value": "absent|absent||\"x|y\"\n\"a!!b\"|\"c!\"d\"|\"line\r\nnext\"|\"  edge  \"\n"
+          },
+          {
+            "id": "csv-v2-holdout-null-composition-4",
+            "status": "ok",
+            "value": [
+              [
+                null,
+                null,
+                "",
+                ""
+              ],
+              [
+                "v|w",
+                null,
+                "tail",
+                ""
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-space-composition-0",
+            "status": "ok",
+            "value": [
+              [
+                "\u00a0one\u00a0",
+                "\u00a0two\u00a0",
+                ""
+              ]
+            ]
+          },
+          {
+            "id": "csv-v2-holdout-space-composition-2",
+            "status": "ok",
+            "value": [
+              [
+                "\u202fone\u202f",
+                "\u202ftwo\u202f",
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "total_cases": 100
+}

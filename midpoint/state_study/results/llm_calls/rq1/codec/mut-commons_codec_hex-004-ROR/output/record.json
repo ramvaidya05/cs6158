@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-004-ROR/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "18c94b40e9a3b72c",
+ "prompt_chars": 9550,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3263,
+  "output_tokens": 949,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3263,
+   "candidatesTokenCount": 949,
+   "totalTokenCount": 4212,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3263
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.248,
+ "explanation": "Fixed the logic in run where operation == 'encode' was incorrectly checked against '!= 'encode'' and corrected method naming to align with Java requirements."
+}

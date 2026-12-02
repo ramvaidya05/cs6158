@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-016-AOR",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-016-AOR/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "c8e3444bb74d8426",
+  "prompt_chars": 16066,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 5339,
+   "output_tokens": 1281,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 5339,
+    "candidatesTokenCount": 1281,
+    "totalTokenCount": 6620,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5339
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.084,
+  "explanation": "Corrected POSITION_WEIGHT lookup index calculation from integer division `right_pos // 2` to modulo `right_pos % 2` to faithfully replicate Java's `POSITION_WEIGHT[rightPos % 2]`."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

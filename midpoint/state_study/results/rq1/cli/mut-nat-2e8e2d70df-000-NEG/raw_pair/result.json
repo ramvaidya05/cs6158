@@ -1,0 +1,50 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-000-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-000-NEG/raw_pair",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "966bc123f688521e",
+  "prompt_chars": 95180,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26414,
+   "output_tokens": 5753,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26414,
+    "candidatesTokenCount": 5753,
+    "totalTokenCount": 32167,
+    "cachedContentTokenCount": 20321,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26414
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 20321
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 17.829,
+  "explanation": "Faithfully translates the Commons CLI 1.9.0 API into a single Python module. Handles option cloning, reference identity, and parser state correctly. Fixes `MissingArgumentException` trigger timing to match Java behavior, specifically ensuring it is checked before completing option processing or ending the parse."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,1298 @@
+[
+ {
+  "bug": "mut-nat-c92643d270-000-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "CommandLine._resolveOption"
+  ],
+  "failing_visible": 51,
+  "crashing_failures": 51,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine._resolveOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 49,
+   "state_io:outputs_differ_with_agreeing_callees": 49,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "CommandLine._resolveOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "CommandLine._resolveOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "CommandLine._resolveOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 83,
+    "top": [
+     "CommandLine._resolveOption",
+     "DefaultParser.checkRequiredOptions",
+     "DefaultParser.handleProperties"
+    ]
+   },
+   "random": {
+    "top1": 0.0125,
+    "top3": 0.025,
+    "rank": 44.8975,
+    "candidates": 83,
+    "top": [
+     "DefaultParser.isOption",
+     "Option.getArgs",
+     "Option.getValue"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-002-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "Option.clone"
+  ],
+  "failing_visible": 16,
+  "crashing_failures": 2,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "<test adapter>",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 10,
+   "state_io:outputs_differ_with_agreeing_callees": 14,
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "<test adapter>",
+     "Options.getOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "Option.hasNoValues",
+     "Options.getOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "Option.__init__",
+     "Options.__init__",
+     "DefaultParser.handleUnknownToken"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 12.93,
+    "candidates": 76,
+    "top": [
+     "Option.hasNoValues",
+     "Option.processValue",
+     "Option.hasValueSeparator"
+    ]
+   },
+   "random": {
+    "top1": 0.01,
+    "top3": 0.025,
+    "rank": 37.695,
+    "candidates": 76,
+    "top": [
+     "DefaultParser.isOption",
+     "Option.getValue",
+     "Option.getArgs"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-003-AOR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "AOR",
+  "target": [
+   "Util.stripLeadingAndTrailingQuotes"
+  ],
+  "failing_visible": 2,
+  "crashing_failures": 0,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-24",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Util.stripLeadingAndTrailingQuotes",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 2,
+   "state_io:outputs_differ_with_agreeing_callees": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "Util.stripLeadingAndTrailingQuotes"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "Util.stripLeadingAndTrailingQuotes"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Options.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.545,
+    "top3": 1.0,
+    "rank": 1.455,
+    "candidates": 47,
+    "top": [
+     "DefaultParser.stripLeadingAndTrailingQuotesDefaultOn",
+     "Util.stripLeadingAndTrailingQuotes",
+     "DefaultParser.isShortOption"
+    ]
+   },
+   "random": {
+    "top1": 0.025,
+    "top3": 0.06,
+    "rank": 24.3375,
+    "candidates": 47,
+    "top": [
+     "DefaultParser.isOption",
+     "OptionValidator.isValidOpt",
+     "Option.hasValueSeparator"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-005-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "DefaultParser.handleLongOptionWithoutEqual"
+  ],
+  "failing_visible": 18,
+  "crashing_failures": 18,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-03",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser.handleLongOptionWithoutEqual",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 18,
+   "state_io:outputs_differ_with_agreeing_callees": 18
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.handleLongOptionWithoutEqual"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.handleLongOptionWithoutEqual"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.handleLongOptionWithoutEqual"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 53,
+    "top": [
+     "DefaultParser.handleLongOptionWithoutEqual",
+     "DefaultParser.handleLongOption",
+     "DefaultParser.indexOfEqual"
+    ]
+   },
+   "random": {
+    "top1": 0.01,
+    "top3": 0.0525,
+    "rank": 27.8625,
+    "candidates": 53,
+    "top": [
+     "DefaultParser.isOption",
+     "OptionGroup.isRequired",
+     "OptionGroup.getOptions"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-006-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "OptionGroup.setSelected"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 6,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-38",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "OptionGroup.setSelected",
+   "helpers": [
+    "AlreadySelectedException.__init__"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:outputs_differ_with_agreeing_callees": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "OptionGroup.setSelected",
+     "AlreadySelectedException.__init__"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "OptionGroup.setSelected",
+     "AlreadySelectedException.__init__"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "OptionGroup.setSelected"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.15,
+    "rank": 5.9175,
+    "candidates": 44,
+    "top": [
+     "OptionGroup.getSelected",
+     "AlreadySelectedException.__init__",
+     "OptionGroup.isRequired"
+    ]
+   },
+   "random": {
+    "top1": 0.0275,
+    "top3": 0.08,
+    "rank": 23.24,
+    "candidates": 44,
+    "top": [
+     "OptionGroup.isRequired",
+     "OptionGroup.getOptions",
+     "OptionGroup.addOption"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-008-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "CommandLine.__init__"
+  ],
+  "failing_visible": 59,
+  "crashing_failures": 59,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine._resolveOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 57,
+   "state_io:outputs_differ_with_agreeing_callees": 57,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "CommandLine.addOption",
+     "CommandLine._resolveOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "CommandLine.addOption",
+     "CommandLine._resolveOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "CommandLine.addOption",
+     "CommandLine._resolveOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 13.31,
+    "candidates": 66,
+    "top": [
+     "DefaultParser.checkRequiredArgs",
+     "Util.isEmpty",
+     "Util.stripLeadingHyphens"
+    ]
+   },
+   "random": {
+    "top1": 0.02,
+    "top3": 0.07,
+    "rank": 31.0525,
+    "candidates": 66,
+    "top": [
+     "Option.getArgs",
+     "DefaultParser.handleUnknownToken",
+     "DefaultParser.getLongPrefix"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-011-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "Options.__init__"
+  ],
+  "failing_visible": 72,
+  "crashing_failures": 72,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Options.getOptionGroups",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 72,
+   "state_io:outputs_differ_with_agreeing_callees": 72
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.getOptionGroups",
+     "Options.addOptionGroup"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.getOptionGroups",
+     "Options.addOptionGroup"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.getOptionGroups",
+     "Options.addOptionGroup"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.1675,
+    "top3": 0.52,
+    "rank": 3.4675,
+    "candidates": 33,
+    "top": [
+     "Option.getLongOpt",
+     "Option.hasLongOpt",
+     "Option.isRequired"
+    ]
+   },
+   "random": {
+    "top1": 0.03,
+    "top3": 0.0875,
+    "rank": 16.85,
+    "candidates": 33,
+    "top": [
+     "Option.setArgName",
+     "Option.getArgs",
+     "Option.getDescription"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-012-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "DefaultParser.updateRequiredOptions"
+  ],
+  "failing_visible": 52,
+  "crashing_failures": 52,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser.updateRequiredOptions",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 50,
+   "state_io:outputs_differ_with_agreeing_callees": 50,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.updateRequiredOptions",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.updateRequiredOptions",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.updateRequiredOptions"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.3275,
+    "top3": 1.0,
+    "rank": 1.9925,
+    "candidates": 59,
+    "top": [
+     "DefaultParser.handleOption",
+     "DefaultParser.updateRequiredOptions",
+     "Option.clone"
+    ]
+   },
+   "random": {
+    "top1": 0.0225,
+    "top3": 0.05,
+    "rank": 29.8475,
+    "candidates": 59,
+    "top": [
+     "Option.getArgs",
+     "DefaultParser.handleUnknownToken",
+     "DefaultParser.getLongPrefix"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-013-CONST",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "DefaultParser.handleLongOption"
+  ],
+  "failing_visible": 13,
+  "crashing_failures": 10,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-03",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser.handleLongOptionWithEqual",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 13,
+   "state_io:caller_passes_wrong_input": 13
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.handleLongOptionWithEqual"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.handleLongOptionWithEqual"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "DefaultParser.handleUnknownToken",
+     "Options.__init__",
+     "DefaultParser.handleLongOptionWithEqual"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.47,
+    "candidates": 75,
+    "top": [
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser.handleLongOption",
+     "DefaultParser.handleLongOptionWithEqual"
+    ]
+   },
+   "random": {
+    "top1": 0.0075,
+    "top3": 0.0325,
+    "rank": 36.545,
+    "candidates": 75,
+    "top": [
+     "DefaultParser.isOption",
+     "DefaultParser.handleUnknownToken",
+     "OptionGroup.isRequired"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-016-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "DefaultParser.parse"
+  ],
+  "failing_visible": 59,
+  "crashing_failures": 4,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser.parse",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 49,
+   "state_io:outputs_differ_with_agreeing_callees": 59,
+   "state:outputs_differ_with_agreeing_callees": 10
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 4,
+    "top": [
+     "DefaultParser.parse",
+     "DefaultParser.handleProperties",
+     "DefaultParser.checkRequiredOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 5,
+    "top": [
+     "DefaultParser.parse",
+     "DefaultParser.handleProperties",
+     "DefaultParser.checkRequiredOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "Options.__init__",
+     "Option.__init__",
+     "DefaultParser.checkRequiredOptions"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.1675,
+    "top3": 0.4725,
+    "rank": 3.8025,
+    "candidates": 53,
+    "top": [
+     "DefaultParser.checkRequiredOptions",
+     "CommandLine.__init__",
+     "DefaultParser.checkRequiredArgs"
+    ]
+   },
+   "random": {
+    "top1": 0.025,
+    "top3": 0.07,
+    "rank": 26.065,
+    "candidates": 53,
+    "top": [
+     "Option.getValue",
+     "MissingOptionException.__init__",
+     "Option.getArgs"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-017-ROR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "Option.__eq__"
+  ],
+  "failing_visible": 5,
+  "crashing_failures": 0,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-06",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.getOptionValues",
+   "helpers": [
+    "Option.__eq__",
+    "Option.__eq__"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 5,
+   "state_io:outputs_differ_with_agreeing_callees": 5
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "CommandLine.getOptionValues",
+     "Option.__eq__"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "CommandLine.getOptionValues",
+     "Option.__eq__"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 4.5075,
+    "candidates": 58,
+    "top": [
+     "Option.processValue",
+     "Option.hasValueSeparator",
+     "Option._add"
+    ]
+   },
+   "random": {
+    "top1": 0.02,
+    "top3": 0.0525,
+    "rank": 29.035,
+    "candidates": 58,
+    "top": [
+     "DefaultParser.isOption",
+     "Option.getValue",
+     "DefaultParser.handleLongOptionWithEqual"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-020-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "DefaultParser.isShortOption"
+  ],
+  "failing_visible": 3,
+  "crashing_failures": 3,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-13",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser.isShortOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 3,
+   "state_io:outputs_differ_with_agreeing_callees": 3
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.isShortOption"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.isShortOption"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.isShortOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 38,
+    "top": [
+     "DefaultParser.getLongPrefix",
+     "DefaultParser.isShortOption",
+     "DefaultParser.isOption"
+    ]
+   },
+   "random": {
+    "top1": 0.025,
+    "top3": 0.07,
+    "rank": 20.1875,
+    "candidates": 38,
+    "top": [
+     "DefaultParser.checkRequiredArgs",
+     "DefaultParser.isOption",
+     "DefaultParser.handleShortAndLongOption"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-021-ROR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "DefaultParser.handleToken"
+  ],
+  "failing_visible": 35,
+  "crashing_failures": 35,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser.handleToken",
+   "helpers": [
+    "DefaultParser.handleUnknownToken"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 35,
+   "state_io:outputs_differ_with_agreeing_callees": 35
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.handleToken",
+     "DefaultParser.handleUnknownToken"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.handleToken",
+     "DefaultParser.handleUnknownToken"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.handleUnknownToken"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 4.0,
+    "candidates": 64,
+    "top": [
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser.handleUnknownToken",
+     "ParseException.__init__"
+    ]
+   },
+   "random": {
+    "top1": 0.0075,
+    "top3": 0.05,
+    "rank": 31.89,
+    "candidates": 64,
+    "top": [
+     "DefaultParser.isOption",
+     "Option.getArgs",
+     "DefaultParser.handleUnknownToken"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-022-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "DefaultParser.checkRequiredArgs"
+  ],
+  "failing_visible": 65,
+  "crashing_failures": 65,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser.checkRequiredArgs",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 63,
+   "state_io:outputs_differ_with_agreeing_callees": 63,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.checkRequiredArgs",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.checkRequiredArgs",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser.checkRequiredArgs"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 56,
+    "top": [
+     "DefaultParser.checkRequiredArgs",
+     "CommandLine.__init__",
+     "DefaultParser.parse"
+    ]
+   },
+   "random": {
+    "top1": 0.015,
+    "top3": 0.05,
+    "rank": 28.07,
+    "candidates": 56,
+    "top": [
+     "Option.getArgs",
+     "DefaultParser.handleUnknownToken",
+     "DefaultParser.getLongPrefix"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-c92643d270-023-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "OptionValidator.validate"
+  ],
+  "failing_visible": 73,
+  "crashing_failures": 73,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-00",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "OptionValidator.validate",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 73,
+   "state_io:outputs_differ_with_agreeing_callees": 73
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "OptionValidator.validate"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "OptionValidator.validate"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "OptionValidator.validate"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.2325,
+    "top3": 0.7375,
+    "rank": 2.5525,
+    "candidates": 5,
+    "top": [
+     "OptionValidator.isValidOpt",
+     "Option.__init__",
+     "OptionValidator.validate"
+    ]
+   },
+   "random": {
+    "top1": 0.1725,
+    "top3": 0.5675,
+    "rank": 3.045,
+    "candidates": 5,
+    "top": [
+     "OptionValidator.isValidOpt",
+     "OptionValidator.validate",
+     "Option.__init__"
+    ]
+   }
+  }
+ }
+]

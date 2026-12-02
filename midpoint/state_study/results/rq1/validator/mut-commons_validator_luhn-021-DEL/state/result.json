@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-021-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-021-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5f5c235513f9b267",
+  "prompt_chars": 14038,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4282,
+   "output_tokens": 1260,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4282,
+    "candidatesTokenCount": 1260,
+    "totalTokenCount": 5542,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4282
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.918,
+  "explanation": "Fixed the NameError in _java_decimal_portable by properly defining 'value = ord(character)' before iterating over the bases."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

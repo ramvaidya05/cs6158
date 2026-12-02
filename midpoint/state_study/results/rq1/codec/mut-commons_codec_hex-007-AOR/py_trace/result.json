@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-007-AOR",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-007-AOR/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "e4ef589b2f16cf93",
+  "prompt_chars": 10251,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3747,
+   "output_tokens": 836,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3747,
+    "candidatesTokenCount": 836,
+    "totalTokenCount": 4583,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3747
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.067,
+  "explanation": "Fixed the calculation for lowercase ASCII hexadecimal characters in _character_digit_radix_16 where it was incorrectly subtracting instead of adding 10."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

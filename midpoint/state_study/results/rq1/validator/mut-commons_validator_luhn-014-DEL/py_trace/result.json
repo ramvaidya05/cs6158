@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-014-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-014-DEL/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "1afd3dc6d6db9656",
+  "prompt_chars": 11325,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3402,
+   "output_tokens": 1265,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3402,
+    "candidatesTokenCount": 1265,
+    "totalTokenCount": 4667,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3402
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.772,
+  "explanation": "Fixed the missing 'luhn' instance definition in the Python module so that run() can successfully delegate to LuhnCheckDigit methods without raising a NameError."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

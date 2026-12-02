@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-003-DEL/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "ce9596dd91d9908c",
+ "prompt_chars": 12681,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4337,
+  "output_tokens": 1096,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4337,
+   "candidatesTokenCount": 1096,
+   "totalTokenCount": 5433,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4337
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.487,
+ "explanation": "Fixed the NameError in _to_code_units where the `units` list variable was not initialized before appending."
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-004-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-004-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "9d610af0d14aa957",
+  "prompt_chars": 94225,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 26459,
+   "output_tokens": 6290,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 26459,
+    "candidatesTokenCount": 6290,
+    "totalTokenCount": 32749,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 26459
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.437,
+  "explanation": "Fixed OptionValidator.validate condition checking for empty option names (len(option) == 0 instead of not len(option) == 0)."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 69,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

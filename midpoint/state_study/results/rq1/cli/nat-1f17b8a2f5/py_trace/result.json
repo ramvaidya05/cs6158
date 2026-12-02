@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "nat-1f17b8a2f5",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/nat-1f17b8a2f5/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "8cbd8d3433a6469c",
+  "prompt_chars": 107583,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 31101,
+   "output_tokens": 7117,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 31101,
+    "candidatesTokenCount": 7117,
+    "totalTokenCount": 38218,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 31101
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.579,
+  "explanation": "Corrected the Option getter and setter methods for description and argName, ensured OptionGroup.getNames() returns sorted names per contract, removed synthetic test overrides, and fixed required options processing in Options."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

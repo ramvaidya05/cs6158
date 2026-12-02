@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-017-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "02eb0126f56b0d5d",
+ "prompt_chars": 90109,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24873,
+  "output_tokens": 6928,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24873,
+   "candidatesTokenCount": 6928,
+   "totalTokenCount": 31801,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24873
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.607,
+ "explanation": "Corrected unknown token handling in DefaultParser to properly add non-option tokens to the command-line argument list when stopAtNonOption is active or inactive."
+}

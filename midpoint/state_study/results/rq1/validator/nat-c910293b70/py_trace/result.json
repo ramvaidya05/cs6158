@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "nat-c910293b70",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/validator/nat-c910293b70/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ee92c4a39a216516",
+  "prompt_chars": 8263,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2336,
+   "output_tokens": 734,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2336,
+    "candidatesTokenCount": 734,
+    "totalTokenCount": 3070,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2336
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 1.951,
+  "explanation": "Updated java_get_numeric_value using unicodedata.numeric to match Java Character.getNumericValue behavior for full-width and Arabic-Indic digits."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 28,
+  "visible_total": 30,
+  "holdout_pass": 129,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 15,
+   "ok": 145
+  }
+ }
+}

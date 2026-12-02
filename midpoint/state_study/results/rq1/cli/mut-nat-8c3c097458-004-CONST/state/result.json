@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-004-CONST",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-004-CONST/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "9bccdc15af0a5a68",
+  "prompt_chars": 99701,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 28308,
+   "output_tokens": 7117,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 28308,
+    "candidatesTokenCount": 7117,
+    "totalTokenCount": 35425,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 28308
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.852,
+  "explanation": "Fixed Option.UNINITIALIZED constant value from -2 to -1 to match Java's Option.UNINITIALIZED = -1."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

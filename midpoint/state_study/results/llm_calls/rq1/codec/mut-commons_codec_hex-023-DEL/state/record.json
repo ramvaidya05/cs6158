@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-023-DEL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "449a0487b6b25084",
+ "prompt_chars": 12547,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4140,
+  "output_tokens": 1139,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4140,
+   "candidatesTokenCount": 1139,
+   "totalTokenCount": 5279,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4140
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.801,
+ "explanation": "Fixed the NameError for `length` in `decode_hex` by defining `length = len(code_units)` and adjusted decoded signed bytes representation to match Java's signed byte type array return."
+}

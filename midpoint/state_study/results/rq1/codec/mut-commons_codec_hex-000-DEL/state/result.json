@@ -1,0 +1,51 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-000-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-000-DEL/state",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "57ebbf0a2e85a5a1",
+  "prompt_chars": 12759,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4222,
+   "output_tokens": 1550,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4222,
+    "candidatesTokenCount": 1550,
+    "totalTokenCount": 5772,
+    "cachedContentTokenCount": 1952,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4222
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1952
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 6.919,
+  "explanation": "The Python module faithfully translates the Apache Commons Codec Hex class. Key fixes include initializing the 'out' variable in decode_hex, which was previously missing and caused NameErrors. The Character.digit() behavior is emulated for radix 16 by checking ASCII digits, ASCII hex letters, fullwidth hex equivalents, and various Unicode decimal digit blocks as specified by the target requirements. The code handles UTF-16 code units for string input to correctly determine indices and handle surrogate pairs as Java's char[] would. The structure follows the requested class-based organization and method naming, with a run() function as the entry point."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

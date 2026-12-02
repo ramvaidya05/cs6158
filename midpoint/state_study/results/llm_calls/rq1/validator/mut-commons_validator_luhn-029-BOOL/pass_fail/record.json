@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-029-BOOL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "2494046e9cdb7ba6",
+ "prompt_chars": 8529,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2550,
+  "output_tokens": 1259,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2550,
+   "candidatesTokenCount": 1259,
+   "totalTokenCount": 3809,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2550
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.765,
+ "explanation": "Fixed _is_blank_or_null to return True when code is None, matching GenericValidator.isBlankOrNull."
+}

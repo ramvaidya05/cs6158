@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-011-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-011-NEG/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0e1fbf33a1a275e2",
+  "prompt_chars": 105216,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 30033,
+   "output_tokens": 7178,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 30033,
+    "candidatesTokenCount": 7178,
+    "totalTokenCount": 37211,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 30033
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.212,
+  "explanation": "Corrected the stripLeadingHyphens method to properly slice the string when starting with '--' and fixed long option handling in DefaultParser where keys need to be stripped of hyphens before checking matching and existence."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-005-CONST",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-005-CONST/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "7f7da7247e3d2b75",
+  "prompt_chars": 12363,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3994,
+   "output_tokens": 1278,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3994,
+    "candidatesTokenCount": 1278,
+    "totalTokenCount": 5272,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3994
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.644,
+  "explanation": "Corrected the sum check condition in calculate_modulus from `total == 1` to `total == 0` to properly match Java's CheckDigitException when the sum of weighted digits is zero."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-014-DEL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-014-DEL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "c7e1c34a255f5d3d",
+  "prompt_chars": 11719,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3470,
+   "output_tokens": 1272,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3470,
+    "candidatesTokenCount": 1272,
+    "totalTokenCount": 4742,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3470
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.827,
+  "explanation": "Defined the missing global _LUHN_INSTANCE to fix the NameError in the run function while keeping the LuhnCheckDigit class structure intact."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

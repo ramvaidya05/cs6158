@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-018-DEL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "599a12664f4a99c0",
+ "prompt_chars": 8782,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2626,
+  "output_tokens": 1492,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2626,
+   "candidatesTokenCount": 1492,
+   "totalTokenCount": 4118,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2626
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.269,
+ "explanation": "Corrected the ModulusCheckDigit calculation logic by removing the zero sum check, properly matching Apache Commons Validator Luhn algorithm, using custom CheckDigitException mapped to ValueError in run, and preserving exact Java method structures."
+}

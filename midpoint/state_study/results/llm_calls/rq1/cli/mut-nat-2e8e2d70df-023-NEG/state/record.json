@@ -1,0 +1,39 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-023-NEG/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "c742407338eaed47",
+ "prompt_chars": 99781,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28092,
+  "output_tokens": 6288,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28092,
+   "candidatesTokenCount": 6288,
+   "totalTokenCount": 34380,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28092
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.274,
+ "explanation": "Fixed longOpts registration condition in Options.addOption so that options with long options are properly indexed under their longOpt as well."
+}

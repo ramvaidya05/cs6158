@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-003-ROR",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-003-ROR/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "4a65914c35c5e1e0",
+  "prompt_chars": 10524,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3127,
+   "output_tokens": 1264,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3127,
+    "candidatesTokenCount": 1264,
+    "totalTokenCount": 4391,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3127
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.936,
+  "explanation": "Fixed index out of range bug in _is_blank_or_null for empty strings by changing while condition from start <= end to start < end."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-011-ROR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-011-ROR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "a860cc67135d4268",
+  "prompt_chars": 11267,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3801,
+   "output_tokens": 1108,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3801,
+    "candidatesTokenCount": 1108,
+    "totalTokenCount": 4909,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3801
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.687,
+  "explanation": "Fixed the decode_hex loop condition from `while j <= length:` to `while j < length:` to avoid IndexError when processing empty or valid strings, aligning with Java behavior."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

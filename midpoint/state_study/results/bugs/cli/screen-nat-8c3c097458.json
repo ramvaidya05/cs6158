@@ -1,0 +1,504 @@
+{
+ "subject": "cli",
+ "base": "state_study/results/correct/cli/nat-8c3c097458.py",
+ "pool": 360,
+ "screened": 45,
+ "kept": 13,
+ "log": [
+  {
+   "op": "CONST",
+   "function": "_OptionValidator.validate",
+   "line": 133,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "BOOL",
+   "function": "Option.requiresArg",
+   "line": 224,
+   "status": "killed_visible",
+   "visible_pass": 73,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "Option.processValue",
+   "line": 241,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "DefaultParser._checkRequiredArgs",
+   "line": 476,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "Option",
+   "line": 141,
+   "status": "killed_visible",
+   "visible_pass": 47,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "DefaultParser._isShortOption",
+   "line": 663,
+   "status": "killed_visible",
+   "visible_pass": 74,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ALIAS",
+   "function": "Options.getOptions",
+   "line": 385,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "DefaultParser._handleConcatenatedOptions",
+   "line": 589,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser.__init__",
+   "line": 448,
+   "status": "killed_visible",
+   "visible_pass": 40,
+   "holdout_pass": 6,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "DefaultParser._handleUnknownToken",
+   "line": 616,
+   "status": "killed_visible",
+   "visible_pass": 67,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "CommandLine.getOptionValues",
+   "line": 422,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "_Util.stripLeadingHyphens",
+   "line": 93,
+   "status": "killed_visible",
+   "visible_pass": 20,
+   "holdout_pass": 0,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "MissingOptionException.__init__",
+   "line": 73,
+   "status": "killed_visible",
+   "visible_pass": 69,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "BOOL",
+   "function": "DefaultParser._isJavaProperty",
+   "line": 670,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "DefaultParser._getLongPrefix",
+   "line": 631,
+   "status": "killed_visible",
+   "visible_pass": 73,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NULL",
+   "function": "DefaultParser._handleToken",
+   "line": 485,
+   "status": "killed_visible",
+   "visible_pass": 74,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ALIAS",
+   "function": "AmbiguousOptionException.__init__",
+   "line": 45,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser._handleUnknownToken",
+   "line": 615,
+   "status": "killed_visible",
+   "visible_pass": 65,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "CommandLine._resolveOption",
+   "line": 438,
+   "status": "killed_visible",
+   "visible_pass": 24,
+   "holdout_pass": 0,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "DefaultParser._handleLongOptionWithEqual",
+   "line": 524,
+   "status": "killed_visible",
+   "visible_pass": 66,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "DefaultParser._isJavaProperty",
+   "line": 669,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ALIAS",
+   "function": "Option.clone",
+   "line": 254,
+   "status": "killed_visible",
+   "visible_pass": 59,
+   "holdout_pass": 8,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser._handleOption",
+   "line": 594,
+   "status": "killed_visible",
+   "visible_pass": 74,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "Options.hasOption",
+   "line": 348,
+   "status": "killed_visible",
+   "visible_pass": 70,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "DefaultParser.parse",
+   "line": 467,
+   "status": "killed_visible",
+   "visible_pass": 16,
+   "holdout_pass": 0,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser.parse",
+   "line": 461,
+   "status": "killed_visible",
+   "visible_pass": 73,
+   "holdout_pass": 6,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "Option.requiresArg",
+   "line": 226,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser._getLongPrefix",
+   "line": 628,
+   "status": "killed_visible",
+   "visible_pass": 70,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser._handleLongOptionWithEqual",
+   "line": 523,
+   "status": "killed_visible",
+   "visible_pass": 64,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "OptionGroup.setSelected",
+   "line": 303,
+   "status": "killed_visible",
+   "visible_pass": 71,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "DefaultParser._handleLongOptionWithoutEqual",
+   "line": 510,
+   "status": "killed_visible",
+   "visible_pass": 57,
+   "holdout_pass": 6,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NULL",
+   "function": "DefaultParser._stripLeadingAndTrailingQuotesDefaultOn",
+   "line": 681,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ROR",
+   "function": "DefaultParser._isLongOption",
+   "line": 653,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "ALIAS",
+   "function": "OptionGroup.getOptions",
+   "line": 285,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "DefaultParser._handleShortAndLongOption",
+   "line": 565,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "Option._add",
+   "line": 230,
+   "status": "killed_visible",
+   "visible_pass": 42,
+   "holdout_pass": 0,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "CONST",
+   "function": "DefaultParser._handleLongOptionWithEqual",
+   "line": 526,
+   "status": "killed_visible",
+   "visible_pass": 74,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "AOR",
+   "function": "DefaultParser._getLongPrefix",
+   "line": 629,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "Options.addOption",
+   "line": 332,
+   "status": "killed_visible",
+   "visible_pass": 69,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "DefaultParser._checkRequiredOptions",
+   "line": 481,
+   "status": "killed_visible",
+   "visible_pass": 15,
+   "holdout_pass": 0,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "Option._add",
+   "line": 232,
+   "status": "killed_visible",
+   "visible_pass": 42,
+   "holdout_pass": 0,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NULL",
+   "function": "_OptionValidator.validate",
+   "line": 127,
+   "status": "survived",
+   "visible_pass": 75,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "DefaultParser._handleLongOption",
+   "line": 504,
+   "status": "killed_visible",
+   "visible_pass": 54,
+   "holdout_pass": 6,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "NEG",
+   "function": "DefaultParser._handleConcatenatedOptions",
+   "line": 589,
+   "status": "killed_visible",
+   "visible_pass": 73,
+   "holdout_pass": 12,
+   "statuses": {
+    "ok": 87
+   }
+  },
+  {
+   "op": "DEL",
+   "function": "Options.hasShortOption",
+   "line": 356,
+   "status": "killed_visible",
+   "visible_pass": 39,
+   "holdout_pass": 3,
+   "statuses": {
+    "ok": 87
+   }
+  }
+ ]
+}

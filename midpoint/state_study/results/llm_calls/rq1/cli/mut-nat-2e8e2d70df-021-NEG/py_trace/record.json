@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/cli/mut-nat-2e8e2d70df-021-NEG/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "900344764d088b7b",
+ "prompt_chars": 103792,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 29640,
+  "output_tokens": 6128,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 29640,
+   "candidatesTokenCount": 6128,
+   "totalTokenCount": 35768,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29640
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 11.161,
+ "explanation": "Translated the remaining Commons CLI 1.9.0 Java API classes faithfully into a single Python module, ensuring proper exception handling, method chaining, options validation, parser state handling, and collection semantics."
+}

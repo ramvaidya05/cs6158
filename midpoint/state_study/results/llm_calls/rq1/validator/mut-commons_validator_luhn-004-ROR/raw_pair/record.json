@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-004-ROR/raw_pair",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "398d5c9dde24ee32",
+ "prompt_chars": 11248,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3402,
+  "output_tokens": 1273,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3402,
+   "candidatesTokenCount": 1273,
+   "totalTokenCount": 4675,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3402
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.016,
+ "explanation": "Corrected the dispatch logic in the run function where the operation checks were inverted, causing isValid requests to execute calculate instead. Also ensured proper exception handling and return typing matching the Java behavior."
+}

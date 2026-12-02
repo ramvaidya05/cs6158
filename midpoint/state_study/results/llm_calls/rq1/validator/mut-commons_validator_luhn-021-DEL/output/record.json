@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-021-DEL/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "a7caee5047424198",
+ "prompt_chars": 12452,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3837,
+  "output_tokens": 1262,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3837,
+   "candidatesTokenCount": 1262,
+   "totalTokenCount": 5099,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3837
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.043,
+ "explanation": "Fixed the `NameError` by correctly defining `value = ord(character)` at the beginning of `_java_decimal_portable`."
+}

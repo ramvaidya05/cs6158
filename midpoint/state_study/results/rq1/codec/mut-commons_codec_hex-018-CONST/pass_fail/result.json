@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-018-CONST",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-018-CONST/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "9f054915f415922a",
+  "prompt_chars": 8369,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2861,
+   "output_tokens": 856,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2861,
+    "candidatesTokenCount": 856,
+    "totalTokenCount": 3717,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2861
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.122,
+  "explanation": "Fixed the ASCII range check for lowercase letters in hexadecimal parsing from 103 (g) down to 102 (f), preventing invalid characters like 'g' from being accepted as digits."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

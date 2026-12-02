@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-009-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-009-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "23c414bcd61ada0f",
+  "prompt_chars": 104396,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29781,
+   "output_tokens": 7124,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29781,
+    "candidatesTokenCount": 7124,
+    "totalTokenCount": 36905,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29781
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.081,
+  "explanation": "Corrected the stopAtNonOption handling in DefaultParser._handleUnknownToken to match Java's DefaultParser behavior where setting stopAtNonOption sets skipParsing = true."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-002-NEG",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-002-NEG/py_trace",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "ec84e3f2e3bf1b96",
+  "prompt_chars": 102735,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 29172,
+   "output_tokens": 6297,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 29172,
+    "candidatesTokenCount": 6297,
+    "totalTokenCount": 35469,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 29172
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.124,
+  "explanation": "Fixed the Options.getOption method which had an incorrect conditional check (checking 'not clean in self.shortOpts' instead of looking it up directly), causing lookups on short options to return None and raising errors down the line."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

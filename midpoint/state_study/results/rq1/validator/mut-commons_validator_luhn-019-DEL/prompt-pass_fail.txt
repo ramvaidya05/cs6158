@@ -1,0 +1,230 @@
+Translate Apache Commons Validator 1.9.0 LuhnCheckDigit calculate and isValid, including inherited behavior. Define run(operation, data), operation calculate or isValid; data is str or None. calculate returns a check-digit string or raises ValueError for CheckDigitException; isValid returns bool. GenericValidator.isBlankOrNull means null or Java trim().length()==0. Preserve Java char UTF-16 semantics. Target CPython 3.12 and GraalPy 25.0.0; only portable standard library, no files/network/subprocesses. Return the required JSON object with code and explanation.
+Pinned Java source:
+
+package org.apache.commons.validator.routines.checkdigit;
+
+
+public final class LuhnCheckDigit extends ModulusCheckDigit {
+
+    private static final long serialVersionUID = -2976900113942875999L;
+
+    
+    public static final CheckDigit LUHN_CHECK_DIGIT = new LuhnCheckDigit();
+
+    
+    private static final int[] POSITION_WEIGHT = {2, 1};
+
+    
+    public LuhnCheckDigit() {
+    }
+
+    
+    @Override
+    protected int weightedValue(final int charValue, final int leftPos, final int rightPos) {
+        final int weight = POSITION_WEIGHT[rightPos % 2]; // CHECKSTYLE IGNORE MagicNumber
+        final int weightedValue = charValue * weight;
+        return weightedValue > 9 ? weightedValue - 9 : weightedValue; // CHECKSTYLE IGNORE MagicNumber
+    }
+}
+
+
+package org.apache.commons.validator.routines.checkdigit;
+
+import java.io.Serializable;
+
+import org.apache.commons.validator.GenericValidator;
+
+
+public abstract class ModulusCheckDigit extends AbstractCheckDigit implements Serializable {
+
+    static final int MODULUS_10 = 10;
+    static final int MODULUS_11 = 11;
+    private static final long serialVersionUID = 2948962251251528941L;
+
+    
+    public static int sumDigits(final int number) {
+        int total = 0;
+        int todo = number;
+        while (todo > 0) {
+            total += todo % 10; // CHECKSTYLE IGNORE MagicNumber
+            todo /= 10; // CHECKSTYLE IGNORE MagicNumber
+        }
+        return total;
+    }
+
+    
+    private final int modulus;
+
+    
+    ModulusCheckDigit() {
+        this(MODULUS_10);
+    }
+
+    
+    public ModulusCheckDigit(final int modulus) {
+        this.modulus = modulus;
+    }
+
+    
+    @Override
+    public String calculate(final String code) throws CheckDigitException {
+        if (GenericValidator.isBlankOrNull(code)) {
+            throw new CheckDigitException("Code is missing");
+        }
+        final int modulusResult = calculateModulus(code, false);
+        final int charValue = (modulus - modulusResult) % modulus;
+        return toCheckDigit(charValue);
+    }
+
+    
+    protected int calculateModulus(final String code, final boolean includesCheckDigit) throws CheckDigitException {
+        int total = 0;
+        for (int i = 0; i < code.length(); i++) {
+            final int lth = code.length() + (includesCheckDigit ? 0 : 1);
+            final int leftPos = i + 1;
+            final int rightPos = lth - i;
+            final int charValue = toInt(code.charAt(i), leftPos, rightPos);
+            total += weightedValue(charValue, leftPos, rightPos);
+        }
+        if (total == 0) {
+            throw new CheckDigitException("Invalid code, sum is zero");
+        }
+        return total % modulus;
+    }
+
+    
+    public int getModulus() {
+        return modulus;
+    }
+
+    
+    @Override
+    public boolean isValid(final String code) {
+        if (GenericValidator.isBlankOrNull(code)) {
+            return false;
+        }
+        try {
+            final int modulusResult = calculateModulus(code, true);
+            return modulusResult == 0;
+        } catch (final CheckDigitException ex) {
+            return false;
+        }
+    }
+
+    
+    protected String toCheckDigit(final int charValue) throws CheckDigitException {
+        if (charValue >= 0 && charValue <= 9) { // CHECKSTYLE IGNORE MagicNumber
+            return Integer.toString(charValue);
+        }
+        throw new CheckDigitException("Invalid Check Digit Value =" + +charValue);
+    }
+
+    
+    protected int toInt(final char character, final int leftPos, final int rightPos) throws CheckDigitException {
+        if (Character.isDigit(character)) {
+            return Character.getNumericValue(character);
+        }
+        throw new CheckDigitException("Invalid Character[" + leftPos + "] = '" + character + "'");
+    }
+
+    
+    protected abstract int weightedValue(int charValue, int leftPos, int rightPos) throws CheckDigitException;
+
+}
+
+STRUCTURE RULE: translate method by method. Give every Java method that runs for this API a Python method or function with the same name (camelCase or snake_case), in a class with the same name as its Java class where practical. Keep helper methods as separate functions rather than inlining them.
+
+REPAIR TASK: the Python module below is a translation of the Java code above, but it fails some development tests. Return the complete corrected Python module. Fix the general behavior so it matches Java; do not special-case test inputs. Keep the same structure and names.
+
+CURRENT PYTHON MODULE:
+def _java_decimal_portable(character):
+    value = ord(character)
+    for base in (48, 1632, 1776, 1984, 2406, 2534, 2662, 2790, 2918, 3046, 3174, 3302, 3430, 3558, 3664, 3792, 3872, 4160, 4240, 6112, 6160, 6470, 6608, 6784, 6800, 6992, 7088, 7232, 7248, 42528, 43216, 43264, 43472, 43504, 43600, 44016, 65296):
+        if base <= value < base + 10:
+            return value - base
+    raise ValueError('Not a Java decimal char')
+import unicodedata
+from typing import Any
+
+def _to_utf16_chars(code: str) -> list[str]:
+    raw_bytes = code.encode('utf-16-be')
+    return [chr(raw_bytes[i] * 256 + raw_bytes[i + 1]) for i in range(0, len(raw_bytes), 2)]
+
+def _is_blank_or_null(code: str | None) -> bool:
+    if code is None:
+        return True
+    chars = _to_utf16_chars(code)
+    start = 0
+    while start < end and ord(chars[start]) <= 32:
+        start += 1
+    while end > start and ord(chars[end - 1]) <= 32:
+        end -= 1
+    return end - start == 0
+
+class LuhnCheckDigit:
+    MODULUS = 10
+    POSITION_WEIGHT = [2, 1]
+
+    def weighted_value(self, char_value: int, left_pos: int, right_pos: int) -> int:
+        weight = self.POSITION_WEIGHT[right_pos % 2]
+        weighted = char_value * weight
+        return weighted - 9 if weighted > 9 else weighted
+
+    def to_int(self, character: str, left_pos: int, right_pos: int) -> int:
+        if unicodedata.category(character) == 'Nd':
+            return _java_decimal_portable(character)
+        raise ValueError(f"Invalid Character[{left_pos}] = '{character}'")
+
+    def to_check_digit(self, char_value: int) -> str:
+        if 0 <= char_value <= 9:
+            return str(char_value)
+        raise ValueError(f'Invalid Check Digit Value ={char_value}')
+
+    def calculate_modulus(self, chars: list[str], includes_check_digit: bool) -> int:
+        total = 0
+        length = len(chars)
+        lth = length + (0 if includes_check_digit else 1)
+        for i in range(length):
+            left_pos = i + 1
+            right_pos = lth - i
+            char_value = self.to_int(chars[i], left_pos, right_pos)
+            total += self.weighted_value(char_value, left_pos, right_pos)
+        if total == 0:
+            raise ValueError('Invalid code, sum is zero')
+        return total % self.MODULUS
+
+    def calculate(self, code: str | None) -> str:
+        if _is_blank_or_null(code):
+            raise ValueError('Code is missing')
+        chars = _to_utf16_chars(code)
+        modulus_result = self.calculate_modulus(chars, False)
+        char_value = (self.MODULUS - modulus_result) % self.MODULUS
+        return self.to_check_digit(char_value)
+
+    def is_valid(self, code: str | None) -> bool:
+        if _is_blank_or_null(code):
+            return False
+        try:
+            chars = _to_utf16_chars(code)
+            modulus_result = self.calculate_modulus(chars, True)
+            return modulus_result == 0
+        except ValueError:
+            return False
+
+def run(operation: str, data: str | None) -> Any:
+    luhn = LuhnCheckDigit()
+    if operation == 'calculate':
+        return luhn.calculate(data)
+    elif operation == 'isValid':
+        return luhn.is_valid(data)
+    else:
+        raise ValueError(f'Unknown operation: {operation}')
+
+DEVELOPMENT TEST FEEDBACK:
+28 of 30 development tests fail. Failing tests:
+- test validator-visible-2: input {"operation": "calculate", "data": ""}
+- test validator-visible-3: input {"operation": "isValid", "data": ""}
+- test validator-visible-4: input {"operation": "calculate", "data": "0"}
+- test validator-visible-5: input {"operation": "isValid", "data": "0"}
+- test validator-visible-6: input {"operation": "calculate", "data": "0000"}
+- test validator-visible-7: input {"operation": "isValid", "data": "0000"}

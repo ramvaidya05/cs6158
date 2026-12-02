@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-020-NEG/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "690d52223fedb590",
+ "prompt_chars": 11653,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3456,
+  "output_tokens": 1303,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3456,
+   "candidatesTokenCount": 1303,
+   "totalTokenCount": 4759,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3456
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.949,
+ "explanation": "Fixed the calculate method to correctly check if code is blank or null (using `if _is_blank_or_null(code):`) instead of checking `if not _is_blank_or_null(code):`, matching Java's `GenericValidator.isBlankOrNull(code)` check which throws CheckDigitException when missing."
+}

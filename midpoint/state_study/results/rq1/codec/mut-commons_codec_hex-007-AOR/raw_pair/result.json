@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-007-AOR",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-007-AOR/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "25018a270ff469e9",
+  "prompt_chars": 11091,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4151,
+   "output_tokens": 1097,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4151,
+    "candidatesTokenCount": 1097,
+    "totalTokenCount": 5248,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4151
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.828,
+  "explanation": "Fixed the subtraction offset bugs in ASCII lowercase hex range parsing within _character_digit_radix_16."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

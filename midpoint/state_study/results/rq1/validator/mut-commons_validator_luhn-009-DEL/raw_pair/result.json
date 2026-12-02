@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-009-DEL",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-009-DEL/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "81584f696f44a699",
+  "prompt_chars": 17684,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 6306,
+   "output_tokens": 1268,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 6306,
+    "candidatesTokenCount": 1268,
+    "totalTokenCount": 7574,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 6306
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.096,
+  "explanation": "Fixed the NameError in calculate where char_value was used before being assigned by computing (MODULUS - modulus_result) % MODULUS properly."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "tag": "rq1/codec/mut-commons_codec_hex-000-DEL/pass_fail",
+ "model": "gemini-3-flash-preview",
+ "prompt_sha256_16": "731e3a3ddbea96aa",
+ "prompt_chars": 8783,
+ "retries": [
+  {
+   "kind": "http_error",
+   "status": 503,
+   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 3004,
+  "output_tokens": 1275,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 3004,
+   "candidatesTokenCount": 1275,
+   "totalTokenCount": 4279,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3004
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3-flash-preview",
+ "elapsed": 7.809,
+ "explanation": "The Python module faithfully translates the Apache Commons Codec 1.22.1 Hex logic. It defines a Hex class with decode_hex, encode_hex, and encode_hex_string methods. The to_digit helper mimics Java's Character.digit(ch, 16) by supporting ASCII hex digits, full-width hex digits, and general Unicode decimal digits using the 'unicodedata' module (falling back gracefully if specific functions are missing). The run function routes requests according to the prompt's requirements, ensuring that decode returns a list of unsigned bytes and encode returns a hex string."
+}

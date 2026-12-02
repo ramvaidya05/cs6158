@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-013-CONST",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-013-CONST/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "adf74c2b30940897",
+  "prompt_chars": 10422,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3485,
+   "output_tokens": 1464,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3485,
+    "candidatesTokenCount": 1464,
+    "totalTokenCount": 4949,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3485
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.09,
+  "explanation": "Corrected `to_digit` to properly check for `-1` instead of `-2` and format the exception message to match Java Hex.toDigit format."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

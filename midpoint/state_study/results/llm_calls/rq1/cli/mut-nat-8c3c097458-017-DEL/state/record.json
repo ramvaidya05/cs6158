@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-017-DEL/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "5997fb49954c5048",
+ "prompt_chars": 100272,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 28512,
+  "output_tokens": 7127,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 28512,
+   "candidatesTokenCount": 7127,
+   "totalTokenCount": 35639,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 28512
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.982,
+ "explanation": "Corrected DefaultParser._handleUnknownToken to add unknown tokens as non-option arguments to cmd, and fixed DefaultParser._getMatchingLongOptions and related calls to properly strip leading hyphens."
+}

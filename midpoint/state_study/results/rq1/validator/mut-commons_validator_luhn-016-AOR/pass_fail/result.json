@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-016-AOR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-016-AOR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "8bd848101d52558c",
+  "prompt_chars": 8866,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2687,
+   "output_tokens": 1281,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2687,
+    "candidatesTokenCount": 1281,
+    "totalTokenCount": 3968,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2687
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.212,
+  "explanation": "Fixed the Luhn position weight indexing to use right_pos % 2 instead of right_pos // 2 and removed the total == 0 zero sum check in calculate_modulus, matching Apache Commons ModulusCheckDigit/LuhnCheckDigit behavior where zero sum is valid (e.g. 0000)."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 26,
+  "visible_total": 30,
+  "holdout_pass": 126,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 14,
+   "ok": 146
+  }
+ }
+}

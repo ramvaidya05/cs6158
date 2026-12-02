@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-021-ALIAS",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-021-ALIAS/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "271f713841cde260",
+  "prompt_chars": 107333,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 30965,
+   "output_tokens": 7119,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 30965,
+    "candidatesTokenCount": 7119,
+    "totalTokenCount": 38084,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 30965
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 12.912,
+  "explanation": "Corrected the Option.clone() implementation to properly instantiate a fresh list copy for option values and ensure that duplicated options during parsing independently record their values without leaking references between options."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-023-BOOL",
+ "arm": "state",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-023-BOOL/state",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "0947bab1bac260c0",
+  "prompt_chars": 11105,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3323,
+   "output_tokens": 1260,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3323,
+    "candidatesTokenCount": 1260,
+    "totalTokenCount": 4583,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3323
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.787,
+  "explanation": "Fixed is_valid method in LuhnCheckDigit to catch ValueError and return False instead of True, matching the Java try-catch behavior."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

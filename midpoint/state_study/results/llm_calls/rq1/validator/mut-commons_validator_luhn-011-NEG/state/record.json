@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-011-NEG/state",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "c64ac6f16d01248b",
+ "prompt_chars": 13600,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 4102,
+  "output_tokens": 1282,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 4102,
+   "candidatesTokenCount": 1282,
+   "totalTokenCount": 5384,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4102
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 3.203,
+ "explanation": "Fixed the infinite loop bug in _is_blank_or_null where the decrement condition was incorrectly negated (`while not (end > start...)` instead of `while end > start...`), causing timeouts on non-blank strings."
+}

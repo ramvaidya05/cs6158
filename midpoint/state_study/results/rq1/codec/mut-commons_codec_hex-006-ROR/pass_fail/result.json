@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-006-ROR",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-006-ROR/pass_fail",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "2607c02bb4493e97",
+  "prompt_chars": 8808,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3017,
+   "output_tokens": 857,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3017,
+    "candidatesTokenCount": 857,
+    "totalTokenCount": 3874,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3017
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.258,
+  "explanation": "Fixed the logic in _to_digit where it raised an error when digit was valid instead of when digit was -1, which corrected the decode failures."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

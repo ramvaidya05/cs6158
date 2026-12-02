@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-026-ROR",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-026-ROR/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "5b9f135861569f96",
+  "prompt_chars": 10379,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3577,
+   "output_tokens": 1012,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3577,
+    "candidatesTokenCount": 1012,
+    "totalTokenCount": 4589,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3577
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.541,
+  "explanation": "Corrected run, decodeHex, and toDigit implementations to match Java Hex behavior completely without raising premature ValueErrors, and handling operations properly."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 16,
+  "visible_total": 21,
+  "holdout_pass": 58,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 60,
+   "exception": 71
+  }
+ }
+}

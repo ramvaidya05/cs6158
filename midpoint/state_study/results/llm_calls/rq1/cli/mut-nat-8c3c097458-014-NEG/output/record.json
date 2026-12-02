@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-014-NEG/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "64128d4cad6da758",
+ "prompt_chars": 88875,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 24522,
+  "output_tokens": 7133,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 24522,
+   "candidatesTokenCount": 7133,
+   "totalTokenCount": 31655,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 24522
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.948,
+ "explanation": "Fixed the bug in DefaultParser._getLongPrefix where it checked `if not self.options.hasLongOption(prefix): return prefix` instead of `if self.options.hasLongOption(prefix): return prefix`. This corrects long option prefix matching during parsing."
+}

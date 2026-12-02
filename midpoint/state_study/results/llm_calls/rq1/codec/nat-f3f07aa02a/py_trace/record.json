@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/codec/nat-f3f07aa02a/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "83e3bf88bf2b35c8",
+ "prompt_chars": 8904,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2919,
+  "output_tokens": 728,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2919,
+   "candidatesTokenCount": 728,
+   "totalTokenCount": 3647,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2919
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.021,
+ "explanation": "Corrected Java Character.digit emulation for base 16 by checking explicitly for ASCII and full-width hexadecimal ranges without relying on unicodedata, avoiding unexpected numeric characters like superscript two or mathematical bold digits."
+}

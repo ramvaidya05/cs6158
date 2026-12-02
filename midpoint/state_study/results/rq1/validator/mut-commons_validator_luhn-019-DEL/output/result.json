@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-019-DEL",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-019-DEL/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "61a764be03d4e200",
+  "prompt_chars": 12348,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3685,
+   "output_tokens": 1261,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3685,
+    "candidatesTokenCount": 1261,
+    "totalTokenCount": 4946,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3685
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 3.276,
+  "explanation": "Fixed UnboundLocalError in `_is_blank_or_null` by properly initializing `end = len(chars)`."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

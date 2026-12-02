@@ -1,0 +1,6951 @@
+[
+ {
+  "bug": "mut-commons_validator_luhn-000-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "LuhnCheckDigit.weighted_value"
+  ],
+  "failing_visible": 20,
+  "crashing_failures": 20,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.weighted_value",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 20,
+   "state_io:outputs_differ_with_agreeing_callees": 20
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.5125,
+    "top3": 1.0,
+    "rank": 1.4875,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable",
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "random": {
+    "top1": 0.1,
+    "top3": 0.31,
+    "rank": 5.06,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-002-NEG",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "LuhnCheckDigit.to_check_digit"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 7,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-8",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.to_check_digit",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.to_check_digit"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.to_check_digit"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.to_check_digit"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_check_digit",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "random": {
+    "top1": 0.1025,
+    "top3": 0.33,
+    "rank": 5.0625,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.to_check_digit",
+     "_to_utf16_chars"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-003-ROR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "_is_blank_or_null"
+  ],
+  "failing_visible": 2,
+  "crashing_failures": 2,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-2",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_is_blank_or_null",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 2,
+   "state_io:outputs_differ_with_agreeing_callees": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_is_blank_or_null"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.475,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "run",
+     "_is_blank_or_null"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-004-ROR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 22,
+  "crashing_failures": 22,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "validator-visible-5",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "LuhnCheckDigit.calculate",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:none": 9,
+   "state_io:none": 9,
+   "state:caller_passes_wrong_input": 13,
+   "state_io:caller_passes_wrong_input": 13
+  },
+  "techniques": {
+   "stack": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 4,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "run",
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 9,
+    "top": [
+     "run",
+     "_is_blank_or_null",
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "random": {
+    "top1": 0.125,
+    "top3": 0.295,
+    "rank": 5.0975,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.to_check_digit",
+     "_to_utf16_chars"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-005-CONST",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "LuhnCheckDigit.calculate_modulus"
+  ],
+  "failing_visible": 4,
+  "crashing_failures": 0,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.calculate_modulus",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 4,
+   "state_io:outputs_differ_with_agreeing_callees": 4
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.515,
+    "rank": 3.485,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable",
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "random": {
+    "top1": 0.085,
+    "top3": 0.3125,
+    "rank": 5.495,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-006-ROR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "LuhnCheckDigit.is_valid"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 0,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "validator-visible-9",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.is_valid",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable"
+    ]
+   },
+   "random": {
+    "top1": 0.12,
+    "top3": 0.365,
+    "rank": 4.4825,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-007-NEG",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_java_decimal_portable"
+  ],
+  "failing_visible": 12,
+  "crashing_failures": 0,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.to_int",
+   "helpers": [
+    "_java_decimal_portable"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 12,
+   "state_io:outputs_differ_with_agreeing_callees": 12
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_java_decimal_portable"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_java_decimal_portable"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.4675,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_check_digit",
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable"
+    ]
+   },
+   "random": {
+    "top1": 0.1375,
+    "top3": 0.305,
+    "rank": 5.4975,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-008-NEG",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 22,
+  "crashing_failures": 22,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "validator-visible-5",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "LuhnCheckDigit.calculate",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:none": 9,
+   "state_io:none": 9,
+   "state:caller_passes_wrong_input": 13,
+   "state_io:caller_passes_wrong_input": 13
+  },
+  "techniques": {
+   "stack": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 4,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "run",
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 9,
+    "top": [
+     "run",
+     "_is_blank_or_null",
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "random": {
+    "top1": 0.125,
+    "top3": 0.295,
+    "rank": 5.0975,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.to_check_digit",
+     "_to_utf16_chars"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-009-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "LuhnCheckDigit.calculate"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 7,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "validator-visible-8",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.calculate",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable"
+    ]
+   },
+   "random": {
+    "top1": 0.1225,
+    "top3": 0.375,
+    "rank": 4.3925,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-010-ROR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "LuhnCheckDigit.to_int"
+  ],
+  "failing_visible": 9,
+  "crashing_failures": 7,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "validator-visible-8",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.to_int",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 9,
+   "state_io:outputs_differ_with_agreeing_callees": 9
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.48,
+    "candidates": 7,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "random": {
+    "top1": 0.1325,
+    "top3": 0.4375,
+    "rank": 3.9725,
+    "candidates": 7,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-011-NEG",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_is_blank_or_null"
+  ],
+  "failing_visible": 28,
+  "crashing_failures": 28,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-2",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_is_blank_or_null",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 28,
+   "state_io:outputs_differ_with_agreeing_callees": 28
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_is_blank_or_null"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.475,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "run",
+     "_is_blank_or_null"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-012-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "LuhnCheckDigit.calculate_modulus"
+  ],
+  "failing_visible": 20,
+  "crashing_failures": 20,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.calculate_modulus",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 20,
+   "state_io:outputs_differ_with_agreeing_callees": 20
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.555,
+    "candidates": 8,
+    "top": [
+     "_java_decimal_portable",
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "random": {
+    "top1": 0.135,
+    "top3": 0.3675,
+    "rank": 4.48,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-014-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 30,
+  "crashing_failures": 30,
+  "fault_depth": 0,
+  "first_state_detail": null,
+  "localizer_outcomes": {
+   "state:none": 30,
+   "state_io:none": 30
+  },
+  "techniques": {
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-015-CONST",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "_to_utf16_chars"
+  ],
+  "failing_visible": 26,
+  "crashing_failures": 26,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_is_blank_or_null",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 26,
+   "state_io:outputs_differ_with_agreeing_callees": 26
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_to_utf16_chars"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "run",
+     "_is_blank_or_null"
+    ]
+   },
+   "random": {
+    "top1": 0.195,
+    "top3": 0.635,
+    "rank": 2.9625,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-016-AOR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "AOR",
+  "target": [
+   "LuhnCheckDigit.weighted_value"
+  ],
+  "failing_visible": 14,
+  "crashing_failures": 9,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "validator-visible-6",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.weighted_value",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 14,
+   "state_io:outputs_differ_with_agreeing_callees": 14
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "LuhnCheckDigit.weighted_value",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.4675,
+    "top3": 1.0,
+    "rank": 1.5325,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable",
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "random": {
+    "top1": 0.0925,
+    "top3": 0.29,
+    "rank": 5.6425,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-018-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "_to_utf16_chars"
+  ],
+  "failing_visible": 28,
+  "crashing_failures": 28,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "validator-visible-2",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_is_blank_or_null",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 28,
+   "state_io:outputs_differ_with_agreeing_callees": 28
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_to_utf16_chars"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "run",
+     "_is_blank_or_null"
+    ]
+   },
+   "random": {
+    "top1": 0.195,
+    "top3": 0.635,
+    "rank": 2.9625,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-019-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "_is_blank_or_null"
+  ],
+  "failing_visible": 28,
+  "crashing_failures": 28,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-2",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_is_blank_or_null",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 28,
+   "state_io:outputs_differ_with_agreeing_callees": 28
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_is_blank_or_null",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_is_blank_or_null"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.475,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "run",
+     "_is_blank_or_null"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-020-NEG",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "LuhnCheckDigit.calculate"
+  ],
+  "failing_visible": 8,
+  "crashing_failures": 8,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "validator-visible-0",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.calculate",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 8,
+   "state_io:outputs_differ_with_agreeing_callees": 8
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "_to_utf16_chars"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 4,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "_to_utf16_chars",
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 0.2225,
+    "top3": 0.7525,
+    "rank": 2.5,
+    "candidates": 4,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "run"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-021-DEL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "_java_decimal_portable"
+  ],
+  "failing_visible": 20,
+  "crashing_failures": 20,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.to_int",
+   "helpers": [
+    "_java_decimal_portable"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 20,
+   "state_io:outputs_differ_with_agreeing_callees": 20
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_java_decimal_portable"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_java_decimal_portable"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_java_decimal_portable"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 8,
+    "top": [
+     "_java_decimal_portable",
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "random": {
+    "top1": 0.14,
+    "top3": 0.3775,
+    "rank": 4.6075,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-023-BOOL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "BOOL",
+  "target": [
+   "LuhnCheckDigit.is_valid"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 0,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "validator-visible-5",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.is_valid",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:outputs_differ_with_agreeing_callees": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "random": {
+    "top1": 0.12,
+    "top3": 0.365,
+    "rank": 4.4825,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-024-CONST",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "LuhnCheckDigit.is_valid"
+  ],
+  "failing_visible": 4,
+  "crashing_failures": 0,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "validator-visible-11",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.is_valid",
+   "helpers": [
+    "_to_utf16_chars"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 4,
+   "state_io:outputs_differ_with_agreeing_callees": 4
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "_to_utf16_chars"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "_to_utf16_chars"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.is_valid",
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable"
+    ]
+   },
+   "random": {
+    "top1": 0.12,
+    "top3": 0.365,
+    "rank": 4.4825,
+    "candidates": 8,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-025-CONST",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "LuhnCheckDigit.weighted_value"
+  ],
+  "failing_visible": 5,
+  "crashing_failures": 0,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "validator-visible-8",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.weighted_value",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 5,
+   "state_io:outputs_differ_with_agreeing_callees": 5
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.5325,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_check_digit",
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable"
+    ]
+   },
+   "random": {
+    "top1": 0.0925,
+    "top3": 0.29,
+    "rank": 5.6425,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-026-AOR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "AOR",
+  "target": [
+   "LuhnCheckDigit.calculate"
+  ],
+  "failing_visible": 5,
+  "crashing_failures": 0,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "validator-visible-8",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "LuhnCheckDigit.calculate",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 5,
+   "state_io:caller_passes_wrong_input": 5
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_check_digit",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   },
+   "random": {
+    "top1": 0.1,
+    "top3": 0.31,
+    "rank": 5.06,
+    "candidates": 9,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "LuhnCheckDigit.to_check_digit",
+     "_to_utf16_chars"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-027-ROR",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "LuhnCheckDigit.calculate_modulus"
+  ],
+  "failing_visible": 13,
+  "crashing_failures": 7,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-4",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "LuhnCheckDigit.calculate_modulus",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 13,
+   "state_io:outputs_differ_with_agreeing_callees": 13
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "LuhnCheckDigit.calculate_modulus",
+     "LuhnCheckDigit.is_valid",
+     "LuhnCheckDigit.calculate"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.515,
+    "rank": 3.485,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.weighted_value",
+     "_java_decimal_portable",
+     "LuhnCheckDigit.to_int"
+    ]
+   },
+   "random": {
+    "top1": 0.085,
+    "top3": 0.3125,
+    "rank": 5.495,
+    "candidates": 10,
+    "top": [
+     "LuhnCheckDigit.to_int",
+     "_to_utf16_chars",
+     "LuhnCheckDigit.weighted_value"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_validator_luhn-029-BOOL",
+  "subject": "validator",
+  "kind": "injected",
+  "op": "BOOL",
+  "target": [
+   "_is_blank_or_null"
+  ],
+  "failing_visible": 2,
+  "crashing_failures": 2,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "validator-visible-0",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_is_blank_or_null",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 2,
+   "state_io:outputs_differ_with_agreeing_callees": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_is_blank_or_null"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_is_blank_or_null"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "_to_utf16_chars"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.335,
+    "top3": 1.0,
+    "rank": 1.985,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "run",
+     "_is_blank_or_null"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_utf16_chars",
+     "LuhnCheckDigit.calculate",
+     "LuhnCheckDigit.is_valid"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-c910293b70",
+  "subject": "validator",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 2,
+  "crashing_failures": 2,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "validator-visible-22",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "to_int",
+   "helpers": [
+    "java_is_digit",
+    "java_get_numeric_value"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 2,
+   "state_io:outputs_differ_with_agreeing_callees": 2
+  },
+  "techniques": {
+   "state": {
+    "top": [
+     "to_int",
+     "java_is_digit",
+     "java_get_numeric_value"
+    ],
+    "candidates": 3
+   },
+   "state_io": {
+    "top": [
+     "to_int",
+     "java_is_digit",
+     "java_get_numeric_value"
+    ],
+    "candidates": 3
+   },
+   "stack": {
+    "top": [
+     "to_int"
+    ],
+    "candidates": 1
+   },
+   "entry": {
+    "top": [
+     "calculate"
+    ],
+    "candidates": 1
+   },
+   "ochiai": {
+    "top": [
+     "calculate",
+     "java_get_numeric_value",
+     "to_int"
+    ],
+    "candidates": 7
+   },
+   "random": {
+    "top": [
+     "calculate",
+     "java_is_digit",
+     "to_int"
+    ],
+    "candidates": 7
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-000-DEL",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "decode_hex"
+  ],
+  "failing_visible": 8,
+  "crashing_failures": 8,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-006",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "decode_hex",
+   "helpers": [
+    "_to_code_units"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 8,
+   "state_io:outputs_differ_with_agreeing_callees": 8
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.525,
+    "rank": 3.475,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-001-NEG",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 21,
+  "crashing_failures": 21,
+  "fault_depth": 0,
+  "first_state_detail": null,
+  "localizer_outcomes": {
+   "state:none": 21,
+   "state_io:none": 21
+  },
+  "techniques": {
+   "stack": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "encode_hex_string",
+     "run"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "encode_hex_string",
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "run",
+     "encode_hex_string"
+    ]
+   },
+   "random": {
+    "top1": 0.51,
+    "top3": 1.0,
+    "rank": 1.49,
+    "candidates": 2,
+    "top": [
+     "run",
+     "encode_hex_string"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-003-DEL",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "_to_code_units"
+  ],
+  "failing_visible": 15,
+  "crashing_failures": 15,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "codec-visible-006",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "decode_hex",
+   "helpers": [
+    "_to_code_units"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_to_code_units"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.535,
+    "top3": 1.0,
+    "rank": 1.465,
+    "candidates": 3,
+    "top": [
+     "_to_code_units",
+     "decode_hex",
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 0.345,
+    "top3": 1.0,
+    "rank": 1.99,
+    "candidates": 3,
+    "top": [
+     "_to_code_units",
+     "run",
+     "decode_hex"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-004-ROR",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 21,
+  "crashing_failures": 21,
+  "fault_depth": 0,
+  "first_state_detail": null,
+  "localizer_outcomes": {
+   "state:none": 21,
+   "state_io:none": 21
+  },
+  "techniques": {
+   "stack": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "encode_hex_string",
+     "run"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "encode_hex_string",
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "run",
+     "encode_hex_string"
+    ]
+   },
+   "random": {
+    "top1": 0.51,
+    "top3": 1.0,
+    "rank": 1.49,
+    "candidates": 2,
+    "top": [
+     "run",
+     "encode_hex_string"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-005-CONST",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "encode_hex_string"
+  ],
+  "failing_visible": 3,
+  "crashing_failures": 2,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-003",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "encode_hex_string",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 3,
+   "state_io:outputs_differ_with_agreeing_callees": 3
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "encode_hex_string",
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 0.49,
+    "top3": 1.0,
+    "rank": 1.51,
+    "candidates": 2,
+    "top": [
+     "run",
+     "encode_hex_string"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-006-ROR",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "_to_digit"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 6,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "codec-visible-007",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_character_digit_radix_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.5125,
+    "top3": 1.0,
+    "rank": 1.4875,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.195,
+    "top3": 0.635,
+    "rank": 2.9625,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-007-AOR",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "AOR",
+  "target": [
+   "_character_digit_radix_16"
+  ],
+  "failing_visible": 4,
+  "crashing_failures": 0,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "codec-visible-008",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_character_digit_radix_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 4,
+   "state_io:outputs_differ_with_agreeing_callees": 4
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.4875,
+    "top3": 1.0,
+    "rank": 1.5125,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.1925,
+    "top3": 0.6,
+    "rank": 3.065,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-008-NEG",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_to_digit"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 6,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "codec-visible-007",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_character_digit_radix_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.5125,
+    "top3": 1.0,
+    "rank": 1.4875,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.195,
+    "top3": 0.635,
+    "rank": 2.9625,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-009-CONST",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "decode_hex"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 5,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-007",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "decode_hex",
+   "helpers": [
+    "_to_code_units"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 5,
+   "state_io:outputs_differ_with_agreeing_callees": 5,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.525,
+    "rank": 3.475,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-011-ROR",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "decode_hex"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 7,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-006",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "decode_hex",
+   "helpers": [
+    "_to_code_units"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.525,
+    "rank": 3.475,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-012-NEG",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "decode_hex"
+  ],
+  "failing_visible": 9,
+  "crashing_failures": 9,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-006",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "decode_hex",
+   "helpers": [
+    "_to_code_units"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 9,
+   "state_io:outputs_differ_with_agreeing_callees": 9
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "decode_hex",
+     "_to_code_units",
+     "_to_digit"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "decode_hex",
+     "_to_code_units",
+     "_to_digit"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.525,
+    "top3": 1.0,
+    "rank": 1.475,
+    "candidates": 5,
+    "top": [
+     "_to_code_units",
+     "decode_hex",
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 0.215,
+    "top3": 0.6,
+    "rank": 2.9725,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-013-CONST",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "_to_digit"
+  ],
+  "failing_visible": 4,
+  "crashing_failures": 0,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "codec-visible-012",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_character_digit_radix_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 4,
+   "state_io:outputs_differ_with_agreeing_callees": 4
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.5125,
+    "top3": 1.0,
+    "rank": 1.4875,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.195,
+    "top3": 0.635,
+    "rank": 2.9625,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-014-DEL",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "_to_digit"
+  ],
+  "failing_visible": 10,
+  "crashing_failures": 10,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "codec-visible-007",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 10,
+   "state_io:outputs_differ_with_agreeing_callees": 10
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_to_digit"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_to_digit"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_to_digit"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 4,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "decode_hex"
+    ]
+   },
+   "random": {
+    "top1": 0.27,
+    "top3": 0.7425,
+    "rank": 2.495,
+    "candidates": 4,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "run"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-017-NEG",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_to_code_units"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 6,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "codec-visible-007",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "decode_hex",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 6,
+   "state_io:caller_passes_wrong_input": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "_to_digit"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.475,
+    "rank": 3.525,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.1725,
+    "top3": 0.5675,
+    "rank": 3.045,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-018-CONST",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "_character_digit_radix_16"
+  ],
+  "failing_visible": 1,
+  "crashing_failures": 0,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "codec-v2-visible-20",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_character_digit_radix_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 1,
+   "state_io:outputs_differ_with_agreeing_callees": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.4875,
+    "top3": 1.0,
+    "rank": 1.5125,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.1925,
+    "top3": 0.6,
+    "rank": 3.065,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-019-NEG",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_character_digit_radix_16"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 4,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "codec-visible-008",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_character_digit_radix_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "_to_digit",
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.4875,
+    "top3": 1.0,
+    "rank": 1.5125,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_character_digit_radix_16",
+     "_to_code_units"
+    ]
+   },
+   "random": {
+    "top1": 0.1925,
+    "top3": 0.6,
+    "rank": 3.065,
+    "candidates": 5,
+    "top": [
+     "_to_digit",
+     "_to_code_units",
+     "_character_digit_radix_16"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-022-DEL",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "encode_hex_string"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 6,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-000",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "encode_hex_string",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:outputs_differ_with_agreeing_callees": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "encode_hex_string"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "encode_hex_string",
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 0.49,
+    "top3": 1.0,
+    "rank": 1.51,
+    "candidates": 2,
+    "top": [
+     "run",
+     "encode_hex_string"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-023-DEL",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "decode_hex"
+  ],
+  "failing_visible": 15,
+  "crashing_failures": 15,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "codec-visible-006",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "decode_hex",
+   "helpers": [
+    "_to_code_units"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "decode_hex",
+     "_to_code_units"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "decode_hex"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.465,
+    "top3": 1.0,
+    "rank": 1.535,
+    "candidates": 3,
+    "top": [
+     "_to_code_units",
+     "decode_hex",
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 0.28,
+    "top3": 1.0,
+    "rank": 2.095,
+    "candidates": 3,
+    "top": [
+     "_to_code_units",
+     "run",
+     "decode_hex"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-024-NEG",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 7,
+  "fault_depth": 0,
+  "first_state_detail": null,
+  "localizer_outcomes": {
+   "state:none": 7,
+   "state_io:none": 7
+  },
+  "techniques": {
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-commons_codec_hex-026-ROR",
+  "subject": "codec",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "run"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 7,
+  "fault_depth": 0,
+  "first_state_detail": null,
+  "localizer_outcomes": {
+   "state:none": 7,
+   "state_io:none": 7
+  },
+  "techniques": {
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 0,
+    "top": []
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   },
+   "random": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "run"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-0e9a76e173",
+  "subject": "codec",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 2,
+  "crashing_failures": 1,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "codec-v2-visible-16",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "run.<locals>.to_digit",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 1,
+   "state_io:outputs_differ_with_agreeing_callees": 1,
+   "state:none": 1,
+   "state_io:none": 1
+  },
+  "techniques": {
+   "state": {
+    "top": [
+     "run.to_digit"
+    ],
+    "candidates": 1
+   },
+   "state_io": {
+    "top": [
+     "run.to_digit"
+    ],
+    "candidates": 1
+   },
+   "stack": {
+    "top": [
+     "run.to_digit"
+    ],
+    "candidates": 1
+   },
+   "entry": {
+    "top": [
+     "run.to_digit"
+    ],
+    "candidates": 1
+   },
+   "ochiai": {
+    "top": [
+     "run.to_digit",
+     "run"
+    ],
+    "candidates": 2
+   },
+   "random": {
+    "top": [
+     "run",
+     "run.to_digit"
+    ],
+    "candidates": 2
+   }
+  }
+ },
+ {
+  "bug": "nat-f3f07aa02a",
+  "subject": "codec",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 3,
+  "crashing_failures": 1,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "codec-v2-visible-16",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_to_digit",
+   "helpers": [
+    "_char_digit_16"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 3,
+   "state_io:outputs_differ_with_agreeing_callees": 3
+  },
+  "techniques": {
+   "state": {
+    "top": [
+     "_to_digit",
+     "decode_hex",
+     "_char_digit_16"
+    ],
+    "candidates": 3
+   },
+   "state_io": {
+    "top": [
+     "_to_digit",
+     "decode_hex",
+     "_char_digit_16"
+    ],
+    "candidates": 3
+   },
+   "stack": {
+    "top": [
+     "decode_hex",
+     "_to_digit"
+    ],
+    "candidates": 2
+   },
+   "entry": {
+    "top": [
+     "decode_hex"
+    ],
+    "candidates": 1
+   },
+   "ochiai": {
+    "top": [
+     "_to_digit",
+     "_char_digit_16",
+     "decode_hex"
+    ],
+    "candidates": 4
+   },
+   "random": {
+    "top": [
+     "_to_digit",
+     "_char_digit_16",
+     "run"
+    ],
+    "candidates": 4
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-000-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "DefaultParser._checkRequiredArgs"
+  ],
+  "failing_visible": 3,
+  "crashing_failures": 0,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-12",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._checkRequiredArgs",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 3,
+   "state_io:outputs_differ_with_agreeing_callees": 3
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._checkRequiredArgs"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._checkRequiredArgs"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 27.5,
+    "candidates": 55,
+    "top": [
+     "Option.requiresArg",
+     "DefaultParser._isJavaProperty",
+     "Option.getArgs"
+    ]
+   },
+   "random": {
+    "top1": 0.0125,
+    "top3": 0.0575,
+    "rank": 28.2625,
+    "candidates": 55,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-001-ROR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "DefaultParser._handleLongOptionWithoutEqual"
+  ],
+  "failing_visible": 1,
+  "crashing_failures": 1,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-20",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._handleLongOptionWithoutEqual",
+   "helpers": [
+    "AmbiguousOptionException.__init__"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 1,
+   "state_io:outputs_differ_with_agreeing_callees": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleLongOptionWithoutEqual",
+     "AmbiguousOptionException.__init__"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleLongOptionWithoutEqual",
+     "AmbiguousOptionException.__init__"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._handleLongOptionWithoutEqual"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 3.0,
+    "candidates": 26,
+    "top": [
+     "AmbiguousOptionException.__init__",
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser._handleLongOptionWithoutEqual"
+    ]
+   },
+   "random": {
+    "top1": 0.0475,
+    "top3": 0.1175,
+    "rank": 13.655,
+    "candidates": 26,
+    "top": [
+     "Options.getMatchingOptions",
+     "DefaultParser.__init__",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-002-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "Options.getOption"
+  ],
+  "failing_visible": 54,
+  "crashing_failures": 54,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Options.getOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 52,
+   "state_io:outputs_differ_with_agreeing_callees": 52,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Options.getOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Options.getOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleOption",
+     "Options.getOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 53,
+    "top": [
+     "Options.getOption",
+     "DefaultParser._indexOfEqual",
+     "DefaultParser._handleToken"
+    ]
+   },
+   "random": {
+    "top1": 0.0225,
+    "top3": 0.0525,
+    "rank": 27.6175,
+    "candidates": 53,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.hasOptionalArg",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-004-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_OptionValidator.validate"
+  ],
+  "failing_visible": 73,
+  "crashing_failures": 73,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-00",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_OptionValidator.validate",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 73,
+   "state_io:outputs_differ_with_agreeing_callees": 73
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_OptionValidator.validate"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_OptionValidator.validate"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_OptionValidator.validate"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.44,
+    "top3": 1.0,
+    "rank": 1.56,
+    "candidates": 3,
+    "top": [
+     "Option.__init__",
+     "_OptionValidator.validate",
+     "Options.__init__"
+    ]
+   },
+   "random": {
+    "top1": 0.28,
+    "top3": 1.0,
+    "rank": 2.095,
+    "candidates": 3,
+    "top": [
+     "Options.__init__",
+     "Option.__init__",
+     "_OptionValidator.validate"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-006-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "Option.requiresArg"
+  ],
+  "failing_visible": 4,
+  "crashing_failures": 2,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-12",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Option.requiresArg",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 4,
+   "state_io:outputs_differ_with_agreeing_callees": 4
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Option.requiresArg",
+     "Option.acceptsArg"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Option.requiresArg",
+     "Option.acceptsArg"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "DefaultParser._checkRequiredArgs"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 57,
+    "top": [
+     "Option.requiresArg",
+     "MissingArgumentException.__init__",
+     "DefaultParser._isNegativeNumber"
+    ]
+   },
+   "random": {
+    "top1": 0.0125,
+    "top3": 0.05,
+    "rank": 29.575,
+    "candidates": 57,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "MissingArgumentException.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-007-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "DefaultParser._handleOption"
+  ],
+  "failing_visible": 7,
+  "crashing_failures": 4,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-19",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._handleOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 7,
+   "state_io:outputs_differ_with_agreeing_callees": 7
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 4,
+    "top": [
+     "DefaultParser._handleOption",
+     "OptionGroup.getSelected",
+     "CommandLine.addOption"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 6,
+    "top": [
+     "DefaultParser._checkRequiredOptions",
+     "DefaultParser._handleOption",
+     "MissingOptionException.__init__"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._checkRequiredOptions",
+     "Options.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 11.015,
+    "candidates": 56,
+    "top": [
+     "Option.setRequired",
+     "Options.addOptionGroup",
+     "OptionGroup.setRequired"
+    ]
+   },
+   "random": {
+    "top1": 0.0275,
+    "top3": 0.075,
+    "rank": 27.735,
+    "candidates": 56,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-010-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "Option.clone"
+  ],
+  "failing_visible": 16,
+  "crashing_failures": 2,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "<test adapter>",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 10,
+   "state_io:outputs_differ_with_agreeing_callees": 14,
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "<test adapter>",
+     "Options.getOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 4,
+    "top": [
+     "Option.getValue",
+     "Options.getOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "Option.__init__",
+     "Options.__init__",
+     "DefaultParser._handleUnknownToken"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 11.055,
+    "candidates": 72,
+    "top": [
+     "Option.processValue",
+     "Option._add",
+     "Option.getValues"
+    ]
+   },
+   "random": {
+    "top1": 0.01,
+    "top3": 0.035,
+    "rank": 38.515,
+    "candidates": 72,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-012-AOR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "AOR",
+  "target": [
+   "MissingOptionException.__init__"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 6,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-18",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "MissingOptionException.__init__",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:outputs_differ_with_agreeing_callees": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "MissingOptionException.__init__"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "MissingOptionException.__init__"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "MissingOptionException.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 53,
+    "top": [
+     "MissingOptionException.__init__",
+     "Option.setRequired",
+     "DefaultParser._checkRequiredOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.025,
+    "top3": 0.055,
+    "rank": 27.8875,
+    "candidates": 53,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-016-ROR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "DefaultParser._handleLongOption"
+  ],
+  "failing_visible": 21,
+  "crashing_failures": 18,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-03",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser._handleLongOptionWithEqual",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 21,
+   "state_io:caller_passes_wrong_input": 21
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual",
+     "DefaultParser._handleLongOptionWithoutEqual"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual",
+     "DefaultParser._handleLongOptionWithoutEqual"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "Options.__init__",
+     "DefaultParser._handleLongOptionWithEqual"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 75,
+    "top": [
+     "DefaultParser._handleLongOption",
+     "UnrecognizedOptionException.__init__",
+     "Options.getMatchingOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.02,
+    "top3": 0.0525,
+    "rank": 39.1,
+    "candidates": 75,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-017-BOOL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "BOOL",
+  "target": [
+   "DefaultParser._handleToken"
+  ],
+  "failing_visible": 3,
+  "crashing_failures": 0,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-07",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._handleToken",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 3,
+   "state_io:outputs_differ_with_agreeing_callees": 3
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._handleToken"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.parse",
+     "DefaultParser._checkRequiredOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 13.0,
+    "candidates": 63,
+    "top": [
+     "DefaultParser._handleLongOptionWithoutEqual",
+     "CommandLine.getArgs",
+     "DefaultParser._handleOption"
+    ]
+   },
+   "random": {
+    "top1": 0.0125,
+    "top3": 0.055,
+    "rank": 31.6975,
+    "candidates": 63,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-020-CONST",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "DefaultParser._handleLongOption"
+  ],
+  "failing_visible": 13,
+  "crashing_failures": 10,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-03",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser._handleLongOptionWithEqual",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 13,
+   "state_io:caller_passes_wrong_input": 13
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "Options.__init__",
+     "DefaultParser._handleLongOptionWithEqual"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.455,
+    "candidates": 71,
+    "top": [
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser._handleLongOptionWithEqual",
+     "DefaultParser._handleLongOption"
+    ]
+   },
+   "random": {
+    "top1": 0.0075,
+    "top3": 0.0275,
+    "rank": 37.465,
+    "candidates": 71,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-021-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "CommandLine.hasOption"
+  ],
+  "failing_visible": 18,
+  "crashing_failures": 0,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "Option.__eq__",
+    "Option.__eq__"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 17,
+   "state_io:outputs_differ_with_agreeing_callees": 17,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "Option.__eq__",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "Option.__eq__",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 75,
+    "top": [
+     "CommandLine.hasOption",
+     "Option.__eq__",
+     "DefaultParser._handleOption"
+    ]
+   },
+   "random": {
+    "top1": 0.015,
+    "top3": 0.0375,
+    "rank": 38.5075,
+    "candidates": 75,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-2e8e2d70df-023-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "Options.addOption"
+  ],
+  "failing_visible": 24,
+  "crashing_failures": 22,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-00",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Options.addOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 24,
+   "state_io:outputs_differ_with_agreeing_callees": 24
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "Options.addOption"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "Options.addOption"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 13.3875,
+    "candidates": 70,
+    "top": [
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser._handleLongOption",
+     "Options.getMatchingOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.0225,
+    "top3": 0.055,
+    "rank": 34.7225,
+    "candidates": 70,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-001-BOOL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "BOOL",
+  "target": [
+   "Option.requiresArg"
+  ],
+  "failing_visible": 2,
+  "crashing_failures": 2,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-37",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Option.requiresArg",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 2,
+   "state_io:outputs_differ_with_agreeing_callees": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "Option.requiresArg"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "Option.requiresArg"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._checkRequiredArgs"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.345,
+    "top3": 1.0,
+    "rank": 1.9825,
+    "candidates": 42,
+    "top": [
+     "MissingArgumentException.__init__",
+     "Option.requiresArg",
+     "Option.setOptionalArg"
+    ]
+   },
+   "random": {
+    "top1": 0.0325,
+    "top3": 0.09,
+    "rank": 20.8725,
+    "candidates": 42,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.getArgs",
+     "Options.getOptionGroup"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-004-CONST",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "CONST",
+  "target": [
+   "Option"
+  ],
+  "failing_visible": 28,
+  "crashing_failures": 27,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-00",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "Option.__init__",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 28,
+   "state_io:caller_passes_wrong_input": 28
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Option.__init__"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "<test adapter>"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._checkRequiredArgs",
+     "Option.processValue",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 67,
+    "top": [
+     "DefaultParser._isJavaProperty",
+     "MissingArgumentException.__init__",
+     "Option.requiresArg"
+    ]
+   },
+   "random": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 67,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "MissingArgumentException.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-005-ROR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "DefaultParser._isShortOption"
+  ],
+  "failing_visible": 1,
+  "crashing_failures": 0,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-13",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser._getMatchingLongOptions",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 6.52,
+    "candidates": 51,
+    "top": [
+     "DefaultParser._getLongPrefix",
+     "Option.getValue",
+     "Option.getValues"
+    ]
+   },
+   "random": {
+    "top1": 0.0275,
+    "top3": 0.065,
+    "rank": 24.635,
+    "candidates": 51,
+    "top": [
+     "Options.getOptionGroup",
+     "Option.clone",
+     "Option.getValues"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-008-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "DefaultParser.__init__"
+  ],
+  "failing_visible": 35,
+  "crashing_failures": 35,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-03",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._getMatchingLongOptions",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 35,
+   "state_io:outputs_differ_with_agreeing_callees": 35
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 11.935,
+    "candidates": 56,
+    "top": [
+     "DefaultParser._getMatchingLongOptions",
+     "DefaultParser._handleLongOption",
+     "DefaultParser._handleToken"
+    ]
+   },
+   "random": {
+    "top1": 0.0175,
+    "top3": 0.0475,
+    "rank": 29.1375,
+    "candidates": 56,
+    "top": [
+     "Option.clone",
+     "Option.__init__",
+     "Options.getOptionGroups"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-009-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "DefaultParser._handleUnknownToken"
+  ],
+  "failing_visible": 8,
+  "crashing_failures": 0,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-08",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._handleUnknownToken",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:outputs_differ_with_agreeing_callees": 6,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.parse",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 59,
+    "top": [
+     "CommandLine.addArg",
+     "DefaultParser._handleUnknownToken",
+     "CommandLine.getArgs"
+    ]
+   },
+   "random": {
+    "top1": 0.0225,
+    "top3": 0.0675,
+    "rank": 28.655,
+    "candidates": 59,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-011-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "_Util.stripLeadingHyphens"
+  ],
+  "failing_visible": 55,
+  "crashing_failures": 54,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-00",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "_Util.stripLeadingHyphens",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 55,
+   "state_io:outputs_differ_with_agreeing_callees": 55
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_Util.stripLeadingHyphens"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "_Util.stripLeadingHyphens"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "DefaultParser._handleLongOptionWithoutEqual",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 3.0,
+    "candidates": 55,
+    "top": [
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser._getMatchingLongOptions",
+     "_Util.stripLeadingHyphens"
+    ]
+   },
+   "random": {
+    "top1": 0.0275,
+    "top3": 0.0525,
+    "rank": 27.2775,
+    "candidates": 55,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.hasOptionalArg",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-012-AOR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "AOR",
+  "target": [
+   "MissingOptionException.__init__"
+  ],
+  "failing_visible": 6,
+  "crashing_failures": 6,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-18",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "MissingOptionException.__init__",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 6,
+   "state_io:outputs_differ_with_agreeing_callees": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "MissingOptionException.__init__",
+     "OptionGroup.__str__"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "MissingOptionException.__init__",
+     "OptionGroup.__str__"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "MissingOptionException.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 56,
+    "top": [
+     "MissingOptionException.__init__",
+     "OptionGroup.__str__",
+     "Option.setRequired"
+    ]
+   },
+   "random": {
+    "top1": 0.0125,
+    "top3": 0.0375,
+    "rank": 29.955,
+    "candidates": 56,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-014-NEG",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NEG",
+  "target": [
+   "DefaultParser._getLongPrefix"
+  ],
+  "failing_visible": 2,
+  "crashing_failures": 2,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-15",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser._getLongPrefix",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._handleShortAndLongOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 23,
+    "top": [
+     "DefaultParser._getLongPrefix",
+     "Options.hasLongOption",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.03,
+    "top3": 0.1175,
+    "rank": 11.64,
+    "candidates": 23,
+    "top": [
+     "Option.__init__",
+     "Options.getOptionGroups",
+     "_OptionValidator.isValidOpt"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-015-NULL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "NULL",
+  "target": [
+   "DefaultParser._handleToken"
+  ],
+  "failing_visible": 1,
+  "crashing_failures": 1,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-48",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._handleToken",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 1,
+   "state_io:outputs_differ_with_agreeing_callees": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._handleToken"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 5,
+    "top": [
+     "DefaultParser._checkRequiredArgs",
+     "Option.requiresArg",
+     "Option.getKey"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "DefaultParser._checkRequiredArgs"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 24.0,
+    "candidates": 41,
+    "top": [
+     "MissingArgumentException.__init__",
+     "Option.requiresArg",
+     "DefaultParser._isJavaProperty"
+    ]
+   },
+   "random": {
+    "top1": 0.0225,
+    "top3": 0.065,
+    "rank": 21.1525,
+    "candidates": 41,
+    "top": [
+     "Option.getArgs",
+     "Options.getOptionGroup",
+     "Option.clone"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-017-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "DefaultParser._handleUnknownToken"
+  ],
+  "failing_visible": 10,
+  "crashing_failures": 0,
+  "fault_depth": 2,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-08",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "DefaultParser._handleUnknownToken",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 8,
+   "state_io:outputs_differ_with_agreeing_callees": 8,
+   "state:caller_passes_wrong_input": 2,
+   "state_io:caller_passes_wrong_input": 2
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "DefaultParser.parse",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 68,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "CommandLine.getArgs",
+     "CommandLine.addArg"
+    ]
+   },
+   "random": {
+    "top1": 0.02,
+    "top3": 0.0725,
+    "rank": 32.305,
+    "candidates": 68,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-018-DEL",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "DEL",
+  "target": [
+   "CommandLine._resolveOption"
+  ],
+  "failing_visible": 51,
+  "crashing_failures": 51,
+  "fault_depth": 1,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine._resolveOption",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 41,
+   "state_io:outputs_differ_with_agreeing_callees": 41,
+   "state:caller_passes_wrong_input": 10,
+   "state_io:caller_passes_wrong_input": 10
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 5,
+    "top": [
+     "CommandLine._resolveOption",
+     "CommandLine.getOptionValues",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 5,
+    "top": [
+     "CommandLine._resolveOption",
+     "CommandLine.getOptionValues",
+     "DefaultParser._getMatchingLongOptions"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "CommandLine._resolveOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 79,
+    "top": [
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions",
+     "DefaultParser._checkRequiredArgs"
+    ]
+   },
+   "random": {
+    "top1": 0.02,
+    "top3": 0.05,
+    "rank": 39.23,
+    "candidates": 79,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-019-ROR",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ROR",
+  "target": [
+   "DefaultParser._handleLongOptionWithEqual"
+  ],
+  "failing_visible": 9,
+  "crashing_failures": 9,
+  "fault_depth": 3,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-04",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "DefaultParser._getMatchingLongOptions",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 4,
+   "state_io:caller_passes_wrong_input": 4,
+   "state:outputs_differ_with_agreeing_callees": 5,
+   "state_io:outputs_differ_with_agreeing_callees": 5
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual",
+     "DefaultParser._getMatchingLongOptions",
+     "DefaultParser._handleUnknownToken"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual",
+     "DefaultParser._getMatchingLongOptions",
+     "DefaultParser._handleUnknownToken"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 2,
+    "top": [
+     "DefaultParser._handleUnknownToken",
+     "DefaultParser._handleLongOptionWithEqual"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Options.__init__",
+     "Option.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 50,
+    "top": [
+     "DefaultParser._handleLongOptionWithEqual",
+     "UnrecognizedOptionException.__init__",
+     "DefaultParser._handleUnknownToken"
+    ]
+   },
+   "random": {
+    "top1": 0.02,
+    "top3": 0.0625,
+    "rank": 24.39,
+    "candidates": 50,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.getArgs",
+     "Options.getOptionGroup"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "mut-nat-8c3c097458-021-ALIAS",
+  "subject": "cli",
+  "kind": "injected",
+  "op": "ALIAS",
+  "target": [
+   "Option.clone"
+  ],
+  "failing_visible": 16,
+  "crashing_failures": 2,
+  "fault_depth": 4,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-02",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "<test adapter>",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 10,
+   "state_io:outputs_differ_with_agreeing_callees": 9,
+   "state_io:caller_passes_wrong_input": 7,
+   "state:outputs_differ_with_agreeing_callees": 6
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 5,
+    "top": [
+     "Options.getOption",
+     "DefaultParser._getMatchingLongOptions",
+     "<test adapter>"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 6,
+    "top": [
+     "Options.getOption",
+     "DefaultParser._getMatchingLongOptions",
+     "Option.getValue"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 3,
+    "top": [
+     "Option.__init__",
+     "Options.__init__",
+     "DefaultParser._handleUnknownToken"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 11.0125,
+    "candidates": 71,
+    "top": [
+     "Option.processValue",
+     "Option._add",
+     "Option.getValues"
+    ]
+   },
+   "random": {
+    "top1": 0.005,
+    "top3": 0.0475,
+    "rank": 35.8775,
+    "candidates": 71,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-0827d27e1a",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 16,
+  "crashing_failures": 16,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "CommandLine._resolveOption",
+    "CommandLine.hasOption"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ],
+    "candidates": 3
+   },
+   "state_io": {
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ],
+    "candidates": 3
+   },
+   "stack": {
+    "top": [
+     "_Util.stripLeadingHyphens"
+    ],
+    "candidates": 1
+   },
+   "entry": {
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ],
+    "candidates": 2
+   },
+   "ochiai": {
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions"
+    ],
+    "candidates": 63
+   },
+   "random": {
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ],
+    "candidates": 63
+   }
+  }
+ },
+ {
+  "bug": "nat-1f17b8a2f5",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 7,
+  "crashing_failures": 0,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-39",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "Options.addOptionGroup",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:none": 3,
+   "state_io:none": 3,
+   "state:caller_passes_wrong_input": 4,
+   "state_io:outputs_differ_with_agreeing_callees": 4
+  },
+  "techniques": {
+   "stack": {
+    "top": [
+     "Options.__init__"
+    ],
+    "candidates": 1
+   },
+   "entry": {
+    "top": [
+     "Options.__init__"
+    ],
+    "candidates": 1
+   },
+   "state": {
+    "top": [
+     "Options.addOptionGroup"
+    ],
+    "candidates": 1
+   },
+   "state_io": {
+    "top": [
+     "Options.addOption"
+    ],
+    "candidates": 1
+   },
+   "ochiai": {
+    "top": [
+     "Options.addOptionGroup",
+     "OptionGroup.setRequired",
+     "OptionGroup.addOption"
+    ],
+    "candidates": 69
+   },
+   "random": {
+    "top": [
+     "Options.getMatchingOptions",
+     "DefaultParser.handleLongOptionWithEqual",
+     "Option.clone"
+    ],
+    "candidates": 69
+   }
+  }
+ },
+ {
+  "bug": "nat-297fb93e43",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": [
+   "CommandLine.hasOption",
+   "CommandLine.resolveOption",
+   "Option.__init__",
+   "Options.addOption",
+   "ParseException.__init__",
+   "ParseException.wrap"
+  ],
+  "failing_visible": 16,
+  "crashing_failures": 16,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "CommandLine.resolveOption",
+    "CommandLine.hasOption"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine.resolveOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine.resolveOption",
+     "DefaultParser.getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 1,
+    "top": [
+     "CommandLine.resolveOption"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 61,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine.resolveOption",
+     "DefaultParser.checkRequiredOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.0725,
+    "top3": 0.175,
+    "rank": 12.72,
+    "candidates": 61,
+    "top": [
+     "DefaultParser.handleLongOptionWithEqual",
+     "Options.getMatchingOptions",
+     "Option.clone"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-793ecb580f",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": [
+   "CommandLine.getOptionValue",
+   "CommandLine.getOptionValues",
+   "CommandLine.hasOption",
+   "Option.__init__",
+   "Options.getRequiredOptions"
+  ],
+  "failing_visible": 18,
+  "crashing_failures": 18,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "CommandLine._resolveOption",
+    "CommandLine.hasOption"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 17,
+   "state_io:outputs_differ_with_agreeing_callees": 17,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 4,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._updateRequiredOptions"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 5,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 74,
+    "top": [
+     "CommandLine.hasOption",
+     "DefaultParser._checkRequiredOptions",
+     "CommandLine._resolveOption"
+    ]
+   },
+   "random": {
+    "top1": 0.05,
+    "top3": 0.1825,
+    "rank": 12.715,
+    "candidates": 74,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-844a57d9f6",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 2,
+  "crashing_failures": 0,
+  "fault_depth": null,
+  "first_state_detail": null,
+  "localizer_outcomes": {
+   "state:none": 2,
+   "state_io:none": 2
+  },
+  "techniques": {
+   "stack": {
+    "top": [
+     "Options.__init__"
+    ],
+    "candidates": 1
+   },
+   "entry": {
+    "top": [
+     "Options.__init__"
+    ],
+    "candidates": 1
+   },
+   "state": {
+    "top": [],
+    "candidates": 0
+   },
+   "state_io": {
+    "top": [],
+    "candidates": 0
+   },
+   "ochiai": {
+    "top": [
+     "_set_description",
+     "_get_arg_name",
+     "_set_arg_name"
+    ],
+    "candidates": 57
+   },
+   "random": {
+    "top": [
+     "Options.getMatchingOptions",
+     "DefaultParser.handleLongOptionWithEqual",
+     "Option.clone"
+    ],
+    "candidates": 57
+   }
+  }
+ },
+ {
+  "bug": "nat-a0b3bfe227",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": null,
+  "failing_visible": 16,
+  "crashing_failures": 16,
+  "fault_depth": null,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "CommandLine._resolveOption",
+    "CommandLine.hasOption"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ],
+    "candidates": 3
+   },
+   "state_io": {
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ],
+    "candidates": 3
+   },
+   "stack": {
+    "top": [
+     "Util.stripLeadingHyphens"
+    ],
+    "candidates": 1
+   },
+   "entry": {
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ],
+    "candidates": 2
+   },
+   "ochiai": {
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions"
+    ],
+    "candidates": 63
+   },
+   "random": {
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ],
+    "candidates": 63
+   }
+  }
+ },
+ {
+  "bug": "nat-e46ccbf9df",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": [
+   "CommandLine.getOptionValues",
+   "DefaultParser.__init__",
+   "DefaultParser.getLongPrefix",
+   "DefaultParser.getMatchingLongOptions",
+   "DefaultParser.handleConcatenatedOptions",
+   "DefaultParser.handleLongOptionWithEqual",
+   "DefaultParser.handleLongOptionWithoutEqual",
+   "DefaultParser.handleShortAndLongOption",
+   "DefaultParser.isJavaProperty",
+   "DefaultParser.isShortOption",
+   "DefaultParser.updateRequiredOptions"
+  ],
+  "failing_visible": 9,
+  "crashing_failures": 9,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "caller_passes_wrong_input",
+   "blamed": "CommandLine.getOptionValue",
+   "helpers": []
+  },
+  "localizer_outcomes": {
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 8,
+   "state:outputs_differ_with_agreeing_callees": 8,
+   "state_io:outputs_differ_with_agreeing_callees": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": 5.0,
+    "candidates": 6,
+    "top": [
+     "DefaultParser.handleUnknownToken",
+     "DefaultParser.handleOption",
+     "CommandLine.getOptionValue"
+    ]
+   },
+   "state_io": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.getOptionValue",
+     "CommandLine.getOptionValues",
+     "CommandLine._resolveOption"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "Util.stripLeadingHyphens"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 0.0,
+    "top3": 1.0,
+    "rank": 2.0,
+    "candidates": 50,
+    "top": [
+     "CommandLine.getOptionValue",
+     "CommandLine.getOptionValues",
+     "CommandLine._resolveOption"
+    ]
+   },
+   "random": {
+    "top1": 0.135,
+    "top3": 0.36,
+    "rank": 6.375,
+    "candidates": 50,
+    "top": [
+     "Option.__copy__",
+     "Option.clone",
+     "Option.__init__"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-efb4a67fef",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": [
+   "CommandLine.getOptionValue",
+   "CommandLine.getOptionValues",
+   "CommandLine.hasOption",
+   "ParseException.__init__"
+  ],
+  "failing_visible": 16,
+  "crashing_failures": 16,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "CommandLine._resolveOption",
+    "CommandLine.hasOption"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "CommandLine._resolveOption"
+    ]
+   },
+   "entry": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 63,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.055,
+    "top3": 0.1325,
+    "rank": 14.98,
+    "candidates": 63,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ },
+ {
+  "bug": "nat-fcada71e01",
+  "subject": "cli",
+  "kind": "natural",
+  "op": null,
+  "target": [
+   "CommandLine.getOptionValue",
+   "CommandLine.getOptionValues",
+   "CommandLine.hasOption",
+   "Option.__init__",
+   "Option.getValue"
+  ],
+  "failing_visible": 16,
+  "crashing_failures": 16,
+  "fault_depth": 0,
+  "first_state_detail": {
+   "case": "cli-v4-visible-legacy-01",
+   "kind": "outputs_differ_with_agreeing_callees",
+   "blamed": "CommandLine.hasOption",
+   "helpers": [
+    "CommandLine._resolveOption",
+    "CommandLine.hasOption"
+   ]
+  },
+  "localizer_outcomes": {
+   "state:outputs_differ_with_agreeing_callees": 15,
+   "state_io:outputs_differ_with_agreeing_callees": 15,
+   "state:caller_passes_wrong_input": 1,
+   "state_io:caller_passes_wrong_input": 1
+  },
+  "techniques": {
+   "state": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "state_io": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 3,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._getLongPrefix"
+    ]
+   },
+   "stack": {
+    "top1": 0.0,
+    "top3": 0.0,
+    "rank": null,
+    "candidates": 1,
+    "top": [
+     "CommandLine._resolveOption"
+    ]
+   },
+   "entry": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 2,
+    "top": [
+     "Option.__init__",
+     "Options.__init__"
+    ]
+   },
+   "ochiai": {
+    "top1": 1.0,
+    "top3": 1.0,
+    "rank": 1.0,
+    "candidates": 63,
+    "top": [
+     "CommandLine.hasOption",
+     "CommandLine._resolveOption",
+     "DefaultParser._checkRequiredOptions"
+    ]
+   },
+   "random": {
+    "top1": 0.0625,
+    "top3": 0.1625,
+    "rank": 12.195,
+    "candidates": 63,
+    "top": [
+     "Options.getMatchingOptions",
+     "Option.clone",
+     "Option.hasOptionalArg"
+    ]
+   }
+  }
+ }
+]

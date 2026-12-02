@@ -1,0 +1,51 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-000-DEL",
+ "arm": "py_trace",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-000-DEL/py_trace",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "c19d69d13189cb26",
+  "prompt_chars": 12179,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 4185,
+   "output_tokens": 1466,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 4185,
+    "candidatesTokenCount": 1466,
+    "totalTokenCount": 5651,
+    "cachedContentTokenCount": 1951,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4185
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1951
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 6.93,
+  "explanation": "The provided code implements a faithful translation of the Apache Commons Codec Hex class. It includes the logic for both encoding bytes to hex strings and decoding hex strings back into byte lists. \n\nKey features of this implementation:\n1. **UTF-16 Compatibility**: It includes a `_to_code_units` method to handle Python strings as UTF-16 code units, ensuring compatibility with Java's `char[]` and `Character.digit` behavior.\n2. **Unicode Digit Support**: The `_character_digit_radix_16` function supports ASCII hex characters, full-width hex characters, and various Unicode decimal digits to mirror Java's `Character.digit(ch, 16)`.\n3. **Error Handling**: It raises a `ValueError` for odd-length strings and illegal hexadecimal characters, including the specific index and hex value in the message.\n4. **Standalone Module**: The code is contained within a class `Hex` with a `run` function to facilitate the required execution contract."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 21,
+  "visible_total": 21,
+  "holdout_pass": 110,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 117,
+   "exception": 14
+  }
+ }
+}

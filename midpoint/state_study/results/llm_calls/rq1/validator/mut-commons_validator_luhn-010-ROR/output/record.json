@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/validator/mut-commons_validator_luhn-010-ROR/output",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "2b17d8ccd6cbe112",
+ "prompt_chars": 9575,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 2906,
+  "output_tokens": 1255,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 2906,
+   "candidatesTokenCount": 1255,
+   "totalTokenCount": 4161,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2906
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 2.788,
+ "explanation": "Fixed the to_int digit validation logic by properly calling _java_decimal_portable instead of checking Nd category incorrectly, and removed the zero sum check restriction from calculate_modulus to align precisely with Apache Commons Validator ModulusCheckDigit behavior."
+}

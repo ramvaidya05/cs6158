@@ -1,0 +1,50 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-000-NEG",
+ "arm": "pass_fail",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-000-NEG/pass_fail",
+  "model": "gemini-3-flash-preview",
+  "prompt_sha256_16": "87a0724f0e893735",
+  "prompt_chars": 85140,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 23133,
+   "output_tokens": 6910,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 23133,
+    "candidatesTokenCount": 6910,
+    "totalTokenCount": 30043,
+    "cachedContentTokenCount": 20299,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 23133
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 20299
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3-flash-preview",
+  "elapsed": 20.776,
+  "explanation": "The translation preserves the logic of Commons CLI 1.9.0. It corrects issues in the previous version regarding optional arguments by ensuring `requiresArg` and `acceptsArg` accurately reflect whether more values are needed or allowed. The `DefaultParser` faithfully implements the stateful parsing including hyphen handling, concatenated short options, and Java-style properties. Exception names match the Java simple names, and key behaviors like option cloning and grouping are strictly followed."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

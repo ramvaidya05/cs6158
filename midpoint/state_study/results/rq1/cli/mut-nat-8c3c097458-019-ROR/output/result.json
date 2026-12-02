@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-8c3c097458-019-ROR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/cli/mut-nat-8c3c097458-019-ROR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "3f382c1016c2bf29",
+  "prompt_chars": 96047,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27137,
+   "output_tokens": 7146,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27137,
+    "candidatesTokenCount": 7146,
+    "totalTokenCount": 34283,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27137
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 13.228,
+  "explanation": "Corrected DefaultParser long option equal checks and matching logic to match Java Commons CLI behavior."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}

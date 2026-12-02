@@ -1,0 +1,44 @@
+{
+ "subject": "codec",
+ "bug": "mut-commons_codec_hex-008-NEG",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/codec/mut-commons_codec_hex-008-NEG/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "de8bbdbb0c158e17",
+  "prompt_chars": 9541,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 3255,
+   "output_tokens": 1056,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 3255,
+    "candidatesTokenCount": 1056,
+    "totalTokenCount": 4311,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3255
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.566,
+  "explanation": "Fixed the logic in _to_digit (now Hex.toDigit) where the condition `if val == -1:` was incorrectly inverted, causing valid characters to raise an exception and invalid characters to pass through."
+ },
+ "outcome": "fails_visible",
+ "score": {
+  "visible_pass": 20,
+  "visible_total": 21,
+  "holdout_pass": 108,
+  "holdout_total": 110,
+  "statuses": {
+   "ok": 114,
+   "exception": 17
+  }
+ }
+}

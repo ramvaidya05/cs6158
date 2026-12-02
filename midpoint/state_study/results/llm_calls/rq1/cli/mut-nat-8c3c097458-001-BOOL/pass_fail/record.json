@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-001-BOOL/pass_fail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "195afde2f83ce655",
+ "prompt_chars": 85844,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 23370,
+  "output_tokens": 6945,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 23370,
+   "candidatesTokenCount": 6945,
+   "totalTokenCount": 30315,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 23370
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 13.051,
+ "explanation": "Fixed requiresArg() for optional arguments in Option class to return false when optionalArg is set, matching Java behavior."
+}

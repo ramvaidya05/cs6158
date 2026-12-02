@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-026-AOR",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-026-AOR/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "b61d3f994eac4684",
+  "prompt_chars": 9269,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2829,
+   "output_tokens": 1272,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2829,
+    "candidatesTokenCount": 1272,
+    "totalTokenCount": 4101,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2829
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.855,
+  "explanation": "Corrected the calculate check-digit formula in LuhnCheckDigit to use (modulus - modulusResult) % modulus instead of adding modulus, fixing the offset calculation mismatch on input codes."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "subject": "validator",
+ "bug": "mut-commons_validator_luhn-005-CONST",
+ "arm": "output",
+ "call": {
+  "tag": "rq1/validator/mut-commons_validator_luhn-005-CONST/output",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "bb6c34818f1ca904",
+  "prompt_chars": 9117,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 2743,
+   "output_tokens": 1266,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 2743,
+    "candidatesTokenCount": 1266,
+    "totalTokenCount": 4009,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2743
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 2.822,
+  "explanation": "Corrected the sum zero check condition from total == 1 to total == 0 to match Java implementation where a sum of zero triggers a CheckDigitException."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 30,
+  "visible_total": 30,
+  "holdout_pass": 130,
+  "holdout_total": 130,
+  "statuses": {
+   "exception": 18,
+   "ok": 142
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "rq1/cli/mut-nat-8c3c097458-011-NEG/py_trace",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_sha256_16": "8316317514a0cea8",
+ "prompt_chars": 105113,
+ "retries": [],
+ "status": "ok",
+ "usage": {
+  "input_tokens": 29969,
+  "output_tokens": 7122,
+  "thinking_tokens": 0,
+  "provider_usage": {
+   "promptTokenCount": 29969,
+   "candidatesTokenCount": 7122,
+   "totalTokenCount": 37091,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29969
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ "resolved_model": "gemini-3.5-flash-lite",
+ "elapsed": 12.951,
+ "explanation": "Corrected _Util.stripLeadingHyphens to properly slice off double hyphens if they are present, matching Java's behavior for hyphen stripping. This resolves the UnrecognizedOptionException failures on long options."
+}

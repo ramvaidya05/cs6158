@@ -1,0 +1,43 @@
+{
+ "subject": "cli",
+ "bug": "mut-nat-2e8e2d70df-006-NEG",
+ "arm": "raw_pair",
+ "call": {
+  "tag": "rq1/cli/mut-nat-2e8e2d70df-006-NEG/raw_pair",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_sha256_16": "2d39c022fb5068a3",
+  "prompt_chars": 97001,
+  "retries": [],
+  "status": "ok",
+  "usage": {
+   "input_tokens": 27075,
+   "output_tokens": 6121,
+   "thinking_tokens": 0,
+   "provider_usage": {
+    "promptTokenCount": 27075,
+    "candidatesTokenCount": 6121,
+    "totalTokenCount": 33196,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 27075
+     }
+    ],
+    "serviceTier": "standard"
+   }
+  },
+  "resolved_model": "gemini-3.5-flash-lite",
+  "elapsed": 11.72,
+  "explanation": "Fixed requiresArg() logic in Option where optionalArg is false versus true, correcting how DefaultParser validates option arguments when subsequent options or missing arguments are encountered."
+ },
+ "outcome": "full_pass",
+ "score": {
+  "visible_pass": 75,
+  "visible_total": 75,
+  "holdout_pass": 12,
+  "holdout_total": 12,
+  "statuses": {
+   "ok": 87
+  }
+ }
+}
